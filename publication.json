@@ -593,8 +593,8 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "ec5d3d584cbe0cb05c168d473b701d82c4ff59e4",
-        "message": "media/Sarah Griffin tattoo.png: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
+        "commit": "8fb52599fc104a95f24a413361e4c935f3d5353a",
+        "message": "media/Expresses-love.png: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
