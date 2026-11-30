@@ -595,8 +595,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
-        "commit": "b13ca7c8ce4978384e275cd765f5b73d3861ad11",
-        "committed_at": "2026-11-30T20:29:28Z",
+        "commit": "ae6f6e0ae8549a5be867949bd3d945d21f682bea",
+        "committed_at": "2026-11-30T20:32:05Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -605,21 +605,6 @@
             "blob_sha": "9c64fa9442411345aeb024007673d74ce1ec28cf",
             "sha256": "1b72fda1e3352263d1cf94ea463d0945d25f447ed136a62b6252edb07de1488c",
             "size": 1013
-          },
-          "media/example-motion.mp4": {
-            "blob_sha": "337fc656ffc7054da6d26d67c4c2f9651f58e92a",
-            "sha256": "af65d6c8dfb74fc7be4c7e102e33991e6391b46904a87587cd97981faeb997fd",
-            "size": 471087
-          },
-          "media/example-tall.svg": {
-            "blob_sha": "1e81fbfa42b82a456192d63423db106d9fbad7a8",
-            "sha256": "d339274c8302d13e91639218ec957cd772bb3f2354d384a0a4452d7536715fc6",
-            "size": 294
-          },
-          "media/example-tone.mp3": {
-            "blob_sha": "750d53b10beb81e788491b7171581f8be1714a1f",
-            "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
-            "size": 20393
           },
           "media/express-distress.png": {
             "blob_sha": "108cb15c8377f28897cbcc38818d5b817176260d",
@@ -635,11 +620,6 @@
             "blob_sha": "f0a02bade7818d34d530a1f503a9d0e0736c3e88",
             "sha256": "1187f8d26f99a55d4e23d7ae4885e587dc0b1fad623ca7cfb5bf330e3bc91681",
             "size": 1510464
-          },
-          "media/sarah-griffin-tattoo.png": {
-            "blob_sha": "6000870955f5329761952b1d419169d664bfb19a",
-            "sha256": "b5c2d8ae6a8eb0e79ffd601037b13f264fe9de6cd8258d18076f701f69a39dd6",
-            "size": 1545609
           },
           "media/sarah-interview.mp3": {
             "blob_sha": "cd3ca7a30aabe4e4fa4dd06a1ed652a701b4669a",
@@ -672,7 +652,7 @@
             "size": 2226369
           }
         },
-        "tree": "b2e610339c8b24452d02cf3011d8c0e8b96e1e22"
+        "tree": "521c02d323ad33286bda13b420956acae4f0ab28"
       },
       "state": "live"
     }
