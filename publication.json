@@ -592,22 +592,19 @@
     "group-12": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "97c3d55d4bc04ba96d590c2d9c08198b86d33020",
-        "message": "media.csv: the first line must be name,source,file"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
-        "commit": "1ac100ae67d75c12ba49b9d1e824afb699a66062",
-        "committed_at": "2026-10-20T14:12:54Z",
+        "commit": "1d1144ad3a8954e8b9871135f8cdd516a86b9492",
+        "committed_at": "2026-11-30T20:14:00Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "eb417ebf459e8289934b79670158422157140c4d",
-            "sha256": "6080e4346ce48900a456782e4a26f3546ca4f959ca605ebded49a7428ee70e76",
-            "size": 339
+            "blob_sha": "9c64fa9442411345aeb024007673d74ce1ec28cf",
+            "sha256": "1b72fda1e3352263d1cf94ea463d0945d25f447ed136a62b6252edb07de1488c",
+            "size": 1013
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -629,18 +626,58 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
+          "media/express-distress.png": {
+            "blob_sha": "108cb15c8377f28897cbcc38818d5b817176260d",
+            "sha256": "40e08928e099b947b4d6d3c3cb7978c15e6043541a8b2c4fdd9f707553112d8b",
+            "size": 115427
+          },
+          "media/expresses-love.png": {
+            "blob_sha": "69d26df5d5677774ce02c9f30f4fa9a212853acb",
+            "sha256": "2126376424517b5971cb60e4ec7bfc8d1a25eb098e0cb41314fa6b2acad3f43e",
+            "size": 239215
+          },
+          "media/jacob-aiva.mp4": {
+            "blob_sha": "f0a02bade7818d34d530a1f503a9d0e0736c3e88",
+            "sha256": "1187f8d26f99a55d4e23d7ae4885e587dc0b1fad623ca7cfb5bf330e3bc91681",
+            "size": 1510464
+          },
+          "media/sarah-griffin-tattoo.png": {
+            "blob_sha": "6000870955f5329761952b1d419169d664bfb19a",
+            "sha256": "b5c2d8ae6a8eb0e79ffd601037b13f264fe9de6cd8258d18076f701f69a39dd6",
+            "size": 1545609
+          },
+          "media/sarah-interview.mp3": {
+            "blob_sha": "cd3ca7a30aabe4e4fa4dd06a1ed652a701b4669a",
+            "sha256": "c5ce25adb5e7f309a3aee093e99db8e1a5c1231376004f9cb32d5522eadc9759",
+            "size": 246056
+          },
+          "media/sarah-tattoo.png": {
+            "blob_sha": "0e11c45d9510088de3d971a326fc011aa2676124",
+            "sha256": "77977479238ce884348c18650b609887bd20b60ced97ada387e672a7fdbd3de6",
+            "size": 1698952
+          },
+          "media/seeks-reassurance.png": {
+            "blob_sha": "8b1e3b1091bf42497ac7b0229681eaa0eaf9918c",
+            "sha256": "9acc5d0734492965e92f3f527488d92ffc76a93a296d4b68a84257fed38d4a26",
+            "size": 239108
+          },
+          "media/shares-a-plan.png": {
+            "blob_sha": "c0bab78107d52fa997e1142e4c36c392cbb828c8",
+            "sha256": "af861bdb6f11acb0386a82cd047ce4bf6fe8fb4537410fea1215990b6b34b10f",
+            "size": 158686
+          },
           "text.md": {
-            "blob_sha": "4ee8182e96eee3a32a7c7168a8e06de355fa2acd",
-            "sha256": "af33f23438ba4e769b4745cd15e8c50ebcbe9ddf1d6eda3ba66b61522c6e26b8",
-            "size": 2060
+            "blob_sha": "ca9acadaa2d8273a01bcb2aba4e61a54b8cf579a",
+            "sha256": "e9149d7020866aff335a0de2578dce04a423f5545784e57952462bb8c19a16f4",
+            "size": 3871
           },
           "visual.svg": {
-            "blob_sha": "ab648763636e33bf1e553ae801c3a5aa4a66aac5",
-            "sha256": "60a71aac034ea7f396aae8c251d07d27994ca47624e2de1f335cbcde7cc79a39",
-            "size": 832
+            "blob_sha": "7233bb184b9fdf3345d8de2d0c3631a5d006d147",
+            "sha256": "1e5054cbeb1b8e88b67ce637c112bfb987ea37f428982770272d8fb85be4ab1f",
+            "size": 2226369
           }
         },
-        "tree": "1b60df68b39051bc26e926df1030310d5f86a1e6"
+        "tree": "b1fb6164477a05b9903045256530fc96e9b4853b"
       },
       "state": "live"
     }
