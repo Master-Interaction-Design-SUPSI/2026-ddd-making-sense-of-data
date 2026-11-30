@@ -593,7 +593,7 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "8fb52599fc104a95f24a413361e4c935f3d5353a",
+        "commit": "ab896dd1a85ecce189cc322b5839f7142f85635b",
         "message": "media/Expresses-love.png: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
