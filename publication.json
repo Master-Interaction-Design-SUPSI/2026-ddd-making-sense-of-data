@@ -593,8 +593,8 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "e3cb4a009c48f82bc64d262cab9fb00dd916a04c",
-        "message": "/tmp/ddd-prepare-q7quoqls/.archive-prepare-oimtrfj2/imports/.candidate-wkt6fqn0/visual.svg: export a 1920 \u00d7 1080 canvas (viewBox=\"0 0 1920 1080\")"
+        "commit": "67cc4e464b1e6c290993319c72cb2ea0b5a1acfe",
+        "message": "/tmp/ddd-prepare-uw6dy0ht/.archive-prepare-tvluy05k/imports/.candidate-mh5wi7jr/visual.svg: export a 1920 \u00d7 1080 canvas (viewBox=\"0 0 1920 1080\")"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
