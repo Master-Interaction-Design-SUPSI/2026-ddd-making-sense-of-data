@@ -593,8 +593,8 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "adaad2866d9dfb9322361054f457dc8b9b9880d8",
-        "message": "/tmp/ddd-prepare-_k43iz98/.archive-prepare-4dpzi_gs/imports/.candidate-xzqre1g2/visual.svg: export a 1920 \u00d7 1080 canvas (viewBox=\"0 0 1920 1080\")"
+        "commit": "97c3d55d4bc04ba96d590c2d9c08198b86d33020",
+        "message": "media.csv: the first line must be name,source,file"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
