@@ -61,8 +61,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-02",
       "snapshot": {
-        "commit": "ab4b18d83de9f5e18fcfddee1fd3d974876ec7d7",
-        "committed_at": "2026-12-01T12:40:36Z",
+        "commit": "a80330b6bf31a60fbf25a69aa7883832f2e2116a",
+        "committed_at": "2026-12-01T12:43:31Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -71,6 +71,11 @@
             "blob_sha": "fb4815673b02c48349d9fd9a4f2a6ef8e7e8126e",
             "sha256": "5a33df2434b2268cc2a5afde3e45164c2242771d776d7ad487fa0edf6822bc97",
             "size": 551
+          },
+          "media/bionic-partition.jpg": {
+            "blob_sha": "500a07dcea0056f0fab790cdc5b0ac2b2c29b42a",
+            "sha256": "1b8813bb0bbcd08ea0b65fccce59db3098ff3acda45ea0a3174e00a7e235c66f",
+            "size": 44028
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -92,18 +97,38 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
+          "media/root-robot.jpg": {
+            "blob_sha": "42c06b425196355c8ae1edc475b98737ce5c1d08",
+            "sha256": "43f8ad4974995d6e0a3c3146f2269548b220ab302732ea0c59f35cf1ce118dab",
+            "size": 48405
+          },
+          "media/slime-mould-timelapse.webm": {
+            "blob_sha": "5e8070b2d23493559bfb333be621436d8afa3b61",
+            "sha256": "8fdaee850369a89bbbede8ea06d1e0c1ecb5883c398bca6e49d474c5093a6dd6",
+            "size": 11381106
+          },
+          "media/slime-mould.jpg": {
+            "blob_sha": "3d57dbfd102aaf531cc8e3da106882719ad6c6cd",
+            "sha256": "ca666a3e78ec849f59543453bdd43da6f942cebff9865835cee909523acbf4dc",
+            "size": 31632
+          },
+          "media/tomato-recording.jpg": {
+            "blob_sha": "b084dac4e0433c46a08ab343786a3e567e83e11d",
+            "sha256": "ef76d984778e78078d5f4cf4960af629aee445addfb572e5d766df55ba5e1482",
+            "size": 31926
+          },
           "text.md": {
             "blob_sha": "e4ed4106d13d759cf3e8b7e78b39a69701f3a6b7",
             "sha256": "797861232fe8f771942bfec77f245fafa14ba47fe98b00f930a2ddec24ebaf8a",
             "size": 2591
           },
           "visual.svg": {
-            "blob_sha": "ab648763636e33bf1e553ae801c3a5aa4a66aac5",
-            "sha256": "60a71aac034ea7f396aae8c251d07d27994ca47624e2de1f335cbcde7cc79a39",
-            "size": 832
+            "blob_sha": "f3f5c61cc5a594e887a916b86a93d0a3301d9b8a",
+            "sha256": "d546cef189cd9835b3bc1cf18a882febae759aa5d8b58546765bb05303e598d1",
+            "size": 2281005
           }
         },
-        "tree": "0c9e2628c6c91815342d841ddeedb056e4b54b1a"
+        "tree": "0195eb9d4cf33178f9578d8cdb88c55111c80b94"
       },
       "state": "live"
     },
