@@ -1,5 +1,8 @@
 name,source,file
-wide detail,https://example.org/wide-detail,media/example-detail.svg
-tall transparent detail,https://example.org/tall-detail,media/example-tall.svg
-five-second demonstration tone,https://example.org/demonstration-tone,media/example-tone.mp3
-generated test pattern,https://example.org/test-pattern,media/example-motion.mp4
+Electric car,https://www.tesla.com/en_eu/model3,media/electric-car.jpg
+km formula,https://doi.org/10.3390/su16177529,media/km-formula.svg
+model classes,https://huggingface.github.io/AIEnergyScore/,media/model-classes.svg
+Mendrisio station,https://www.sbb.ch/en/station-services/at-the-station/railway-stations/station.5305.mendrisio.html,media/mendrisio-station.jpg
+Lugano,https://www.lugano.ch/en/vivere-lugano/cultura-e-tempo-libero/turismo/,media/lugano.jpg
+GPU,https://www.nvidia.com/en-us/data-center/h100/,media/gpu.png
+reasoning off image,https://huggingface.co/blog/sasha/ai-energy-score-v2,media/reasoning-off.jpg

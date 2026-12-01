@@ -351,55 +351,67 @@
     "group-07": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "f5964bf472afbdc93795b6a06f40c0512f890a56",
-        "message": "km-formula.svg: use a static SVG without embedded code, links or animation"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-07",
       "snapshot": {
-        "commit": "176330d82033409746947dc69504c1f65f1179bc",
-        "committed_at": "2026-10-20T14:14:58Z",
+        "commit": "ab3c9d2c87a029c9031548e6368a8088a2195c2a",
+        "committed_at": "2026-12-01T16:03:27Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "eb417ebf459e8289934b79670158422157140c4d",
-            "sha256": "6080e4346ce48900a456782e4a26f3546ca4f959ca605ebded49a7428ee70e76",
-            "size": 339
+            "blob_sha": "265d0eee9711cd11aa12fdbc557b02798f2af5e4",
+            "sha256": "13c89d06eb4230a415ca47f8a24428fdab29e5a305db379c849a1ff08c3d5001",
+            "size": 640
           },
-          "media/example-detail.svg": {
-            "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
-            "sha256": "2de05b15a1989bf1534113c14ba1220ffe841eb2efb51e2f58fbe12e475505db",
-            "size": 415
+          "media/electric-car.jpg": {
+            "blob_sha": "87528243e5a5ddae8977cf7ec8b3f6a726f0142b",
+            "sha256": "f5b60c65a37985fe34d9e7fa665875320c33cfdac953b0959242f633ae68702f",
+            "size": 35511
           },
-          "media/example-motion.mp4": {
-            "blob_sha": "337fc656ffc7054da6d26d67c4c2f9651f58e92a",
-            "sha256": "af65d6c8dfb74fc7be4c7e102e33991e6391b46904a87587cd97981faeb997fd",
-            "size": 471087
+          "media/gpu.png": {
+            "blob_sha": "e9cadf9d1b61e708fa4646b3fb5c038bef78c177",
+            "sha256": "976dd46fcb005da09c04eb094ca9dbcacd731502b35cb2474d68ea1f2b45786a",
+            "size": 1921174
           },
-          "media/example-tall.svg": {
-            "blob_sha": "1e81fbfa42b82a456192d63423db106d9fbad7a8",
-            "sha256": "d339274c8302d13e91639218ec957cd772bb3f2354d384a0a4452d7536715fc6",
-            "size": 294
+          "media/km-formula.svg": {
+            "blob_sha": "f50d71de0abcf4e1b8e41aa24f5521fdb3e6958f",
+            "sha256": "52b9baa20b170aa71785b7837da2845bd59c8dc4f4bb4c2fc2db30d5263623c9",
+            "size": 1066
           },
-          "media/example-tone.mp3": {
-            "blob_sha": "750d53b10beb81e788491b7171581f8be1714a1f",
-            "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
-            "size": 20393
+          "media/lugano.jpg": {
+            "blob_sha": "6802966c76d50002c8ba1e39fdceda9283f1efa1",
+            "sha256": "a42636d7fc5b2c78c926aff4497ba89ad751950659f6e65ee80f3f4961857c95",
+            "size": 257218
+          },
+          "media/mendrisio-station.jpg": {
+            "blob_sha": "d36f06bdf39fac0315262b8d4a245cfac9dfeeeb",
+            "sha256": "9b592b9a7ea9cbbaa67d892803f3beccac9867133f15164a33e233aae3e3d93e",
+            "size": 794608
+          },
+          "media/model-classes.svg": {
+            "blob_sha": "e37579438e57f61248a6f9a69666d3824090babf",
+            "sha256": "e19dc835abb70416aee959b6f329e0d2321afd5f63718e64291b18ac2e0642e4",
+            "size": 2308
+          },
+          "media/reasoning-off.jpg": {
+            "blob_sha": "a985a3bacf0d60edd7c88744f8d67dcd5802bfd4",
+            "sha256": "86bf474af60a4d8e98a517738b9269e08a60162ce2663d782a3a13734f9b5ba4",
+            "size": 298403
           },
           "text.md": {
-            "blob_sha": "4ee8182e96eee3a32a7c7168a8e06de355fa2acd",
-            "sha256": "af33f23438ba4e769b4745cd15e8c50ebcbe9ddf1d6eda3ba66b61522c6e26b8",
-            "size": 2060
+            "blob_sha": "5d7ae9db80f04ceb1b904bf4c73ba7740b74dbc7",
+            "sha256": "ac5a1ae7b95b3436ba85b6a2e8b48f6078610ba996d323f17cdfa1e65a8b8d51",
+            "size": 3724
           },
           "visual.svg": {
-            "blob_sha": "ab648763636e33bf1e553ae801c3a5aa4a66aac5",
-            "sha256": "60a71aac034ea7f396aae8c251d07d27994ca47624e2de1f335cbcde7cc79a39",
-            "size": 832
+            "blob_sha": "59f9da611b19e27b3a9df8d4ff0b5965400f0784",
+            "sha256": "53e53f9142e28467e545bfe1a2a2f5619e3636cd3c8bda95a20f7f6592fac9a4",
+            "size": 2881898
           }
         },
-        "tree": "1b60df68b39051bc26e926df1030310d5f86a1e6"
+        "tree": "d123ab9e8214d628c6fa2fab47253a14487007f1"
       },
       "state": "live"
     },
