@@ -61,8 +61,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-02",
       "snapshot": {
-        "commit": "0923dd430be190f2401079255e678e999fd9b848",
-        "committed_at": "2026-12-01T13:55:37Z",
+        "commit": "1d07e511b0323d0e513352929e3d8bf272e3a14f",
+        "committed_at": "2026-12-01T13:57:38Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -76,6 +76,21 @@
             "blob_sha": "500a07dcea0056f0fab790cdc5b0ac2b2c29b42a",
             "sha256": "1b8813bb0bbcd08ea0b65fccce59db3098ff3acda45ea0a3174e00a7e235c66f",
             "size": 44028
+          },
+          "media/crocodile-boards.jpg": {
+            "blob_sha": "19df99979f37b9b00db3d7b3b3a1d9cbb55bed31",
+            "sha256": "ebf0787f452a98ca3ced6bbbb956cb08cae9ac37eb80f2b1cbd66c2f8e0a007a",
+            "size": 17875
+          },
+          "media/crocodile.jpg": {
+            "blob_sha": "06b0264963ef9534a427b74e68b81012e94f47e1",
+            "sha256": "e3b0e218c1efa0c3f2b46e3a4ae074ee294ae6c1169c10b00e7765c882e1e8e9",
+            "size": 34677
+          },
+          "media/dung-beetle-whale.jpg": {
+            "blob_sha": "fc253c8908cda6d22d50a246df9c9d35f59b9e3f",
+            "sha256": "892051f94b4707acdfdbbfc63092f5bae77d5756908000999b1b93393579da87",
+            "size": 111284
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -96,6 +111,16 @@
             "blob_sha": "750d53b10beb81e788491b7171581f8be1714a1f",
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
+          },
+          "media/namib-beetle.jpg": {
+            "blob_sha": "ad15802ae860bede8f9eafd44797a0886dd4d10b",
+            "sha256": "9758d927e5f95fdafd7bd1711f024524d826d5bea8648f218072740205e0481c",
+            "size": 62894
+          },
+          "media/root-robot-video.mp4": {
+            "blob_sha": "2fb57e77a096a192f0695d8e3983c6f0d2048804",
+            "sha256": "2969782f25dccc654e45248cbb046673ff7ba4f6559835d303ed6c411bd67a63",
+            "size": 8299963
           },
           "media/root-robot.jpg": {
             "blob_sha": "42c06b425196355c8ae1edc475b98737ce5c1d08",
@@ -128,7 +153,7 @@
             "size": 2281005
           }
         },
-        "tree": "f157b30ed2af0e7e25bbf104b340f796b42e481e"
+        "tree": "f2711ee91beb5738accf421b206e65ec08e7051e"
       },
       "state": "live"
     },
