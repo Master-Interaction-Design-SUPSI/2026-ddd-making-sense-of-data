@@ -3,22 +3,19 @@
     "group-01": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "12ca5c11130178208815fa6bffef2e191ab43c01",
-        "message": "/tmp/ddd-prepare-r37ukk17/.archive-prepare-0h2swyga/imports/.candidate-u0rho2t6/visual.svg: export a 1920 \u00d7 1080 canvas (viewBox=\"0 0 1920 1080\")"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-01",
       "snapshot": {
-        "commit": "498018530b93f2816162b8a473917fa1662ca9b9",
-        "committed_at": "2026-10-28T08:29:02Z",
+        "commit": "7527d8a9847f3f1d4e15a4c9bbea6a4ae297917c",
+        "committed_at": "2026-12-01T16:38:41Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "eb417ebf459e8289934b79670158422157140c4d",
-            "sha256": "6080e4346ce48900a456782e4a26f3546ca4f959ca605ebded49a7428ee70e76",
-            "size": 339
+            "blob_sha": "35e88c941089324363dd8a0be99ad44bb86e2202",
+            "sha256": "4f695fa4b89fb96fabc142ea6e1e3fa792f90a29740e0e29333c67064e6a6ef5",
+            "size": 1023
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -41,17 +38,17 @@
             "size": 20393
           },
           "text.md": {
-            "blob_sha": "e99d8d425282f4da5c2fc40da905af1188b88cdb",
-            "sha256": "64c66045d8b8a0f9a61d9773dc8200be1cb8e219bb4675fb7a06a776e46ffe45",
-            "size": 2054
+            "blob_sha": "c82c4a49850d5dd1329d937e9f7db183aca309b8",
+            "sha256": "8f4f6a9e617216870a85c159bf6a33f300b8692bd182cb3a5ab175ec59c10d1d",
+            "size": 3687
           },
           "visual.svg": {
-            "blob_sha": "ab648763636e33bf1e553ae801c3a5aa4a66aac5",
-            "sha256": "60a71aac034ea7f396aae8c251d07d27994ca47624e2de1f335cbcde7cc79a39",
-            "size": 832
+            "blob_sha": "c8992847e6eae8cce97f03ba54ed05df4c549f13",
+            "sha256": "3dfc37c614a01e419001113e61995dda87510ba5359cfa989745a7c9168f3845",
+            "size": 671190
           }
         },
-        "tree": "8905d85394f0a29cbcf644dad88f69ab77935fef"
+        "tree": "03a9bad18b8e050a8d89435b6c428860911dbcf2"
       },
       "state": "live"
     },
