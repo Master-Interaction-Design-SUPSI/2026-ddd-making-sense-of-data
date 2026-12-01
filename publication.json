@@ -61,16 +61,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-02",
       "snapshot": {
-        "commit": "84283c46a9ba92cefcdd2ea768beff266af59b43",
-        "committed_at": "2026-12-01T12:36:34Z",
+        "commit": "ab4b18d83de9f5e18fcfddee1fd3d974876ec7d7",
+        "committed_at": "2026-12-01T12:40:36Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "863cecea8aa272dfcf51902134731586f536dc5f",
-            "sha256": "e1887e1ef31c040facf7a037636dd6086c4263fe8e1d9904d3c76ae364b25089",
-            "size": 632
+            "blob_sha": "fb4815673b02c48349d9fd9a4f2a6ef8e7e8126e",
+            "sha256": "5a33df2434b2268cc2a5afde3e45164c2242771d776d7ad487fa0edf6822bc97",
+            "size": 551
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -93,9 +93,9 @@
             "size": 20393
           },
           "text.md": {
-            "blob_sha": "ab2ec4ba485b3090cc34020a0f049313519bfec1",
-            "sha256": "59cc55aee8473ea2b5f163fa9ec0495b2f5fbb740c7a22cd12089416bc127881",
-            "size": 2608
+            "blob_sha": "e4ed4106d13d759cf3e8b7e78b39a69701f3a6b7",
+            "sha256": "797861232fe8f771942bfec77f245fafa14ba47fe98b00f930a2ddec24ebaf8a",
+            "size": 2591
           },
           "visual.svg": {
             "blob_sha": "ab648763636e33bf1e553ae801c3a5aa4a66aac5",
@@ -103,7 +103,7 @@
             "size": 832
           }
         },
-        "tree": "2ec8ab799394af8d84b1db543c80b68a4baa045a"
+        "tree": "0c9e2628c6c91815342d841ddeedb056e4b54b1a"
       },
       "state": "live"
     },
