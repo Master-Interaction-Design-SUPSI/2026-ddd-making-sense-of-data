@@ -351,8 +351,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-07",
       "snapshot": {
-        "commit": "a0f054f08224bee466f84a5f01a65c61a5a21015",
-        "committed_at": "2026-12-01T23:06:18Z",
+        "commit": "3ce65a5df86da3f38e64683e550c38ec891db351",
+        "committed_at": "2026-12-01T23:50:19Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -388,9 +388,9 @@
             "size": 794608
           },
           "media/model-classes.svg": {
-            "blob_sha": "e37579438e57f61248a6f9a69666d3824090babf",
-            "sha256": "e19dc835abb70416aee959b6f329e0d2321afd5f63718e64291b18ac2e0642e4",
-            "size": 2308
+            "blob_sha": "9fcfb21521bbb0cd93661f02c8820e84b09b1496",
+            "sha256": "1fda65288958256ea01b73c815c6db47a4e8982058fb4c92975f987ae135fe41",
+            "size": 2380
           },
           "media/reasoning-off.jpg": {
             "blob_sha": "a985a3bacf0d60edd7c88744f8d67dcd5802bfd4",
@@ -408,7 +408,7 @@
             "size": 4039207
           }
         },
-        "tree": "bea6fd476ef9d31c0bdf0b6a82d4a3cac3e67eb3"
+        "tree": "94d17a1a62c9665d0b89e980fa9c810c763f0887"
       },
       "state": "live"
     },
