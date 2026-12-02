@@ -158,8 +158,8 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "01eaf143bc6f41b089e350be98d42d11b0430c7e",
-        "message": "media/Court_listener.mp4: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
+        "commit": "2530c39728116d46463a44f7add1f52e79ba4d88",
+        "message": "media/Media_player.webp: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
@@ -270,8 +270,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-05",
       "snapshot": {
-        "commit": "da99ef3d053b97ce7da790fe6af4c03915c5bdf9",
-        "committed_at": "2026-12-02T09:49:49Z",
+        "commit": "3f867d6fac60da5ec32362cc16f0003ccf71db79",
+        "committed_at": "2026-12-02T09:50:35Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -382,9 +382,9 @@
             "size": 7524240
           },
           "text.md": {
-            "blob_sha": "9c7e4687f57d0035da81e65c043c0eafb56ea39e",
-            "sha256": "d8baad3cc6259f9edfcec470d09bca0b948ea848a5bef2f76fbfbd925229dde2",
-            "size": 2372
+            "blob_sha": "33be8a04a49cdf49edaeba2c0b1bd90bcaeb06d3",
+            "sha256": "c7634a6590171f837dbebf82447e2022744536af393825b6184673be2ecfddbc",
+            "size": 2438
           },
           "visual.svg": {
             "blob_sha": "ab648763636e33bf1e553ae801c3a5aa4a66aac5",
@@ -392,7 +392,7 @@
             "size": 832
           }
         },
-        "tree": "337942d4dc738cb853d5cd0336086b294394620d"
+        "tree": "21d6a75c581464b758e2c5de6c57097b80203100"
       },
       "state": "live"
     },
