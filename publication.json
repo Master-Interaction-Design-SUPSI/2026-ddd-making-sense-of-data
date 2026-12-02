@@ -160,16 +160,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
-        "commit": "dfa53b4fa30351db3be1ba2f6ce8afe5980677ee",
-        "committed_at": "2026-12-02T11:08:01Z",
+        "commit": "b30bc8c7ad64cf7eb44016e5ff4563d0de30ff57",
+        "committed_at": "2026-12-02T11:12:24Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "075730f31c67dc63bd80d2895e00c921e01f7a22",
-            "sha256": "63cce27150a379e3b257284c3638c04a639529b1076239d46984728e19a303e5",
-            "size": 1131
+            "blob_sha": "dbf7aa2ccd77c250e40f6807ed683092f17a36c5",
+            "sha256": "9def78849c621815016f964107f19717042bd7372d77892c84e390e298145bde",
+            "size": 1261
           },
           "media/ai_lawsuit_tracker.jpg": {
             "blob_sha": "668b191295a359a0438c92bc666a088562e58c62",
@@ -221,6 +221,11 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
+          "media/fake_football.jpg": {
+            "blob_sha": "3b9a6d0789f30361797dea0641c3c7ea2b1258bb",
+            "sha256": "6c02788827e8df6fbb0e6da0c6f952b552d79cacb488fee8d97533ad6ad4e7db",
+            "size": 112763
+          },
           "media/gettyimg_vs_stabilityai.mp4": {
             "blob_sha": "d3f5a12faa99758192ecc4ed3fc22c9249232e86",
             "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
@@ -262,7 +267,7 @@
             "size": 122576
           }
         },
-        "tree": "ea1fc1e3ff8a1679d58a4e340373ca112302a224"
+        "tree": "fa3914863146acb6e4a2e3713494e01f26775e1e"
       },
       "state": "live"
     },
