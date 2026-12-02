@@ -158,8 +158,8 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "2530c39728116d46463a44f7add1f52e79ba4d88",
-        "message": "media/Media_player.webp: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
+        "commit": "c65bc2a6430bcdb526a9b8d71f01d0a0f9ccfb45",
+        "message": "visual.svg: SVG styles may reference only local # identifiers"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
