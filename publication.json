@@ -158,8 +158,8 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "7fb97b0ac15b991ac7b2dc6ef83ea2abd3969d41",
-        "message": "media/GettyImg_Vs_StabilityAI.mp4: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
+        "commit": "bdb706e51e87ba05fabc219a6619853acdc12daf",
+        "message": "media/AI-Generated_Ripoff_Songs_That_Got_Udio_and_Suno_Sued.mp3: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
