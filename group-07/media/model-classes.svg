@@ -1,22 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
-  <title>AI Energy Score model classes by size: A up to 20 billion parameters, B up to 66 billion, C more than 66 billion</title>
+  <title>AI Energy Score model size: up to 20 billion parameters (pink), up to 66 billion (violet), more than 66 billion (orange)</title>
   <rect width="1200" height="600" fill="#ffffff"/>
   <g font-family="Inter, Helvetica, Arial, sans-serif" fill="#202124">
     <text x="60" y="80" font-size="26" font-weight="700" fill="#EB0000" letter-spacing="1">MODEL SIZE · AI ENERGY SCORE CLASSES</text>
     <text x="60" y="122" font-size="26" fill="#5F6368">Parameters are the numbers a model learns. Bigger models usually drive further.</text>
     <line x1="60" y1="300" x2="1140" y2="300" stroke="#DADCE0" stroke-width="2"/>
-    <circle cx="230" cy="300" r="58" fill="#FABDFE" stroke="#ffffff" stroke-width="4"/>
-    <text x="230" y="318" font-size="50" font-weight="700" fill="#202124" text-anchor="middle">A</text>
+    <circle cx="230" cy="300" r="52" fill="#FABDFE" stroke="#ffffff" stroke-width="4"/>
     <text x="230" y="410" font-size="32" font-weight="700" text-anchor="middle">up to 20 billion</text>
     <text x="230" y="456" font-size="24" fill="#5F6368" text-anchor="middle">44 models · e.g. distilgpt2</text>
     <text x="230" y="490" font-size="24" fill="#5F6368" text-anchor="middle">6.3 m</text>
-    <circle cx="600" cy="300" r="58" fill="#6D4EFD" stroke="#ffffff" stroke-width="4"/>
-    <text x="600" y="318" font-size="50" font-weight="700" fill="#ffffff" text-anchor="middle">B</text>
+    <circle cx="600" cy="300" r="52" fill="#6D4EFD" stroke="#ffffff" stroke-width="4"/>
     <text x="600" y="410" font-size="32" font-weight="700" text-anchor="middle">up to 66 billion</text>
     <text x="600" y="456" font-size="24" fill="#5F6368" text-anchor="middle">6 models · e.g. Yi-1.5-34B</text>
     <text x="600" y="490" font-size="24" fill="#5F6368" text-anchor="middle">270.9 m</text>
-    <circle cx="970" cy="300" r="58" fill="#FB530C" stroke="#ffffff" stroke-width="4"/>
-    <text x="970" y="318" font-size="50" font-weight="700" fill="#ffffff" text-anchor="middle">C</text>
+    <circle cx="970" cy="300" r="52" fill="#FB530C" stroke="#ffffff" stroke-width="4"/>
     <text x="970" y="410" font-size="32" font-weight="700" text-anchor="middle">more than 66 billion</text>
     <text x="970" y="456" font-size="24" fill="#5F6368" text-anchor="middle">12 models · e.g. Command R+</text>
     <text x="970" y="490" font-size="24" fill="#5F6368" text-anchor="middle">16.55 km</text>
