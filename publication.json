@@ -158,8 +158,8 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "70c8ea9d0e029220d32ffd94d862767c4843e776",
-        "message": "visual.svg: SVG styles may reference only local # identifiers"
+        "commit": "7fb97b0ac15b991ac7b2dc6ef83ea2abd3969d41",
+        "message": "media/GettyImg_Vs_StabilityAI.mp4: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
