@@ -157,22 +157,44 @@
     "group-03": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "c65bc2a6430bcdb526a9b8d71f01d0a0f9ccfb45",
-        "message": "visual.svg: SVG styles may reference only local # identifiers"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
-        "commit": "46cd609e6e419bd0ff0d0242217690cca6d052f2",
-        "committed_at": "2026-12-01T21:51:29Z",
+        "commit": "af3dad75b65fda7c0d538d4d67db016333e0539a",
+        "committed_at": "2026-12-02T10:27:26Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "eb417ebf459e8289934b79670158422157140c4d",
-            "sha256": "6080e4346ce48900a456782e4a26f3546ca4f959ca605ebded49a7428ee70e76",
-            "size": 339
+            "blob_sha": "85522ba1703d73137a2a488c35cb8e7ebef0f6ca",
+            "sha256": "433aa69605bf39db5d0e998b28e1e257dba2475502bcb57e11707b26b1660412",
+            "size": 1006
+          },
+          "media/ai_lawsuit_tracker.jpg": {
+            "blob_sha": "668b191295a359a0438c92bc666a088562e58c62",
+            "sha256": "6ccae7692f9ebddb6a48d63e96544a9e0c75195bcc20473a4c52f4a970edda29",
+            "size": 453658
+          },
+          "media/book_scraping.webp": {
+            "blob_sha": "d3f5a12faa99758192ecc4ed3fc22c9249232e86",
+            "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+            "size": 2
+          },
+          "media/chatgptiseatingtheworld-ai_copyright_case_tracker.jpg": {
+            "blob_sha": "97a34dd172f916dc701ff70e2c75e0675e328e08",
+            "sha256": "4e3a980dd7a1eb6674fcc6fe4a96f5ebd46fe71d4ff111b2811a8b3c06d7b4e2",
+            "size": 307428
+          },
+          "media/complaint.jpg": {
+            "blob_sha": "fdce18267dc16b10bca2352ac9ec53600ec0cd34",
+            "sha256": "026177a59a043d114444bb0f20e531f9de930f93d1d71c56d2c50dc1047a72e0",
+            "size": 1401806
+          },
+          "media/court_listener.mp4": {
+            "blob_sha": "d3f5a12faa99758192ecc4ed3fc22c9249232e86",
+            "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+            "size": 2
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -194,18 +216,43 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
+          "media/gettyimg_vs_stabilityai.mp4": {
+            "blob_sha": "d3f5a12faa99758192ecc4ed3fc22c9249232e86",
+            "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+            "size": 2
+          },
+          "media/media_player.webp": {
+            "blob_sha": "ac5a55b4df16da201c2384c43ef1f9687a33ea66",
+            "sha256": "66b0a909ee12ee6109cc7f698d225ed5f1be8c9d04824b6d3a92a450c1aa9117",
+            "size": 2036706
+          },
+          "media/plsn_december_2025.jpg": {
+            "blob_sha": "f4475eea962a0001803929a79d9bfd282d8a1105",
+            "sha256": "a3df2b7eadb736791f54f09f7c17a660e83e95c98514dd2fe6c8641b309d0a82",
+            "size": 1392193
+          },
+          "media/ripoff_songs_that_got_udio_and_suno_sued.mp3": {
+            "blob_sha": "a78f2bf61517ba70de56fc1d5eabbb2f3b3f8171",
+            "sha256": "2d13544e46e51494c9ef16a6084196059933b3dc25ec080962ed7c938d8ad686",
+            "size": 4311497
+          },
+          "media/stolen_music.webm": {
+            "blob_sha": "d3f5a12faa99758192ecc4ed3fc22c9249232e86",
+            "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+            "size": 2
+          },
           "text.md": {
-            "blob_sha": "54a7da718be5e37a824950f45cdec0f69453a935",
-            "sha256": "31d8a86f513af93a81fa617eef78f94d11b77346bcb12bfce5411d3aed136129",
-            "size": 2108
+            "blob_sha": "4bec79503c87c85d608348ba02e62a4ca54b9548",
+            "sha256": "b37ab7e1adc88d50cadfb8b29d5c74b3399eac308e4fba8b8627e78ab1387f01",
+            "size": 1630
           },
           "visual.svg": {
-            "blob_sha": "ab648763636e33bf1e553ae801c3a5aa4a66aac5",
-            "sha256": "60a71aac034ea7f396aae8c251d07d27994ca47624e2de1f335cbcde7cc79a39",
-            "size": 832
+            "blob_sha": "ba8db1fac76ce619a3be897bfd7f424d4c5a1d36",
+            "sha256": "9f23c113fd9abab198d72ead226cfc302abe0ccde5382f01c371788270b9af0d",
+            "size": 122759
           }
         },
-        "tree": "444c97f4d998a04d57c9e37df96187e7fb80ce02"
+        "tree": "d259f4ad00101ee9d3684c0634174c2947a11549"
       },
       "state": "live"
     },

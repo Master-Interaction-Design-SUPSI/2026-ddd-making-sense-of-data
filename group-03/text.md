@@ -1,9 +1,13 @@
 ---
 title: From human creation to artificial generation
-authors: Group 3
+authors: Group 3 - Noemi Ciaravolo e Vacondio Valeria Irene
 ---
 
-Artificial intelligence is often presented as a technology capable of generating original content, seemingly detached from the material processes and human labour that make it possible. Yet behind these outputs lies an extensive body of human creativity: books, images, music, films, journalistic articles and other cultural works. This research explores one dimension of the Materialities of AI: the collection and incorporation of human-created works into AI systems, and the implications for consent, ownership, recognition and compensation.
-Through the analysis of 98 copyright-related lawsuits involving major AI companies, it asks: What happens to human-created works in the process of AI development, and what do copyright disputes reveal about their appropriation? The dataset documents the actors, copyrighted materials, alleged extraction methods and detection techniques involved in these disputes. It draws on publicly available court filings, legal records and secondary sources, including CourtListener, Mishcon de Reya's Generative AI Intellectual Property Cases Tracker and the Copyright Alliance's AI Copyright Court Cases database.
-The findings reveal recurring patterns in how human-created works are collected and incorporated into AI systems across different creative sectors. They highlight the widespread reliance on digital content acquisition practices, particularly web scraping and crawling, and the difficulties of tracing the use of copyrighted material once it becomes part of AI training processes. Copyright disputes emerge as a means through which creators and rights holders attempt to uncover, document and challenge these practices, making visible the often-obscured relationship between human creative labour and AI development.
-By tracing these disputes, the research makes visible the human and cultural resources underpinning AI development, challenging the narrative of machine-generated creativity as autonomous and questioning whose creative labour makes artificial generation possible.
+
+**Artificial intelligence** is often presented as a technology capable of generating original content, seemingly detached from the **human creativity and material processes** behind it. Yet its development relies on an extensive body of human-created works. From debates on artistic authorship to visual similarities between original and generated content, this research explores the **appropriation of human creativity** in AI development.
+
+Through the analysis of **98 copyright-related lawsuits** involving major AI companies, it asks: *What happens to human-created works in AI development, and what do copyright disputes reveal about their appropriation?* The dataset documents the actors, protected materials, alleged acquisition methods and detection techniques involved. It draws on court records, legal databases, legal trackers and journalistic investigations.
+
+The cases reveal different forms of alleged appropriation: from image collections and artistic styles to books and music. Their broader context emerges through visual and audiovisual evidence.
+
+The findings highlight the prevalence of **digital content acquisition practices**, particularly web scraping and crawling, and the difficulty of tracing copyrighted works within training processes. Tools such as Have I Been Trained? illustrate attempts to make these traces visible. By examining these disputes, the research questions the narrative of **autonomous machine creativity** and whose labour makes artificial generation possible.
