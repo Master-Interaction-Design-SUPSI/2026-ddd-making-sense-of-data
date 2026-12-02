@@ -158,8 +158,8 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "5838d82b4430dc3ca9ca28924d572de9b6eeeacf",
-        "message": "media/AI-Generated_Ripoff_Songs_That_Got_Udio_and_Suno_Sued.mp3: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
+        "commit": "a7ecf88027ee00dd9ac5f928f5b715e1fef79aae",
+        "message": "media/Book_scaping.webp: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
@@ -605,8 +605,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-11",
       "snapshot": {
-        "commit": "9dee7f10a77649c488f78e8dd288a8f2c7e2edfd",
-        "committed_at": "2026-11-25T08:48:50Z",
+        "commit": "7459d325deea0ca24f299a85676389214ea2bed9",
+        "committed_at": "2026-12-02T09:42:19Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -637,9 +637,9 @@
             "size": 20393
           },
           "text.md": {
-            "blob_sha": "bc805efb678dbcbbf07c1fa310897c256e641c3e",
-            "sha256": "5aa356391387a5d629f4245d70e55a2bb63a66c8fb67c6f9e494a2ea02111a01",
-            "size": 2066
+            "blob_sha": "faf3cb4929365f40b7f1aab62f5eea52e47281c5",
+            "sha256": "b0a52153a3ae6dd0b05f38328359ff01c1d247458c86cb21e8d984b7da8a580f",
+            "size": 1214
           },
           "visual.svg": {
             "blob_sha": "ab648763636e33bf1e553ae801c3a5aa4a66aac5",
@@ -647,7 +647,7 @@
             "size": 832
           }
         },
-        "tree": "0b3f621a1574ce3a9129dbafefda31d5e958f66d"
+        "tree": "05a2a3e33e5fdef1c40b413297862d9ba5036d7d"
       },
       "state": "live"
     },
