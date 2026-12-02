@@ -158,8 +158,8 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "664b1c35653c2c562be2c9182577a6cfbba7dee9",
-        "message": "media/Book_scaping.webp: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
+        "commit": "01eaf143bc6f41b089e350be98d42d11b0430c7e",
+        "message": "media/Court_listener.mp4: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
@@ -270,16 +270,51 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-05",
       "snapshot": {
-        "commit": "3e42ed25af8092b91b2f97c1ec865500a003d430",
-        "committed_at": "2026-12-02T09:36:30Z",
+        "commit": "da99ef3d053b97ce7da790fe6af4c03915c5bdf9",
+        "committed_at": "2026-12-02T09:49:49Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "eb417ebf459e8289934b79670158422157140c4d",
-            "sha256": "6080e4346ce48900a456782e4a26f3546ca4f959ca605ebded49a7428ee70e76",
-            "size": 339
+            "blob_sha": "cff83722e54e7e32ea24507db78eb5d09a27bcf6",
+            "sha256": "8f3ff90060f9d9168a913f4672d1ac241eb417c84f826edcac85d889b9c004f1",
+            "size": 1936
+          },
+          "media/construction-aerial-april-2026.jpg": {
+            "blob_sha": "9ff6103e8dbd6773e348075f07c880d85787ac48",
+            "sha256": "47f514fcd842dfc2108b7c5a4a11cf2a8c4ef6cf33b429008baffc66eeab4deb",
+            "size": 229934
+          },
+          "media/construction-aerial-google-forest.jpg": {
+            "blob_sha": "8c504044b537f7fbd8343fe82859b74546834936",
+            "sha256": "0ca1355e658d68f51a17fe8136f9b4ca27bbd2189477bffbc182a4b649ab72f9",
+            "size": 200976
+          },
+          "media/construction-site-expansion.jpg": {
+            "blob_sha": "f1840cb87147b6d90e056981e46fd80b6838bc8d",
+            "sha256": "eae8ec319d71dec32fb5371b3345dd8afb3a20db15113ebd78f051e5e29279cb",
+            "size": 375869
+          },
+          "media/construction-site-orf.jpg": {
+            "blob_sha": "aa1cb31c256954e889b8b9163158b289abbaa6ad",
+            "sha256": "62ed53aa29fce68c91e729bcda35b7ff023369b7997cf777f9fc0c34c006d88a",
+            "size": 175858
+          },
+          "media/construction-site-science-orf.jpg": {
+            "blob_sha": "18750ba6ff377ad21fa7422c2e7869184f36ddce",
+            "sha256": "97f2b038dfef5bc56fab5a1f6a78ee39f7487dcecf936365b3174105ec5d8302",
+            "size": 197500
+          },
+          "media/enns-muehlrading.jpg": {
+            "blob_sha": "c34efecd1cd2c8ff801366c395e2c5165a52738c",
+            "sha256": "81a8ca0db5e6e6adc1aaa936482add501dc34fa0d1c8a7535f15519edc16f829",
+            "size": 259041
+          },
+          "media/ernsthofen-substation.jpg": {
+            "blob_sha": "00e0e956b76886dfda787d9e57fc5d5cb7d82456",
+            "sha256": "18d9f50103d0fdd7965ee0585cc22ff74516ae927193a3db4301a4cf8249dc39",
+            "size": 371406
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -301,6 +336,51 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
+          "media/google-office-rendering.webp": {
+            "blob_sha": "ad986398d382723889901e96b9d9ba2e2ef1be8a",
+            "sha256": "8eea1fe8ff41bdc175a2626a6c3caf5787bffb08c77f98f7d5c6cac1e9dd85bd",
+            "size": 399036
+          },
+          "media/google-rendering-aerial.png": {
+            "blob_sha": "494f1c024115db0953f77d114bbf329e8a9c3597",
+            "sha256": "b67a7ce52b041b68a56b214484506a6803cfb573bb66808dda9feebbe94afda4",
+            "size": 1895967
+          },
+          "media/google-rendering-cooling.jpg": {
+            "blob_sha": "21f9f806f5354a1fe68388ceb3b392ce2e361979",
+            "sha256": "bee7126d503d9085de5a90c6fb4742c1b887e3fa4df55818c8f2f8886a60c97c",
+            "size": 191932
+          },
+          "media/kronstorf-town-hall.jpg": {
+            "blob_sha": "7352715062655c1327a6ebdfe8c02bb99d39b623",
+            "sha256": "58d7ec21bed1f332236e6d6b53d582df5ae0105f61d74b941cde818f6b35cfe3",
+            "size": 307305
+          },
+          "media/power-lines-construction.jpg": {
+            "blob_sha": "a121723d60e29b2813b6d0db11a19964c725ca98",
+            "sha256": "618b17c9e751bbfa09c3bcc95c8b927483582ed1cf9cafbd37dd22572cae040f",
+            "size": 266926
+          },
+          "media/protest-aerial-july-2026.jpg": {
+            "blob_sha": "93daefe6ba2c4127d6b112a48a83325146a4e754",
+            "sha256": "730bc05caa2ce6da514448dc7c091e4de508d3d7538d3b0253e908f0aa0c4e35",
+            "size": 217562
+          },
+          "media/voestalpine-eaf-construction.jpg": {
+            "blob_sha": "1c69dae10b19175749d2568233d3e9adbcadd99d",
+            "sha256": "a37e7c0ae54051f434ecb0e17cc18612edd5d1d2ed681eef87b5039c661806f3",
+            "size": 275370
+          },
+          "media/wetlands-icpdr.jpg": {
+            "blob_sha": "c002668705c353af81da82b7af78bd2ec3fed26c",
+            "sha256": "2d2a7e7a73bd0498f8d84228a877761321813bae055dc2256047c1f6355bfe54",
+            "size": 217076
+          },
+          "media/wiener-zeitung-illustration.jpg": {
+            "blob_sha": "091e7ddf8807a8d2efb55cfa6ce28f771cba416e",
+            "sha256": "54899522fb53844fca90dbe8edb020b3aeb6f140935587fc8c72bcd13c2d4cb1",
+            "size": 7524240
+          },
           "text.md": {
             "blob_sha": "9c7e4687f57d0035da81e65c043c0eafb56ea39e",
             "sha256": "d8baad3cc6259f9edfcec470d09bca0b948ea848a5bef2f76fbfbd925229dde2",
@@ -312,7 +392,7 @@
             "size": 832
           }
         },
-        "tree": "cbf8f4b48395b8702b841a974d03845535255055"
+        "tree": "337942d4dc738cb853d5cd0336086b294394620d"
       },
       "state": "live"
     },
@@ -605,8 +685,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-11",
       "snapshot": {
-        "commit": "7459d325deea0ca24f299a85676389214ea2bed9",
-        "committed_at": "2026-12-02T09:42:19Z",
+        "commit": "ddfde69b1346c62017f2c476621fa330a88497e4",
+        "committed_at": "2026-12-02T09:48:58Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -642,12 +722,12 @@
             "size": 1214
           },
           "visual.svg": {
-            "blob_sha": "ab648763636e33bf1e553ae801c3a5aa4a66aac5",
-            "sha256": "60a71aac034ea7f396aae8c251d07d27994ca47624e2de1f335cbcde7cc79a39",
-            "size": 832
+            "blob_sha": "f7802015541982f9436b070d26db7c31af668c7b",
+            "sha256": "0af9052e7c1d9ac28ca47a90e3d930c904d1c1286253e6e13f886e93ec562359",
+            "size": 2471619
           }
         },
-        "tree": "05a2a3e33e5fdef1c40b413297862d9ba5036d7d"
+        "tree": "f902eaa7991efc0f59a1ac5e14f023ba87e9e3a8"
       },
       "state": "live"
     },
