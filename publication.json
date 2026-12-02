@@ -157,7 +157,10 @@
     "group-03": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "70c8ea9d0e029220d32ffd94d862767c4843e776",
+        "message": "visual.svg: SVG styles may reference only local # identifiers"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
         "commit": "46cd609e6e419bd0ff0d0242217690cca6d052f2",
