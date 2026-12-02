@@ -157,7 +157,10 @@
     "group-03": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "7a0728d9fe79efe5c617dde58b9b940a8a67b53c",
+        "message": "media.csv line 11: the source must be a full http:// or https:// link"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
         "commit": "bd480e77acd583ff05c1646bf4125c08690bbb78",
