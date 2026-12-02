@@ -158,7 +158,7 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "b47b48107efa24c70bc8b085bc317d5fb2ed8ffa",
+        "commit": "089296f426ad95065e000bc54696388087e21b1c",
         "message": "media/AI-Generated_Ripoff_Songs_That_Got_Udio_and_Suno_Sued.mp3: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
