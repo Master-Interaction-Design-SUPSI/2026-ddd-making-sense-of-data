@@ -160,15 +160,15 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
-        "commit": "c3454b21cf82bbe1a6dc6fedfc45f122d7033c23",
-        "committed_at": "2026-12-02T11:28:05Z",
+        "commit": "8136547f91b1add726fbd932d5d7647dd76b80c8",
+        "committed_at": "2026-12-02T11:33:47Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "1f94e74a9f6fe3e5c60a9e287a1ad4c489ae4e1f",
-            "sha256": "780ef3cacca864b96c18548056bafcda30fe72da3f2ba59b84d031e2c6604e39",
+            "blob_sha": "1186ee657619d3273bf0493837183175fb549d9f",
+            "sha256": "4d9d1b3ae6812ffde4fd08c150e49a5787fcac01f4651cbc2492c5cd5169f70e",
             "size": 1833
           },
           "media/ai_lawsuit_tracker.jpg": {
@@ -272,7 +272,7 @@
             "size": 122576
           }
         },
-        "tree": "87663cc514a394218b1fc63f808634dfef4ea2de"
+        "tree": "d8759810123fd8e6fdff88dfaaf419952fbb8726"
       },
       "state": "live"
     },
