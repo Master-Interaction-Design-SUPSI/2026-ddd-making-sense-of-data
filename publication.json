@@ -158,7 +158,7 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "a7ecf88027ee00dd9ac5f928f5b715e1fef79aae",
+        "commit": "664b1c35653c2c562be2c9182577a6cfbba7dee9",
         "message": "media/Book_scaping.webp: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
