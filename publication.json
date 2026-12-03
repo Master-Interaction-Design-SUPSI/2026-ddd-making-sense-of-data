@@ -633,7 +633,7 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "f36291489dca11b742382c1bb7d2e3cd4ead885c",
+        "commit": "3baf05c80a372bd7b9cca6c45edd1ec97ae9eab7",
         "message": "media/hair and disguises.jpg: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-09",
