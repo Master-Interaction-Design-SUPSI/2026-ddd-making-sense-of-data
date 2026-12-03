@@ -635,16 +635,21 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-09",
       "snapshot": {
-        "commit": "489edfecdf9fdecb2bad4200d082a62cfaf394f9",
-        "committed_at": "2026-12-03T14:04:40Z",
+        "commit": "c426846366a09678cd638aeb706e577aecd11879",
+        "committed_at": "2026-12-03T14:22:35Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "bde3efe1b8ff22e395cd299ba8b6dce9ddf2a306",
-            "sha256": "a3b3320fab7c00ee6baff5075532e8ab70610a796e2bef4ff2761e28187001cd",
-            "size": 500
+            "blob_sha": "392ab18d4c6de45708d57016c448a595a2a3dbc5",
+            "sha256": "0a241fcc600db5242402a1b5c6383acea7b7f2a4cd12500c729a27f3aee55c4f",
+            "size": 535
+          },
+          "media/adversarial-sign.mov": {
+            "blob_sha": "a2542d8f986e3a83fdf3cf74f16db26d8d7a98e7",
+            "sha256": "55ba2301904dbd788c20dd97f0f9b88a1c02a86638f01a0bbadffbaa5a45838a",
+            "size": 11924853
           },
           "media/ai-makeup.jpeg": {
             "blob_sha": "cd07bc4dc05a27fa34b472c1d0db56482f6460da",
@@ -697,7 +702,7 @@
             "size": 1231257
           }
         },
-        "tree": "3448fb3b7c05913c94b4a6624680876164476fd6"
+        "tree": "dafdfabf346e57de4750419d459c26696dfe8d4d"
       },
       "state": "live"
     },
