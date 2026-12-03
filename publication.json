@@ -632,22 +632,19 @@
     "group-09": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "f83159b30825433eceb5e52f30fc947d492ae66f",
-        "message": "visual.svg: use a static SVG without embedded code, links or animation"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-09",
       "snapshot": {
-        "commit": "4cbd0223f7145d8b86172ace7bae093a6b74535f",
-        "committed_at": "2026-10-20T14:14:16Z",
+        "commit": "04c9e1c553dbc1a1b7b4912279cb8ace5bcc6109",
+        "committed_at": "2026-12-03T12:43:23Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "eb417ebf459e8289934b79670158422157140c4d",
-            "sha256": "6080e4346ce48900a456782e4a26f3546ca4f959ca605ebded49a7428ee70e76",
-            "size": 339
+            "blob_sha": "5cf1dd410bc1b9d49b456708b7c2bee9e2adaa6e",
+            "sha256": "30b5e89c819ec46a5d0543f80b76e77ae3a38b5482d263b48de9d95629809df0",
+            "size": 248
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -670,17 +667,17 @@
             "size": 20393
           },
           "text.md": {
-            "blob_sha": "4ee8182e96eee3a32a7c7168a8e06de355fa2acd",
-            "sha256": "af33f23438ba4e769b4745cd15e8c50ebcbe9ddf1d6eda3ba66b61522c6e26b8",
-            "size": 2060
+            "blob_sha": "2c51cf18a3b11dbf95952fe67999a6553c447880",
+            "sha256": "61250bd1aa164653ddb1d65c67736f50d795dbdaf16efd30ea9e596bda11d5c9",
+            "size": 3680
           },
           "visual.svg": {
-            "blob_sha": "ab648763636e33bf1e553ae801c3a5aa4a66aac5",
-            "sha256": "60a71aac034ea7f396aae8c251d07d27994ca47624e2de1f335cbcde7cc79a39",
-            "size": 832
+            "blob_sha": "a873acfcf21e84aba145d4bb67aae59cc1060293",
+            "sha256": "032ebe62e1339145b032cc4042065784052a021d255c841360146a4bbb90ef94",
+            "size": 31085
           }
         },
-        "tree": "1b60df68b39051bc26e926df1030310d5f86a1e6"
+        "tree": "7d96e69e00a3c2d8fda6ccd4cb0795e227c1d73b"
       },
       "state": "live"
     },

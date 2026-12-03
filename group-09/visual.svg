@@ -1,18 +1,205 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
-  <title>Demonstration — invented values: 20, 35 and 50</title>
-  <rect width="1920" height="1080" fill="#f7f6f2"/>
-  <g fill="#202724" font-family="sans-serif">
-    <text x="120" y="140" font-size="58">DEMONSTRATION — INVENTED DATA</text>
-    <text x="120" y="210" font-size="32">Replace this visual with your group's own work.</text>
-  </g>
-  <g fill="#116964">
-    <rect x="300" y="650" width="300" height="200"/>
-    <rect x="800" y="500" width="300" height="350"/>
-    <rect x="1300" y="350" width="300" height="500"/>
-  </g>
-  <g fill="#202724" font-family="sans-serif" font-size="42" text-anchor="middle">
-    <text x="450" y="920">20</text>
-    <text x="950" y="920">35</text>
-    <text x="1450" y="920">50</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" font-family="Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1920" height="1080" fill="#12203b"/>
+<text x="60" y="52" font-size="22" font-weight="700" fill="#ffffff">Camouflage vs. the AI</text>
+<text x="60" y="74" font-size="13" fill="#8fa3c7">8 families · 15 techniques · 110 examples found</text>
+<text x="150" y="104" font-size="11" font-weight="700" fill="#5fe3d0" letter-spacing="1.5">FAMILY</text>
+<text x="228" y="104" font-size="10.5" fill="#8fa3c7">how it fools the AI</text>
+<text x="420" y="104" font-size="11" font-weight="700" fill="#5fe3d0" letter-spacing="1.5">TECHNIQUE</text>
+<text x="512" y="104" font-size="10.5" fill="#8fa3c7">the method used</text>
+<text x="700" y="104" font-size="11" font-weight="700" fill="#5fe3d0" letter-spacing="1.5">EXAMPLES FOUND</text>
+<path d="M122,615.0 C166,615.0 112,256.0 150,256.0" stroke="#e8739a" stroke-opacity=".75" stroke-width="1.6" fill="none"/>
+<path d="M360,256.0 C390,256.0 385,213.0 416,213.0" stroke="#e8739a" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<path d="M666,213.0 C685,213.0 678,156.0 696,156.0" stroke="#e8739a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,213.0 C685,213.0 678,175.0 696,175.0" stroke="#e8739a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,213.0 C685,213.0 678,194.0 696,194.0" stroke="#e8739a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,213.0 C685,213.0 678,213.0 696,213.0" stroke="#e8739a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,213.0 C685,213.0 678,232.0 696,232.0" stroke="#e8739a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,213.0 C685,213.0 678,251.0 696,251.0" stroke="#e8739a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,213.0 C685,213.0 678,270.0 696,270.0" stroke="#e8739a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M360,256.0 C390,256.0 385,299.0 416,299.0" stroke="#e8739a" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<path d="M666,299.0 C685,299.0 678,299.0 696,299.0" stroke="#e8739a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M122,615.0 C166,615.0 112,424.0 150,424.0" stroke="#e8917a" stroke-opacity=".75" stroke-width="1.6" fill="none"/>
+<path d="M360,424.0 C390,424.0 385,366.5 416,366.5" stroke="#e8917a" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<path d="M666,366.5 C685,366.5 678,338.0 696,338.0" stroke="#e8917a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,366.5 C685,366.5 678,357.0 696,357.0" stroke="#e8917a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,366.5 C685,366.5 678,376.0 696,376.0" stroke="#e8917a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,366.5 C685,366.5 678,395.0 696,395.0" stroke="#e8917a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M360,424.0 C390,424.0 385,433.5 416,433.5" stroke="#e8917a" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<path d="M666,433.5 C685,433.5 678,424.0 696,424.0" stroke="#e8917a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,433.5 C685,433.5 678,443.0 696,443.0" stroke="#e8917a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M360,424.0 C390,424.0 385,481.5 416,481.5" stroke="#e8917a" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<path d="M666,481.5 C685,481.5 678,472.0 696,472.0" stroke="#e8917a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,481.5 C685,481.5 678,491.0 696,491.0" stroke="#e8917a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M122,615.0 C166,615.0 112,558.75 150,558.75" stroke="#e8c06a" stroke-opacity=".75" stroke-width="1.6" fill="none"/>
+<path d="M360,558.75 C390,558.75 385,539.5 416,539.5" stroke="#e8c06a" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<path d="M666,539.5 C685,539.5 678,530.0 696,530.0" stroke="#e8c06a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,539.5 C685,539.5 678,549.0 696,549.0" stroke="#e8c06a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M360,558.75 C390,558.75 385,578.0 416,578.0" stroke="#e8c06a" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<path d="M666,578.0 C685,578.0 678,578.0 696,578.0" stroke="#e8c06a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M122,615.0 C166,615.0 112,674.25 150,674.25" stroke="#a3e36a" stroke-opacity=".75" stroke-width="1.6" fill="none"/>
+<path d="M360,674.25 C390,674.25 385,645.5 416,645.5" stroke="#a3e36a" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<path d="M666,645.5 C685,645.5 678,617.0 696,617.0" stroke="#a3e36a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,645.5 C685,645.5 678,636.0 696,636.0" stroke="#a3e36a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,645.5 C685,645.5 678,655.0 696,655.0" stroke="#a3e36a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,645.5 C685,645.5 678,674.0 696,674.0" stroke="#a3e36a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M360,674.25 C390,674.25 385,703.0 416,703.0" stroke="#a3e36a" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<path d="M666,703.0 C685,703.0 678,703.0 696,703.0" stroke="#a3e36a" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M122,615.0 C166,615.0 112,742.0 150,742.0" stroke="#5fe3b8" stroke-opacity=".75" stroke-width="1.6" fill="none"/>
+<path d="M360,742.0 C390,742.0 385,742.0 416,742.0" stroke="#5fe3b8" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<path d="M666,742.0 C685,742.0 678,742.0 696,742.0" stroke="#5fe3b8" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M122,615.0 C166,615.0 112,790.5 150,790.5" stroke="#72d9ea" stroke-opacity=".75" stroke-width="1.6" fill="none"/>
+<path d="M360,790.5 C390,790.5 385,790.5 416,790.5" stroke="#72d9ea" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<path d="M666,790.5 C685,790.5 678,781.0 696,781.0" stroke="#72d9ea" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,790.5 C685,790.5 678,800.0 696,800.0" stroke="#72d9ea" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M122,615.0 C166,615.0 112,891.75 150,891.75" stroke="#6fa3ea" stroke-opacity=".75" stroke-width="1.6" fill="none"/>
+<path d="M360,891.75 C390,891.75 385,848.5 416,848.5" stroke="#6fa3ea" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<path d="M666,848.5 C685,848.5 678,839.0 696,839.0" stroke="#6fa3ea" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,848.5 C685,848.5 678,858.0 696,858.0" stroke="#6fa3ea" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M360,891.75 C390,891.75 385,896.5 416,896.5" stroke="#6fa3ea" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<path d="M666,896.5 C685,896.5 678,887.0 696,887.0" stroke="#6fa3ea" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M666,896.5 C685,896.5 678,906.0 696,906.0" stroke="#6fa3ea" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M360,891.75 C390,891.75 385,935.0 416,935.0" stroke="#6fa3ea" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<path d="M666,935.0 C685,935.0 678,935.0 696,935.0" stroke="#6fa3ea" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<path d="M122,615.0 C166,615.0 112,974.0 150,974.0" stroke="#a46fe8" stroke-opacity=".75" stroke-width="1.6" fill="none"/>
+<path d="M360,974.0 C390,974.0 385,974.0 416,974.0" stroke="#a46fe8" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<path d="M666,974.0 C685,974.0 678,974.0 696,974.0" stroke="#a46fe8" stroke-opacity=".35" stroke-width="1" fill="none"/>
+<circle cx="76" cy="615.0" r="46" fill="#0b1630" stroke="#5fe3d0" stroke-width="2.5"/><text x="76" y="613.0" font-size="11.5" font-weight="700" fill="#5fe3d0" text-anchor="middle">CAMOUFLAGE</text><text x="76" y="628.0" font-size="9" fill="#8fa3c7" text-anchor="middle">VS. THE AI</text>
+<rect x="150" y="232.0" width="210" height="48" rx="9" fill="#e8739a"/><text x="255" y="253.0" font-size="14.5" font-weight="700" fill="#12203b" text-anchor="middle">Face paint &amp; makeup</text><text x="255" y="269.0" font-size="8.5" fill="#12203b" fill-opacity=".75" text-anchor="middle" letter-spacing=".8">DAZZLE MAKEUP</text>
+<rect x="416" y="198.0" width="250" height="30" rx="7" fill="#3c304e" stroke="#e8739a" stroke-width="1.4"/><text x="541" y="217.5" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Asymmetry and High contrast</text>
+<rect x="416" y="284.0" width="250" height="30" rx="7" fill="#3c304e" stroke="#e8739a" stroke-width="1.4"/><text x="541" y="303.5" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">AI-generated adversarial makeup</text>
+<rect x="150" y="400.0" width="210" height="48" rx="9" fill="#e8917a"/><text x="255" y="421.0" font-size="14.5" font-weight="700" fill="#12203b" text-anchor="middle">Covering the face</text><text x="255" y="437.0" font-size="8.5" fill="#12203b" fill-opacity=".75" text-anchor="middle" letter-spacing=".8">OCCLUSION</text>
+<rect x="416" y="351.5" width="250" height="30" rx="7" fill="#3c3647" stroke="#e8917a" stroke-width="1.4"/><text x="541" y="371.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Masks and face coverings</text>
+<rect x="416" y="418.5" width="250" height="30" rx="7" fill="#3c3647" stroke="#e8917a" stroke-width="1.4"/><text x="541" y="438.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Hair, beard, disguises</text>
+<rect x="416" y="466.5" width="250" height="30" rx="7" fill="#3c3647" stroke="#e8917a" stroke-width="1.4"/><text x="541" y="486.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Glasses and stickers</text>
+<rect x="150" y="534.75" width="210" height="48" rx="9" fill="#e8c06a"/><text x="255" y="555.75" font-size="14.5" font-weight="700" fill="#12203b" text-anchor="middle">Prosthetics &amp; masks</text><text x="255" y="571.75" font-size="8.5" fill="#12203b" fill-opacity=".75" text-anchor="middle" letter-spacing=".8">IDENTITY / PROSTHETICS</text>
+<rect x="416" y="524.5" width="250" height="30" rx="7" fill="#3c4044" stroke="#e8c06a" stroke-width="1.4"/><text x="541" y="544.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">3D prosthetics</text>
+<rect x="416" y="563.0" width="250" height="30" rx="7" fill="#3c4044" stroke="#e8c06a" stroke-width="1.4"/><text x="541" y="582.5" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Masks and face coverings</text>
+<rect x="150" y="650.25" width="210" height="48" rx="9" fill="#a3e36a"/><text x="255" y="671.25" font-size="14.5" font-weight="700" fill="#12203b" text-anchor="middle">Printed patterns</text><text x="255" y="687.25" font-size="8.5" fill="#12203b" fill-opacity=".75" text-anchor="middle" letter-spacing=".8">ADVERSARIAL PATTERN</text>
+<rect x="416" y="630.5" width="250" height="30" rx="7" fill="#2f4744" stroke="#a3e36a" stroke-width="1.4"/><text x="541" y="650.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Printed garments</text>
+<rect x="416" y="688.0" width="250" height="30" rx="7" fill="#2f4744" stroke="#a3e36a" stroke-width="1.4"/><text x="541" y="707.5" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Patches and stickers</text>
+<rect x="150" y="718.0" width="210" height="48" rx="9" fill="#5fe3b8"/><text x="255" y="739.0" font-size="14.5" font-weight="700" fill="#12203b" text-anchor="middle">Decoy faces on fabric</text><text x="255" y="755.0" font-size="8.5" fill="#12203b" fill-opacity=".75" text-anchor="middle" letter-spacing=".8">OVERLOAD (FALSE POSITIVES)</text>
+<rect x="416" y="727.0" width="250" height="30" rx="7" fill="#214754" stroke="#5fe3b8" stroke-width="1.4"/><text x="541" y="746.5" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Fake faces on textiles</text>
+<rect x="150" y="766.5" width="210" height="48" rx="9" fill="#72d9ea"/><text x="255" y="787.5" font-size="14.5" font-weight="700" fill="#12203b" text-anchor="middle">Heat</text><text x="255" y="803.5" font-size="8.5" fill="#12203b" fill-opacity=".75" text-anchor="middle" letter-spacing=".8">THERMAL</text>
+<rect x="416" y="775.5" width="250" height="30" rx="7" fill="#25455e" stroke="#72d9ea" stroke-width="1.4"/><text x="541" y="795.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Thermal-reflective fabrics</text>
+<rect x="150" y="867.75" width="210" height="48" rx="9" fill="#6fa3ea"/><text x="255" y="888.75" font-size="14.5" font-weight="700" fill="#12203b" text-anchor="middle">Light &amp; reflections</text><text x="255" y="904.75" font-size="8.5" fill="#12203b" fill-opacity=".75" text-anchor="middle" letter-spacing=".8">OPTICAL / LIGHT / INFRARED</text>
+<rect x="416" y="833.5" width="250" height="30" rx="7" fill="#243a5e" stroke="#6fa3ea" stroke-width="1.4"/><text x="541" y="853.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Reflective materials</text>
+<rect x="416" y="881.5" width="250" height="30" rx="7" fill="#243a5e" stroke="#6fa3ea" stroke-width="1.4"/><text x="541" y="901.0" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">IR lenses and LEDs</text>
+<rect x="416" y="920.0" width="250" height="30" rx="7" fill="#243a5e" stroke="#6fa3ea" stroke-width="1.4"/><text x="541" y="939.5" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Face projection</text>
+<rect x="150" y="950.0" width="210" height="48" rx="9" fill="#a46fe8"/><text x="255" y="971.0" font-size="14.5" font-weight="700" fill="#12203b" text-anchor="middle">Digital tricks</text><text x="255" y="987.0" font-size="8.5" fill="#12203b" fill-opacity=".75" text-anchor="middle" letter-spacing=".8">DIGITAL</text>
+<rect x="416" y="959.0" width="250" height="30" rx="7" fill="#2f2f5d" stroke="#a46fe8" stroke-width="1.4"/><text x="541" y="978.5" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Image cloaking / software attack</text>
+<circle cx="701" cy="156.0" r="3.4" fill="#e8739a"/><text x="713" y="160.3" font-size="12.5" fill="#e8eefb">CV Dazzle makeup and hair</text>
+<circle cx="991" cy="156.0" r="3.4" fill="#e8739a"/><text x="1003" y="160.3" font-size="12.5" fill="#e8eefb">CV Dazzle makeup/hairstyling</text>
+<circle cx="1281" cy="156.0" r="3.4" fill="#e8739a"/><text x="1293" y="160.3" font-size="12.5" fill="#e8eefb">High-contrast anti-surveillance makeup</text>
+<circle cx="1571" cy="156.0" r="3.4" fill="#e8739a"/><text x="1583" y="160.3" font-size="12.5" fill="#e8eefb">Adversarial natural makeup</text>
+<circle cx="701" cy="175.0" r="3.4" fill="#e8739a"/><text x="713" y="179.3" font-size="12.5" fill="#e8eefb">Avant-garde anti-face makeup</text>
+<circle cx="991" cy="175.0" r="3.4" fill="#e8739a"/><text x="1003" y="179.3" font-size="12.5" fill="#e8eefb">Asymmetric makeup</text>
+<circle cx="1281" cy="175.0" r="3.4" fill="#e8739a"/><text x="1293" y="179.3" font-size="12.5" fill="#e8eefb">Tonal inversion</text>
+<circle cx="1571" cy="175.0" r="3.4" fill="#e8739a"/><text x="1583" y="179.3" font-size="12.5" fill="#e8eefb">Geometric face patterns</text>
+<circle cx="701" cy="194.0" r="3.4" fill="#e8739a"/><text x="713" y="198.3" font-size="12.5" fill="#e8eefb">Asymmetrical makeup</text>
+<circle cx="991" cy="194.0" r="3.4" fill="#e8739a"/><text x="1003" y="198.3" font-size="12.5" fill="#e8eefb">High-contrast makeup</text>
+<circle cx="1281" cy="194.0" r="3.4" fill="#e8739a"/><text x="1293" y="198.3" font-size="12.5" fill="#e8eefb">Makeup</text>
+<circle cx="1571" cy="194.0" r="3.4" fill="#e8739a"/><text x="1583" y="198.3" font-size="12.5" fill="#e8eefb">Hairstyle and makeup</text>
+<circle cx="701" cy="213.0" r="3.4" fill="#e8739a"/><text x="713" y="217.3" font-size="12.5" fill="#e8eefb">Advanced cosmetics disguise</text>
+<circle cx="991" cy="213.0" r="3.4" fill="#e8739a"/><text x="1003" y="217.3" font-size="12.5" fill="#e8eefb">Special-pattern face paint</text>
+<circle cx="1281" cy="213.0" r="3.4" fill="#e8739a"/><text x="1293" y="217.3" font-size="12.5" fill="#e8eefb">Subtle skin darkening</text>
+<circle cx="1571" cy="213.0" r="3.4" fill="#e8739a"/><text x="1583" y="217.3" font-size="12.5" fill="#e8eefb">High-contrast skin tonal inversion</text>
+<circle cx="701" cy="232.0" r="3.4" fill="#e8739a"/><text x="713" y="236.3" font-size="12.5" fill="#e8eefb">Angular face paint</text>
+<circle cx="991" cy="232.0" r="3.4" fill="#e8739a"/><text x="1003" y="236.3" font-size="12.5" fill="#e8eefb">Dark jaw, mouth and brow shading</text>
+<circle cx="1281" cy="232.0" r="3.4" fill="#e8739a"/><text x="1293" y="236.3" font-size="12.5" fill="#e8eefb">Vertical brow marks</text>
+<circle cx="1571" cy="232.0" r="3.4" fill="#e8739a"/><text x="1583" y="236.3" font-size="12.5" fill="#e8eefb">Angular facial overlays</text>
+<circle cx="701" cy="251.0" r="3.4" fill="#e8739a"/><text x="713" y="255.3" font-size="12.5" fill="#e8eefb">Facial tattoos</text>
+<circle cx="991" cy="251.0" r="3.4" fill="#e8739a"/><text x="1003" y="255.3" font-size="12.5" fill="#e8eefb">Heavy makeup</text>
+<circle cx="1281" cy="251.0" r="3.4" fill="#e8739a"/><text x="1293" y="255.3" font-size="12.5" fill="#e8eefb">Anti-surveillance makeup</text>
+<circle cx="1571" cy="251.0" r="3.4" fill="#e8739a"/><text x="1583" y="255.3" font-size="12.5" fill="#e8eefb">Juggalo-style makeup</text>
+<circle cx="701" cy="270.0" r="3.4" fill="#e8739a"/><text x="713" y="274.3" font-size="12.5" fill="#e8eefb">Contouring makeup</text>
+<circle cx="701" cy="299.0" r="3.4" fill="#e8739a"/><text x="713" y="303.3" font-size="12.5" fill="#e8eefb">Eyeshadow</text>
+<circle cx="991" cy="299.0" r="3.4" fill="#e8739a"/><text x="1003" y="303.3" font-size="12.5" fill="#e8eefb">Natural-looking makeup</text>
+<circle cx="1281" cy="299.0" r="3.4" fill="#e8739a"/><text x="1293" y="303.3" font-size="12.5" fill="#e8eefb">Adversarial makeup</text>
+<circle cx="1571" cy="299.0" r="3.4" fill="#e8739a"/><text x="1583" y="303.3" font-size="12.5" fill="#e8eefb">Clown makeup</text>
+<rect x="697.6" y="334.6" width="6.8" height="6.8" fill="#e8917a"/><text x="713" y="342.3" font-size="12.5" fill="#e8eefb">Homemade face masks</text>
+<rect x="987.6" y="334.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1003" y="342.3" font-size="12.5" fill="#e8eefb">Medical/gas masks with goggles</text>
+<rect x="1277.6" y="334.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1293" y="342.3" font-size="12.5" fill="#e8eefb">Umbrellas as cover</text>
+<rect x="1567.6" y="334.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1583" y="342.3" font-size="12.5" fill="#e8eefb">Face masks</text>
+<rect x="697.6" y="353.6" width="6.8" height="6.8" fill="#e8917a"/><text x="713" y="361.3" font-size="12.5" fill="#e8eefb">Umbrellas as screen</text>
+<rect x="987.6" y="353.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1003" y="361.3" font-size="12.5" fill="#e8eefb">Face mask</text>
+<rect x="1277.6" y="353.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1293" y="361.3" font-size="12.5" fill="#e8eefb">Face covering</text>
+<rect x="1567.6" y="353.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1583" y="361.3" font-size="12.5" fill="#e8eefb">Mask</text>
+<rect x="697.6" y="372.6" width="6.8" height="6.8" fill="#e8917a"/><text x="713" y="380.3" font-size="12.5" fill="#e8eefb">Acrylic cutout face shield</text>
+<rect x="987.6" y="372.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1003" y="380.3" font-size="12.5" fill="#e8eefb">Flexible privacy shell</text>
+<rect x="1277.6" y="372.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1293" y="380.3" font-size="12.5" fill="#e8eefb">Anti-drone head cover</text>
+<rect x="1567.6" y="372.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1583" y="380.3" font-size="12.5" fill="#e8eefb">Hats and caps</text>
+<rect x="697.6" y="391.6" width="6.8" height="6.8" fill="#e8917a"/><text x="713" y="399.3" font-size="12.5" fill="#e8eefb">Veils and turbans</text>
+<rect x="987.6" y="391.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1003" y="399.3" font-size="12.5" fill="#e8eefb">Mask, hat, hoodie, sunglasses</text>
+<rect x="1277.6" y="391.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1293" y="399.3" font-size="12.5" fill="#e8eefb">Mask with distorted features</text>
+<rect x="1567.6" y="391.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1583" y="399.3" font-size="12.5" fill="#e8eefb">Balaclava or stocking mask</text>
+<circle cx="701" cy="424.0" r="3.4" fill="#e8917a"/><text x="713" y="428.3" font-size="12.5" fill="#e8eefb">Hair alteration</text>
+<circle cx="991" cy="424.0" r="3.4" fill="#e8917a"/><text x="1003" y="428.3" font-size="12.5" fill="#e8eefb">Facial hair alteration</text>
+<circle cx="1281" cy="424.0" r="3.4" fill="#e8917a"/><text x="1293" y="428.3" font-size="12.5" fill="#e8eefb">Special-shape hairstyle</text>
+<circle cx="1571" cy="424.0" r="3.4" fill="#e8917a"/><text x="1583" y="428.3" font-size="12.5" fill="#e8eefb">Natural beard coverage</text>
+<circle cx="701" cy="443.0" r="3.4" fill="#e8917a"/><text x="713" y="447.3" font-size="12.5" fill="#e8eefb">Wig</text>
+<circle cx="991" cy="443.0" r="3.4" fill="#e8917a"/><text x="1003" y="447.3" font-size="12.5" fill="#e8eefb">Fake beard/mustache</text>
+<circle cx="1281" cy="443.0" r="3.4" fill="#e8917a"/><text x="1293" y="447.3" font-size="12.5" fill="#e8eefb">Hairstyle change</text>
+<rect x="1567.6" y="439.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1583" y="447.3" font-size="12.5" fill="#e8eefb">Bandaged head and face</text>
+<rect x="697.6" y="468.6" width="6.8" height="6.8" fill="#e8917a"/><text x="713" y="476.3" font-size="12.5" fill="#e8eefb">Adversarial eyeglasses</text>
+<rect x="987.6" y="468.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1003" y="476.3" font-size="12.5" fill="#e8eefb">Sunglasses</text>
+<rect x="1277.6" y="468.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1293" y="476.3" font-size="12.5" fill="#e8eefb">Glasses</text>
+<rect x="1567.6" y="468.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1583" y="476.3" font-size="12.5" fill="#e8eefb">Adversarial glasses patch</text>
+<rect x="697.6" y="487.6" width="6.8" height="6.8" fill="#e8917a"/><text x="713" y="495.3" font-size="12.5" fill="#e8eefb">Glasses and sunglasses</text>
+<rect x="987.6" y="487.6" width="6.8" height="6.8" fill="#e8917a"/><text x="1003" y="495.3" font-size="12.5" fill="#e8eefb">Big-frame glasses and visor</text>
+<rect x="697.6" y="526.6" width="6.8" height="6.8" fill="#e8c06a"/><text x="713" y="534.3" font-size="12.5" fill="#e8eefb">3D-printed prosthetic</text>
+<rect x="987.6" y="526.6" width="6.8" height="6.8" fill="#e8c06a"/><text x="1003" y="534.3" font-size="12.5" fill="#e8eefb">Prosthetic face components</text>
+<rect x="1277.6" y="526.6" width="6.8" height="6.8" fill="#e8c06a"/><text x="1293" y="534.3" font-size="12.5" fill="#e8eefb">Artificial-material disguise</text>
+<rect x="1567.6" y="526.6" width="6.8" height="6.8" fill="#e8c06a"/><text x="1583" y="534.3" font-size="12.5" fill="#e8eefb">Full-face silicone mask</text>
+<rect x="697.6" y="545.6" width="6.8" height="6.8" fill="#e8c06a"/><text x="713" y="553.3" font-size="12.5" fill="#e8eefb">Ping-pong balls in cheeks</text>
+<rect x="697.6" y="574.6" width="6.8" height="6.8" fill="#e8c06a"/><text x="713" y="582.3" font-size="12.5" fill="#e8eefb">Photorealistic face mask</text>
+<polygon points="701,613.0 705,620.2 697,620.2" fill="#a3e36a"/><text x="713" y="621.3" font-size="12.5" fill="#e8eefb">Fake license plate print</text>
+<polygon points="991,613.0 995,620.2 987,620.2" fill="#a3e36a"/><text x="1003" y="621.3" font-size="12.5" fill="#e8eefb">Printed garments</text>
+<polygon points="1281,613.0 1285,620.2 1277,620.2" fill="#a3e36a"/><text x="1293" y="621.3" font-size="12.5" fill="#e8eefb">T-shirt</text>
+<polygon points="1571,613.0 1575,620.2 1567,620.2" fill="#a3e36a"/><text x="1583" y="621.3" font-size="12.5" fill="#e8eefb">Face mask</text>
+<polygon points="701,632.0 705,639.2 697,639.2" fill="#a3e36a"/><text x="713" y="640.3" font-size="12.5" fill="#e8eefb">Neck gaiter</text>
+<polygon points="991,632.0 995,639.2 987,639.2" fill="#a3e36a"/><text x="1003" y="640.3" font-size="12.5" fill="#e8eefb">Knitwear</text>
+<polygon points="1281,632.0 1285,639.2 1277,639.2" fill="#a3e36a"/><text x="1293" y="640.3" font-size="12.5" fill="#e8eefb">Animal pattern</text>
+<polygon points="1571,632.0 1575,639.2 1567,639.2" fill="#a3e36a"/><text x="1583" y="640.3" font-size="12.5" fill="#e8eefb">Colorful umbrella print</text>
+<polygon points="701,651.0 705,658.2 697,658.2" fill="#a3e36a"/><text x="713" y="659.3" font-size="12.5" fill="#e8eefb">Adversarial pattern garments</text>
+<polygon points="991,651.0 995,658.2 987,658.2" fill="#a3e36a"/><text x="1003" y="659.3" font-size="12.5" fill="#e8eefb">Anti-recognition patterned t-shirt</text>
+<polygon points="1281,651.0 1285,658.2 1277,658.2" fill="#a3e36a"/><text x="1293" y="659.3" font-size="12.5" fill="#e8eefb">Shirt that looks like a car</text>
+<polygon points="1571,651.0 1575,658.2 1567,658.2" fill="#a3e36a"/><text x="1583" y="659.3" font-size="12.5" fill="#e8eefb">Jacquard motif clothing</text>
+<polygon points="701,670.0 705,677.2 697,677.2" fill="#a3e36a"/><text x="713" y="678.3" font-size="12.5" fill="#e8eefb">Asymmetrical wide silhouettes</text>
+<rect x="987.6" y="670.6" width="6.8" height="6.8" fill="#a3e36a"/><text x="1003" y="678.3" font-size="12.5" fill="#e8eefb">Adversarial face-mask print</text>
+<polygon points="1281,670.0 1285,677.2 1277,677.2" fill="#a3e36a"/><text x="1293" y="678.3" font-size="12.5" fill="#e8eefb">Adversarial T-shirt</text>
+<polygon points="1571,670.0 1575,677.2 1567,677.2" fill="#a3e36a"/><text x="1583" y="678.3" font-size="12.5" fill="#e8eefb">Adversarial patch outfits</text>
+<rect x="697.6" y="699.6" width="6.8" height="6.8" fill="#a3e36a"/><text x="713" y="707.3" font-size="12.5" fill="#e8eefb">Face stickers</text>
+<polygon points="701,738.0 705,745.2 697,745.2" fill="#5fe3b8"/><text x="713" y="746.3" font-size="12.5" fill="#e8eefb">HyperFace decoy textile</text>
+<polygon points="991,738.0 995,745.2 987,745.2" fill="#5fe3b8"/><text x="1003" y="746.3" font-size="12.5" fill="#e8eefb">Face-print textiles</text>
+<polygon points="1281,738.0 1285,745.2 1277,745.2" fill="#5fe3b8"/><text x="1293" y="746.3" font-size="12.5" fill="#e8eefb">Graphic textile design</text>
+<polygon points="1571,738.0 1575,745.2 1567,745.2" fill="#5fe3b8"/><text x="1583" y="746.3" font-size="12.5" fill="#e8eefb">Eyes and mouth motifs</text>
+<polygon points="701,777.0 705,784.2 697,784.2" fill="#72d9ea"/><text x="713" y="785.3" font-size="12.5" fill="#e8eefb">Silver thermal garment</text>
+<polygon points="991,777.0 995,784.2 987,784.2" fill="#72d9ea"/><text x="1003" y="785.3" font-size="12.5" fill="#e8eefb">Silver thermal burqa</text>
+<polygon points="1281,777.0 1285,784.2 1277,784.2" fill="#72d9ea"/><text x="1293" y="785.3" font-size="12.5" fill="#e8eefb">Anti-drone thermal hoodie</text>
+<polygon points="1571,777.0 1575,784.2 1567,784.2" fill="#72d9ea"/><text x="1583" y="785.3" font-size="12.5" fill="#e8eefb">Metallized thermal fabric</text>
+<polygon points="701,796.0 705,803.2 697,803.2" fill="#72d9ea"/><text x="713" y="804.3" font-size="12.5" fill="#e8eefb">Crushed silver coating</text>
+<polygon points="991,796.0 995,803.2 987,803.2" fill="#72d9ea"/><text x="1003" y="804.3" font-size="12.5" fill="#e8eefb">Heat-reflective space blanket</text>
+<polygon points="1281,796.0 1285,803.2 1277,803.2" fill="#72d9ea"/><text x="1293" y="804.3" font-size="12.5" fill="#e8eefb">Thermal-reflective fabric</text>
+<rect x="697.6" y="835.6" width="6.8" height="6.8" fill="#6fa3ea"/><text x="713" y="843.3" font-size="12.5" fill="#e8eefb">Retroreflective flash scarf</text>
+<rect x="987.6" y="835.6" width="6.8" height="6.8" fill="#6fa3ea"/><text x="1003" y="843.3" font-size="12.5" fill="#e8eefb">Glasses with a reflective material</text>
+<rect x="1277.6" y="835.6" width="6.8" height="6.8" fill="#6fa3ea"/><text x="1293" y="843.3" font-size="12.5" fill="#e8eefb">Reflective tape on goggles</text>
+<rect x="1567.6" y="835.6" width="6.8" height="6.8" fill="#6fa3ea"/><text x="1583" y="843.3" font-size="12.5" fill="#e8eefb">Anti-paparazzi scarf</text>
+<rect x="697.6" y="854.6" width="6.8" height="6.8" fill="#6fa3ea"/><text x="713" y="862.3" font-size="12.5" fill="#e8eefb">IR-blocking reflective glasses</text>
+<polygon points="991,854.0 995,861.2 987,861.2" fill="#6fa3ea"/><text x="1003" y="862.3" font-size="12.5" fill="#e8eefb">Anti-paparazzi clothing</text>
+<rect x="1277.6" y="854.6" width="6.8" height="6.8" fill="#6fa3ea"/><text x="1293" y="862.3" font-size="12.5" fill="#e8eefb">Photochromic reflective glasses</text>
+<rect x="1567.6" y="854.6" width="6.8" height="6.8" fill="#6fa3ea"/><text x="1583" y="862.3" font-size="12.5" fill="#e8eefb">Reflective tape on face</text>
+<rect x="697.6" y="883.6" width="6.8" height="6.8" fill="#6fa3ea"/><text x="713" y="891.3" font-size="12.5" fill="#e8eefb">Infrared-reflective lenses</text>
+<rect x="987.6" y="883.6" width="6.8" height="6.8" fill="#6fa3ea"/><text x="1003" y="891.3" font-size="12.5" fill="#e8eefb">IR-reactive elements</text>
+<rect x="1277.6" y="883.6" width="6.8" height="6.8" fill="#6fa3ea"/><text x="1293" y="891.3" font-size="12.5" fill="#e8eefb">Laser pointers</text>
+<rect x="1567.6" y="883.6" width="6.8" height="6.8" fill="#6fa3ea"/><text x="1583" y="891.3" font-size="12.5" fill="#e8eefb">Near-infrared privacy visor</text>
+<rect x="697.6" y="902.6" width="6.8" height="6.8" fill="#6fa3ea"/><text x="713" y="910.3" font-size="12.5" fill="#e8eefb">LED lights at cameras</text>
+<rect x="987.6" y="902.6" width="6.8" height="6.8" fill="#6fa3ea"/><text x="1003" y="910.3" font-size="12.5" fill="#e8eefb">IR-reflective mask and glasses</text>
+<polygon points="1281,902.0 1285,909.2 1277,909.2" fill="#6fa3ea"/><text x="1293" y="910.3" font-size="12.5" fill="#e8eefb">Hoodie with IR LEDs</text>
+<rect x="697.6" y="931.6" width="6.8" height="6.8" fill="#6fa3ea"/><text x="713" y="939.3" font-size="12.5" fill="#e8eefb">Wearable face projector</text>
+<polygon points="701,970.0 705,977.2 697,977.2" fill="#a46fe8"/><text x="713" y="978.3" font-size="12.5" fill="#e8eefb">Facial camouflage suggestion tool</text>
+<text x="60" y="1052" font-size="12" fill="#8fa3c7"><tspan font-weight="700" fill="#fff">Color</tspan> = family, it follows every branch</text>
+<text x="480" y="1052" font-size="12" fill="#8fa3c7"><tspan font-weight="700" fill="#fff">Shape</tspan> = where it is worn</text>
+<circle cx="680" cy="1048" r="3.8" fill="#c7d2ea"/><text x="692" y="1052" font-size="12" fill="#8fa3c7">make up and beauty</text>
+<rect x="850" y="1044" width="7.6" height="7.6" fill="#c7d2ea"/><text x="865" y="1052" font-size="12" fill="#8fa3c7">face gear</text>
+<polygon points="960,1043 965,1052 955,1052" fill="#c7d2ea"/><text x="974" y="1052" font-size="12" fill="#8fa3c7">garments and fabrics</text>
 </svg>
