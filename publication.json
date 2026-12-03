@@ -632,22 +632,34 @@
     "group-09": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "8837e06dd2514637f2c83adbd463cb80548869ee",
-        "message": "media/ai makeup.jpeg: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-09",
       "snapshot": {
-        "commit": "04c9e1c553dbc1a1b7b4912279cb8ace5bcc6109",
-        "committed_at": "2026-12-03T12:43:23Z",
+        "commit": "489edfecdf9fdecb2bad4200d082a62cfaf394f9",
+        "committed_at": "2026-12-03T14:04:40Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "5cf1dd410bc1b9d49b456708b7c2bee9e2adaa6e",
-            "sha256": "30b5e89c819ec46a5d0543f80b76e77ae3a38b5482d263b48de9d95629809df0",
-            "size": 248
+            "blob_sha": "bde3efe1b8ff22e395cd299ba8b6dce9ddf2a306",
+            "sha256": "a3b3320fab7c00ee6baff5075532e8ab70610a796e2bef4ff2761e28187001cd",
+            "size": 500
+          },
+          "media/ai-makeup.jpeg": {
+            "blob_sha": "cd07bc4dc05a27fa34b472c1d0db56482f6460da",
+            "sha256": "ba6ad05120e57b9d65cc947ba3ff67b31726d0d7194f0033155b554e873a1c56",
+            "size": 397650
+          },
+          "media/asymmetry-highcontrast.jpg": {
+            "blob_sha": "7d6d501329ecd32c7d2d32b0be098bac7a1514b7",
+            "sha256": "3359c65a0ec76d59c06dd40056d01b2aa4fa93a1e55b1cd766fb5507d9b34cab",
+            "size": 434010
+          },
+          "media/cv-dazzle.jpg": {
+            "blob_sha": "91f6a82a22e42232aaa31469021595d8b5676095",
+            "sha256": "83de0e289357e28d7fb47388010858787b0840a5211de1bb74f783a167ca1489",
+            "size": 117130
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -669,18 +681,23 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
+          "media/hair-and-disguises.jpg": {
+            "blob_sha": "b38f0d88723d20c8897eae3347d82d9487bfd800",
+            "sha256": "05b469cc31c062dcd3aac61d6ef16d591a49285389efa09fe8c6fe5c124ceef6",
+            "size": 67130
+          },
           "text.md": {
-            "blob_sha": "2c51cf18a3b11dbf95952fe67999a6553c447880",
-            "sha256": "61250bd1aa164653ddb1d65c67736f50d795dbdaf16efd30ea9e596bda11d5c9",
-            "size": 3680
+            "blob_sha": "f7224ca9a691ca85e99cd72532c1be6f5150c3bb",
+            "sha256": "a73f29f37558d1cebd62b550d983748ea6bd1edac60f0f3543d9baf730cbfcad",
+            "size": 3669
           },
           "visual.svg": {
-            "blob_sha": "a873acfcf21e84aba145d4bb67aae59cc1060293",
-            "sha256": "032ebe62e1339145b032cc4042065784052a021d255c841360146a4bbb90ef94",
-            "size": 31085
+            "blob_sha": "c6b84f8f650c29a7ddcdf183a93809c48cd4ef2d",
+            "sha256": "2768aa13ac1d2354f0d106165a5265c05804d9662b0690321373303082490faa",
+            "size": 1231257
           }
         },
-        "tree": "7d96e69e00a3c2d8fda6ccd4cb0795e227c1d73b"
+        "tree": "3448fb3b7c05913c94b4a6624680876164476fd6"
       },
       "state": "live"
     },
