@@ -633,7 +633,7 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "60e1d2bb2ba92aee304e065635b1e92ada0d3edf",
+        "commit": "ecf5c1e4550117320c299a6cb235721276a8e607",
         "message": "media/ai makeup.jpeg: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-09",
