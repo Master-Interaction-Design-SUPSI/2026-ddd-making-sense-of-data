@@ -3,7 +3,7 @@ title: "Camouflage Against Facial Recognition: Material Strategies to Interfere 
 
 authors: Elena Nobis - Giulia Giussani
 ---
-This project explores visual camouflage against AI facial recognition, read as {#116964|material resistance}. Within Materialities of AI, it asks how makeup, hair [[hair-and-disguises]], garments and accessories disrupt surveillance embedded in cameras and faces. From the vision I want to move through the city without AI recognising me, people pursue five purposes: confuse the detector (the most common), hide the face, disguise the wearer, decoy the software, or blind the camera. [[Harvey|https://adam.harvey.studio/cvdazzle/|type=bibliography]] [[our lens|This is our perspective on the phenomenon.|type=note;color=green]]
+This project explores visual camouflage against AI facial recognition, read as {#116964|material resistance}. Within Materialities of AI, it asks how makeup, hair [[hair-and-disguises]], garments and accessories disrupt surveillance embedded in cameras and faces. From the vision I want to move through the city without AI recognising me, people pursue five purposes: confuse the detector (the most common), hide the face, disguise the wearer, decoy the software, or blind the camera. [[Harvey|https://adam.harvey.studio/cvdazzle/|type=bibliography]]
 
 *Through which purposes, techniques and materials can people avoid AI recognition, and with what effect on the wearer and on the software?* 
 
