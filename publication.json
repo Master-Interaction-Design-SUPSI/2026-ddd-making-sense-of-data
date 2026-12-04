@@ -635,8 +635,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-09",
       "snapshot": {
-        "commit": "53e92190b3e9d41e67a39293d35194d1cc8adb31",
-        "committed_at": "2026-12-04T11:17:14Z",
+        "commit": "504dc36f334ab9ce15cf8eb0232dd019df0347df",
+        "committed_at": "2026-12-04T11:24:25Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -660,6 +660,11 @@
             "blob_sha": "7d6d501329ecd32c7d2d32b0be098bac7a1514b7",
             "sha256": "3359c65a0ec76d59c06dd40056d01b2aa4fa93a1e55b1cd766fb5507d9b34cab",
             "size": 434010
+          },
+          "media/camouflage-faces.png": {
+            "blob_sha": "5ea1dc003ab8e4517cba316e8a349d4f8098e93d",
+            "sha256": "b6b11156bda5234e15f0e3c180f36f5dc209143be05a43dce1857924bbf16f6d",
+            "size": 2458496
           },
           "media/cv-dazzle.jpg": {
             "blob_sha": "91f6a82a22e42232aaa31469021595d8b5676095",
@@ -691,6 +696,41 @@
             "sha256": "05b469cc31c062dcd3aac61d6ef16d591a49285389efa09fe8c6fe5c124ceef6",
             "size": 67130
           },
+          "media/ir-lenses-leds.jpeg": {
+            "blob_sha": "c23039d0a2bf768cbc2276984aabe4598eec4d58",
+            "sha256": "63221d120efdd67237f6e0db9e5c559401704e30a76868f5829a9d49aa1852d2",
+            "size": 327579
+          },
+          "media/ishu-scarf.jpg": {
+            "blob_sha": "f33d315210c62c419caf544e051c06183c921a3c",
+            "sha256": "a75a99012fc14ba95e50d88ca2c63c534cc0b2f789cf743a2769f805dff0955f",
+            "size": 54370
+          },
+          "media/masks-facecoverings.jpg": {
+            "blob_sha": "7a49df2c5d7aaa797a7e7cba0705300f08a9d48f",
+            "sha256": "86973769f106b7d9e9b535b8085da1b6c799a808bfc4b6f417ae18ed6eefbe7b",
+            "size": 135524
+          },
+          "media/prosthetics.jpg": {
+            "blob_sha": "c5a258727e09aa6f3f0e69f3878a3ba917113e9e",
+            "sha256": "a45e60e2b1f469a53a755834e50c1214e37579d35a2a7c39f868405cccf1ad82",
+            "size": 64268
+          },
+          "media/reflective-materials.jpg": {
+            "blob_sha": "66002115e652043c3c0b71f0124c5196fa2a0c71",
+            "sha256": "abc1f8a015535033b996bd59a02cebc7323005806862dd68fccd1cf93e36a734",
+            "size": 54331
+          },
+          "media/thermal-fabrics.jpg": {
+            "blob_sha": "e17dfe83f916db13cdbf389135fa3f546f473ee8",
+            "sha256": "69e8dff491ab181ae3ebc7a78a4796f36f5d9afa1a636e297e3f2f5723119f43",
+            "size": 23754
+          },
+          "media/urme-mask.jpg": {
+            "blob_sha": "556bac017a4bf66a265bf030182301b9967bdbca",
+            "sha256": "fd338865658225ef125cf3ae10eb30c1b2af2a1ccca669c0e2a6bde2ba2866a5",
+            "size": 129446
+          },
           "text.md": {
             "blob_sha": "850dcc35c1b0c398010aeaea132063cd4fbad47e",
             "sha256": "caba50a48d0111bacaac3466926261f87da824dea1f6d56e3129ccf2bc65567c",
@@ -702,7 +742,7 @@
             "size": 1231257
           }
         },
-        "tree": "fe47307c14936954b7bba2c33c83ac5d956aef26"
+        "tree": "85cc5e2a7ecc6a8401e289623fa1d58ed9c623d2"
       },
       "state": "live"
     },
