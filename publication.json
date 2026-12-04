@@ -635,16 +635,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-09",
       "snapshot": {
-        "commit": "8abb3d22b13f9e38d081cee74f2e59e70b394fe2",
-        "committed_at": "2026-12-04T16:04:15Z",
+        "commit": "3badb2e0d6d601b65eaf20d5dfaa5f4eb22cd446",
+        "committed_at": "2026-12-04T16:08:17Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "1642f07be94648161dd09e3a53bb186945ab0ffa",
-            "sha256": "5926be19d009de8b849f2a6a2896614682e66c82cdae7a23cb80112a8d12d7b4",
-            "size": 1731
+            "blob_sha": "84ed462fd7dbdd2f0e30582c2b5419b9b05c06d5",
+            "sha256": "ec945a28631e23859407921d60eb4c5a5ede9b87049ad1b5c6e60e3c74f6d455",
+            "size": 1753
           },
           "media/adversarial-sign.mp4": {
             "blob_sha": "6e97b452d55671d5b1d0b51a026b5b68536e3af7",
@@ -655,11 +655,6 @@
             "blob_sha": "cd07bc4dc05a27fa34b472c1d0db56482f6460da",
             "sha256": "ba6ad05120e57b9d65cc947ba3ff67b31726d0d7194f0033155b554e873a1c56",
             "size": 397650
-          },
-          "media/asymmetry-highcontrast.jpg": {
-            "blob_sha": "7d6d501329ecd32c7d2d32b0be098bac7a1514b7",
-            "sha256": "3359c65a0ec76d59c06dd40056d01b2aa4fa93a1e55b1cd766fb5507d9b34cab",
-            "size": 434010
           },
           "media/camouflage-faces.png": {
             "blob_sha": "5ea1dc003ab8e4517cba316e8a349d4f8098e93d",
@@ -762,7 +757,7 @@
             "size": 1184549
           }
         },
-        "tree": "f3bef1159a75653667009a2c9eb7e64ba25619b4"
+        "tree": "dc1b6eb543d5d2095c2702297956157daf78dbc5"
       },
       "state": "live"
     },
