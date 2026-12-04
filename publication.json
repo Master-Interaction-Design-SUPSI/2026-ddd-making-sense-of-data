@@ -635,16 +635,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-09",
       "snapshot": {
-        "commit": "504dc36f334ab9ce15cf8eb0232dd019df0347df",
-        "committed_at": "2026-12-04T11:24:25Z",
+        "commit": "9d84cf0022fa99aff52d10f81eed8820e2733b80",
+        "committed_at": "2026-12-04T11:39:55Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "a96a778860bef3f64174c03cbfd41f91289ea5bc",
-            "sha256": "266ca15bc153c19a3577d68a35f302beb64014874362ee61137b57f261ef4473",
-            "size": 595
+            "blob_sha": "3e876c4d15e79fb936c08113286e331bd0462c47",
+            "sha256": "775ef6b04f6ee1075629b4cf43b5774efee542207024e6e0e1f3798b9930ab30",
+            "size": 1729
           },
           "media/adversarial-sign.mp4": {
             "blob_sha": "6e97b452d55671d5b1d0b51a026b5b68536e3af7",
@@ -691,6 +691,16 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
+          "media/face-projection.mp4": {
+            "blob_sha": "5195bff35a5bfdc3f10bc9b3449d0518f9695154",
+            "sha256": "458bf44dbb5ef68bbe380028da03eaaeda9e2bb069a960c2f5030dc489cf9120",
+            "size": 493537
+          },
+          "media/glasses-stickers.gif": {
+            "blob_sha": "7ea7c22d88f2fc986d5a8a5b03b68e9ae50ccf78",
+            "sha256": "c3ac122d5cdf7216595315f9133766ae20f079f95da8dff630c16be11e538f22",
+            "size": 977975
+          },
           "media/hair-and-disguises.jpg": {
             "blob_sha": "b38f0d88723d20c8897eae3347d82d9487bfd800",
             "sha256": "05b469cc31c062dcd3aac61d6ef16d591a49285389efa09fe8c6fe5c124ceef6",
@@ -726,6 +736,11 @@
             "sha256": "69e8dff491ab181ae3ebc7a78a4796f36f5d9afa1a636e297e3f2f5723119f43",
             "size": 23754
           },
+          "media/thermal-filters.mp4": {
+            "blob_sha": "f40641a3fba179c07fae126cdd5d0953225c35e0",
+            "sha256": "088862e6c2891a154031f158ceaece94d29b12749dbba64c7348b5575513b62d",
+            "size": 315528
+          },
           "media/urme-mask.jpg": {
             "blob_sha": "556bac017a4bf66a265bf030182301b9967bdbca",
             "sha256": "fd338865658225ef125cf3ae10eb30c1b2af2a1ccca669c0e2a6bde2ba2866a5",
@@ -742,7 +757,7 @@
             "size": 1231257
           }
         },
-        "tree": "85cc5e2a7ecc6a8401e289623fa1d58ed9c623d2"
+        "tree": "47ae57cd2a51d7e0177a022997a2757581659e44"
       },
       "state": "live"
     },
