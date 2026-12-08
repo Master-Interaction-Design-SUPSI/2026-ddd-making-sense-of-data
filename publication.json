@@ -334,8 +334,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-05",
       "snapshot": {
-        "commit": "7601bf30606496946ed67d5d06206f710f1ac223",
-        "committed_at": "2026-12-08T20:38:14Z",
+        "commit": "545e71771cf3e302900ac99068b842996867ac51",
+        "committed_at": "2026-12-08T20:42:56Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -460,6 +460,11 @@
             "sha256": "a37e7c0ae54051f434ecb0e17cc18612edd5d1d2ed681eef87b5039c661806f3",
             "size": 275370
           },
+          "media/wetlands-enns.jpg": {
+            "blob_sha": "50be8cf469379fcf4649901dab08bd093ff81516",
+            "sha256": "bd9d516bfda53477d3451b6c6fa33a3baffa32f8e8146dbf6fabaeaf70a48a3a",
+            "size": 321707
+          },
           "media/wetlands-icpdr.jpg": {
             "blob_sha": "c002668705c353af81da82b7af78bd2ec3fed26c",
             "sha256": "2d2a7e7a73bd0498f8d84228a877761321813bae055dc2256047c1f6355bfe54",
@@ -481,7 +486,7 @@
             "size": 832
           }
         },
-        "tree": "d0e28c64342960be197a804dc0c6c07e0d50791a"
+        "tree": "fe34c6e7a6410591df594cc711018d90ce0b8b62"
       },
       "state": "live"
     },
@@ -905,14 +910,11 @@
     "group-12": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "79ea4f5812d6d953b261ec8e6197bca4df0ccb12",
-        "message": "visual.svg: use a static SVG without embedded code, links or animation"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
-        "commit": "ae6f6e0ae8549a5be867949bd3d945d21f682bea",
-        "committed_at": "2026-11-30T20:32:05Z",
+        "commit": "52e0240d4e025c8d3a5727be2a0fc41f676df9af",
+        "committed_at": "2026-12-08T20:41:17Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -922,10 +924,35 @@
             "sha256": "1b72fda1e3352263d1cf94ea463d0945d25f447ed136a62b6252edb07de1488c",
             "size": 1013
           },
+          "media/caso-52.png": {
+            "blob_sha": "413c76dc46b1ce23d1ee372ef38067f245e325e3",
+            "sha256": "212103a28b3094832b54bb71772efde9c0c7d8722df6d28bd8a3fe0bcc2ec0cd",
+            "size": 3234077
+          },
+          "media/caso-55.jpeg": {
+            "blob_sha": "dfab25b7cba6b262b85cb71e13924e6a0c0cdb60",
+            "sha256": "bf9c319a64cc27f66b73591febc77c3bb97ea1a706cea765f51d44c875659136",
+            "size": 353286
+          },
+          "media/caso-60.jpeg": {
+            "blob_sha": "2cc8c793ceb3547d676b60e78a19a3d48cd8b8b4",
+            "sha256": "79280d9fbd4f4636e8b334748af528e1ef760b6554f7529977fd12724a2b8ab9",
+            "size": 148712
+          },
+          "media/exp-dis.png": {
+            "blob_sha": "2cad043c41a61a999488d147fb055b70f1dee56d",
+            "sha256": "284b3803bac851a537fc3abef2e50f4998b9befb99baadf8abd610c60a88ee15",
+            "size": 36779
+          },
           "media/express-distress.png": {
             "blob_sha": "108cb15c8377f28897cbcc38818d5b817176260d",
             "sha256": "40e08928e099b947b4d6d3c3cb7978c15e6043541a8b2c4fdd9f707553112d8b",
             "size": 115427
+          },
+          "media/express-love.png": {
+            "blob_sha": "e6637df805785c79e79fca7ebb5b5a68a4cbc489",
+            "sha256": "601482b435ef30904b3ec92cb9f53534e9f5aed084966a08c68371cff583f114",
+            "size": 28368
           },
           "media/expresses-love.png": {
             "blob_sha": "69d26df5d5677774ce02c9f30f4fa9a212853acb",
@@ -936,6 +963,26 @@
             "blob_sha": "f0a02bade7818d34d530a1f503a9d0e0736c3e88",
             "sha256": "1187f8d26f99a55d4e23d7ae4885e587dc0b1fad623ca7cfb5bf330e3bc91681",
             "size": 1510464
+          },
+          "media/love.png": {
+            "blob_sha": "d290ac5ad06f6aacec469d59db15b3996c2d3e0b",
+            "sha256": "c0cb45f22c866875aba51842163a9d561dcff1189834ad680d6a7e7312bd429b",
+            "size": 19676
+          },
+          "media/offers-support.png": {
+            "blob_sha": "54225e7fc6da8776cf44493c2911d09a5e768556",
+            "sha256": "84513ad591d514125d03cb970a648ef78937e115ff53c97257e2d04ab4008c5f",
+            "size": 15937
+          },
+          "media/reassurance.png": {
+            "blob_sha": "483bf64c960e5d3258c6c0022de520b5ee33392f",
+            "sha256": "4439c8915e9dea1a609936cf2b6813448fbf561dc783a90bec0352221631e7ce",
+            "size": 32378
+          },
+          "media/sahres-plan.png": {
+            "blob_sha": "faa32bc05e6bd04f9340dff2d0724d3ea6a738e5",
+            "sha256": "38f7717c84d69eb76971ae3cdfba8943f3d306a953a2c5cf09accd8c69263bcb",
+            "size": 23643
           },
           "media/sarah-interview.mp3": {
             "blob_sha": "cd3ca7a30aabe4e4fa4dd06a1ed652a701b4669a",
@@ -952,23 +999,38 @@
             "sha256": "9acc5d0734492965e92f3f527488d92ffc76a93a296d4b68a84257fed38d4a26",
             "size": 239108
           },
+          "media/sets-boundaries.png": {
+            "blob_sha": "95c6afa05566d8e1bb8a4ca772797e8087dd0d48",
+            "sha256": "1eef3e61ff1d3886339dadd03ff9682cdfa6f266a901780fd65a91326b1de9c3",
+            "size": 53557
+          },
           "media/shares-a-plan.png": {
             "blob_sha": "c0bab78107d52fa997e1142e4c36c392cbb828c8",
             "sha256": "af861bdb6f11acb0386a82cd047ce4bf6fe8fb4537410fea1215990b6b34b10f",
             "size": 158686
           },
+          "media/validates.png": {
+            "blob_sha": "3fab179c5d12d7cbce2afafb139fe038ba1526fd",
+            "sha256": "5a24b01db2a121a9643e09a7ec34ca9f94cb5975d549708e53dc420bb40b2a99",
+            "size": 19331
+          },
+          "media/withdraws.png": {
+            "blob_sha": "381843e1e62e53093478ed91a5b9aa3745e573ba",
+            "sha256": "b9c544e18f5b34ea9d541a19a7455cdce9b95b0ced30ac911733a3ba9db5a065",
+            "size": 22383
+          },
           "text.md": {
-            "blob_sha": "ca9acadaa2d8273a01bcb2aba4e61a54b8cf579a",
-            "sha256": "e9149d7020866aff335a0de2578dce04a423f5545784e57952462bb8c19a16f4",
-            "size": 3871
+            "blob_sha": "7917e0d9b1bb7c9a1ba4470a27938435c18d4824",
+            "sha256": "9c6d16a199829f4349ccb3e2a84eebd07ee30778cdadb32083390cd21a3b7de8",
+            "size": 5916
           },
           "visual.svg": {
-            "blob_sha": "7233bb184b9fdf3345d8de2d0c3631a5d006d147",
-            "sha256": "1e5054cbeb1b8e88b67ce637c112bfb987ea37f428982770272d8fb85be4ab1f",
-            "size": 2226369
+            "blob_sha": "2e97753fd769eb5ac5cc9b380cb53fb79f59f5ff",
+            "sha256": "9d417b805c5759e8dd0c40ffffd20b1025ced3a6c655c77c9d9a3a023cebd4c1",
+            "size": 2579646
           }
         },
-        "tree": "521c02d323ad33286bda13b420956acae4f0ab28"
+        "tree": "be50988707cc0064ed227cfce834ae58453ce6ec"
       },
       "state": "live"
     }
