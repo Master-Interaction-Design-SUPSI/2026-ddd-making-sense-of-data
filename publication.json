@@ -880,7 +880,10 @@
     "group-12": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "2d1a56b1a7f58cae5848b733a53ee8b0c298a0f4",
+        "message": "visual.svg: exceeds the 5242880-byte file limit"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
         "commit": "ae6f6e0ae8549a5be867949bd3d945d21f682bea",
