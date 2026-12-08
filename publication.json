@@ -913,12 +913,22 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
-        "commit": "7077cda20f250d94b03215143c8bd0a07f2a5ce7",
-        "committed_at": "2026-12-08T21:47:54Z",
+        "commit": "d9f0aa163304fc576bc600986efe12a51ba886f4",
+        "committed_at": "2026-12-08T22:16:40Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
+          "express-distress.png": {
+            "blob_sha": "2cad043c41a61a999488d147fb055b70f1dee56d",
+            "sha256": "284b3803bac851a537fc3abef2e50f4998b9befb99baadf8abd610c60a88ee15",
+            "size": 36779
+          },
+          "expresses-love.png": {
+            "blob_sha": "d290ac5ad06f6aacec469d59db15b3996c2d3e0b",
+            "sha256": "c0cb45f22c866875aba51842163a9d561dcff1189834ad680d6a7e7312bd429b",
+            "size": 19676
+          },
           "media.csv": {
             "blob_sha": "a6c8590a545a140ad0e298b77245c8e32c13a91d",
             "sha256": "f1638b86f9e8a1ea532c98603ce7a22aa4cd57c5526f99c5127adc849214272a",
@@ -1019,6 +1029,16 @@
             "sha256": "b9c544e18f5b34ea9d541a19a7455cdce9b95b0ced30ac911733a3ba9db5a065",
             "size": 22383
           },
+          "seeks-reassurance.png": {
+            "blob_sha": "483bf64c960e5d3258c6c0022de520b5ee33392f",
+            "sha256": "4439c8915e9dea1a609936cf2b6813448fbf561dc783a90bec0352221631e7ce",
+            "size": 32378
+          },
+          "shares-a-plan.png": {
+            "blob_sha": "faa32bc05e6bd04f9340dff2d0724d3ea6a738e5",
+            "sha256": "38f7717c84d69eb76971ae3cdfba8943f3d306a953a2c5cf09accd8c69263bcb",
+            "size": 23643
+          },
           "text.md": {
             "blob_sha": "863dea7e8edd91b2ca5f4ff6b39245791d23444f",
             "sha256": "08833c001df94fe408851a4e642b6ce92c0c4219bb07a94f1ee4cfbf77e4cd61",
@@ -1030,7 +1050,7 @@
             "size": 2430530
           }
         },
-        "tree": "60be2c7ee488f3cd780bf0c461698cf3bf127837"
+        "tree": "801a54beaa2c76213d837593a55e9681c0c53b35"
       },
       "state": "live"
     }
