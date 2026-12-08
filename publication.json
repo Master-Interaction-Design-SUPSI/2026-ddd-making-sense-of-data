@@ -334,8 +334,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-05",
       "snapshot": {
-        "commit": "1af6abf1452e250169766bc6ef803d0adedb1e1c",
-        "committed_at": "2026-12-08T19:42:22Z",
+        "commit": "10f12ab5020599ed353128b4a3939b2ba6d4d6f0",
+        "committed_at": "2026-12-08T20:22:10Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -436,24 +436,24 @@
             "size": 217562
           },
           "media/video-groundbreaking.jpg": {
-            "blob_sha": "e90818bbc165cfce7340a0280145db1049958475",
-            "sha256": "4cdf81fc97c5c541ec5edad04b2a54454bdfa770ca830f363c7ec21fb2beb30f",
-            "size": 173513
+            "blob_sha": "23752dc33be78a1127bb36be5b3099c1955af0c2",
+            "sha256": "8d7af1e09e32772c0ec674a5bfb5f6d66487c195da94a85c868578c6ec10151a",
+            "size": 179411
           },
           "media/video-oe1-uvp.jpg": {
-            "blob_sha": "b6b21c7f253c95f90d47ce2f7b10bfbca7c1b68e",
-            "sha256": "645110c7683bb9e89a4bea452b0913e84b8e1a269bf3b510a5b730e0d0721b64",
-            "size": 127701
+            "blob_sha": "88a3f9df1fbe564b5e864cd5aa270d0264b5ddda",
+            "sha256": "94f5dff5b9ae8808a37ab76fdb4c2706525f52d13ad00bc01bc5016c588b66c8",
+            "size": 130173
           },
           "media/video-orf-documentary.jpg": {
-            "blob_sha": "0ff649871eabfa227b366d9bdee63c7982dce615",
-            "sha256": "1b6381a9ec1f7d9fe330d689fb218aa3ab70fa3009da7dcb43ae5f3a216487d4",
-            "size": 315643
+            "blob_sha": "f919b077b3f8d75bb8a6b054ee4803d9f8ce4892",
+            "sha256": "16f32965479c13df6980aa18e97a6f12b926d0928a8c0ba3690b7c0fe26cfd9c",
+            "size": 327906
           },
           "media/video-protest.jpg": {
-            "blob_sha": "f35c1eb8d6c1c8b7c7152a36f78d31adadb366d7",
-            "sha256": "da30dcba26efc8d7989a3f304c5d23d2307192aba42724426fda2579d26a1bea",
-            "size": 96301
+            "blob_sha": "43ed2b2b204ee79b179c7ecb7289e9ab018b7202",
+            "sha256": "c66d716edc69dde60c52d7a1ff75a5b780306b9adabd8404b714af913feed4eb",
+            "size": 98203
           },
           "media/voestalpine-eaf-construction.jpg": {
             "blob_sha": "1c69dae10b19175749d2568233d3e9adbcadd99d",
@@ -481,7 +481,7 @@
             "size": 832
           }
         },
-        "tree": "8b547fb6049389764da3daf6b54f7efb75d3576b"
+        "tree": "6e25ba02ec33b8ffc3f69b13e944466dd151f980"
       },
       "state": "live"
     },
@@ -906,7 +906,7 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "8af549d324daa934ff348f7be8d91a5b7b389a66",
+        "commit": "631491cf1bc2baa68274576b9c2e3e596e3862e7",
         "message": "visual.svg: use a static SVG without embedded code, links or animation"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
