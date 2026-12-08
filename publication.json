@@ -334,16 +334,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-05",
       "snapshot": {
-        "commit": "545e71771cf3e302900ac99068b842996867ac51",
-        "committed_at": "2026-12-08T20:42:56Z",
+        "commit": "b30281a2de088cb0f8e301bba173042c77ca5592",
+        "committed_at": "2026-12-08T20:44:37Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "6b0d6c2b0c46bb80e98e510bc2ee64765cd4bed9",
-            "sha256": "878f6906be83cbb9bfacd19d526b83cc1a85342f51fe478cf93f5a715d25177f",
-            "size": 1000
+            "blob_sha": "04a8afc0f3213e584c9ab735d07555cb5e1dca0f",
+            "sha256": "b8d21151391cd93a9d9e237ba9798ea04b1783d44351f5aae7d541ce4392c1b1",
+            "size": 997
           },
           "media/construction-aerial-april-2026.jpg": {
             "blob_sha": "9ff6103e8dbd6773e348075f07c880d85787ac48",
@@ -486,7 +486,7 @@
             "size": 832
           }
         },
-        "tree": "fe34c6e7a6410591df594cc711018d90ce0b8b62"
+        "tree": "f55589eaccb0e7a359e79fa2c2c103e9c97bf83e"
       },
       "state": "live"
     },
