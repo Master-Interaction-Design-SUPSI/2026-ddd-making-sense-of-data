@@ -910,7 +910,10 @@
     "group-12": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "1287dba9b5155a417858be484072893c719e459a",
+        "message": "/tmp/ddd-prepare-t8mntsa7/.archive-prepare-vi4goijn/imports/.candidate-j8jc4rgh/visual.svg: width must be 1920 pixels or omitted"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
         "commit": "52e0240d4e025c8d3a5727be2a0fc41f676df9af",
