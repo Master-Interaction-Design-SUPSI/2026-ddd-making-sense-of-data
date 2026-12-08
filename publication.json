@@ -910,14 +910,11 @@
     "group-12": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "1287dba9b5155a417858be484072893c719e459a",
-        "message": "/tmp/ddd-prepare-t8mntsa7/.archive-prepare-vi4goijn/imports/.candidate-j8jc4rgh/visual.svg: width must be 1920 pixels or omitted"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
-        "commit": "52e0240d4e025c8d3a5727be2a0fc41f676df9af",
-        "committed_at": "2026-12-08T20:41:17Z",
+        "commit": "23f8094285c0f14e71856c91419e34f026d891e7",
+        "committed_at": "2026-12-08T21:27:06Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -1028,12 +1025,12 @@
             "size": 5916
           },
           "visual.svg": {
-            "blob_sha": "2e97753fd769eb5ac5cc9b380cb53fb79f59f5ff",
-            "sha256": "9d417b805c5759e8dd0c40ffffd20b1025ced3a6c655c77c9d9a3a023cebd4c1",
-            "size": 2579646
+            "blob_sha": "04fbbdbf4006cdb1c41a927527378cf269fe84d7",
+            "sha256": "2018f86605fcbcd71c752ea3d8d12a786603f8be4c00afa3632d3a1b642c18f9",
+            "size": 2430530
           }
         },
-        "tree": "be50988707cc0064ed227cfce834ae58453ce6ec"
+        "tree": "6b9dfec61c54fae82260c5e7789a1453e3cc973c"
       },
       "state": "live"
     }
