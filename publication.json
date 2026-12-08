@@ -906,8 +906,8 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "94682004c9a19ce38d1d9ae3923ed0e32c484952",
-        "message": "/tmp/ddd-prepare-jhfobq_v/.archive-prepare-erkbz4vv/imports/.candidate-t13vjfpo/visual.svg: export a 1920 \u00d7 1080 canvas (viewBox=\"0 0 1920 1080\")"
+        "commit": "445b7dd3b324b6528dac3041f7c12c9f4760db6e",
+        "message": "/tmp/ddd-prepare-598d78lk/.archive-prepare-ddl73y8_/imports/.candidate-pjhexhez/visual.svg: export a 1920 \u00d7 1080 canvas (viewBox=\"0 0 1920 1080\")"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
