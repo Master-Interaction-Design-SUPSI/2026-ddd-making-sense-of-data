@@ -606,8 +606,8 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "a28ab859a8e321047e551364f271d28365b99e33",
-        "message": "media/naza.MP4: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
+        "commit": "2cc353fb63f73b98c43bbd6c450d2efda39e2a84",
+        "message": "visual.svg: use a static SVG without embedded code, links or animation"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
       "snapshot": {
