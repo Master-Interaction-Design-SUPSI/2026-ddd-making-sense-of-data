@@ -606,7 +606,7 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "2cc353fb63f73b98c43bbd6c450d2efda39e2a84",
+        "commit": "984879a3e3025f9ba20ef621bf865ea3ecea12fc",
         "message": "visual.svg: use a static SVG without embedded code, links or animation"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
