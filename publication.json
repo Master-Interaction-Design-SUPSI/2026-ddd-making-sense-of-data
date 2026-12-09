@@ -659,7 +659,10 @@
     "group-09": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "282f956427a40d081c4024b113417319681f5253",
+        "message": "media/Fake-faces-textiles.webp: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-09",
       "snapshot": {
         "commit": "40b0b2a87ef3edb6c63d00fdf0c84977ba02ca5a",
