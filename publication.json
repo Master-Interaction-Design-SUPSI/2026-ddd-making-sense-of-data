@@ -602,7 +602,10 @@
     "group-08": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "eba1e9f44359feb3e1502e046f9f5e944d60cfaf",
+        "message": "media/NAZA.MP4: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
       "snapshot": {
         "commit": "44c5f132c9296781fd91af112427b0eec4a79db8",
