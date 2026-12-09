@@ -506,8 +506,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-06",
       "snapshot": {
-        "commit": "4fa3c5a01c81bf19e2eaf113ab8d31f3cb4ed366",
-        "committed_at": "2026-12-09T21:42:58Z",
+        "commit": "317424be31af45feb1ee0326773593bcef38d489",
+        "committed_at": "2026-12-09T22:07:46Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -516,6 +516,41 @@
             "blob_sha": "41e2c2e2da5d0f5cf579a1ff9c0c33e4c3dd044b",
             "sha256": "a77e72b1266894c2da8a1de95fb4b999b2a4e8b106b9d9103d8dc87a761ae25e",
             "size": 833
+          },
+          "media/cooling-tower.jpg": {
+            "blob_sha": "4177ab0839ecd2a8d70a9c9408575d2553f14180",
+            "sha256": "d770857be733a3197dc4380303c205093d524be594ecaccd9a21f528f7527986",
+            "size": 464497
+          },
+          "media/data-centre-campus.jpg": {
+            "blob_sha": "d9e7900265c7b0efbefcf4417f3bb0a9d713c11e",
+            "sha256": "95df657c6bb77bfb4d6bc8b767d803545c7233dde2a04c78a01d06333d91c434",
+            "size": 350117
+          },
+          "media/dowagiac.jpg": {
+            "blob_sha": "9212a6afbf7dd10c85f3d9fc8af2f910acf11300",
+            "sha256": "e4adf2211c49dbb22f43616639b9e5db4dd6851512f5e9b694a8ee5042258ae8",
+            "size": 122435
+          },
+          "media/jet-overhead.mp3": {
+            "blob_sha": "35b6bc361cb0a8e8741ce76ee3d33d3f34172cf4",
+            "sha256": "636e20c0bc7d24bffc21a36eb5d78f9e1aaf8fdbbbcdf55c5f6b9cce409fc7f9",
+            "size": 2574835
+          },
+          "media/server-hum.mp3": {
+            "blob_sha": "7a6f1576c46a57e960e96d7ec6e317e80e428482",
+            "sha256": "435335b69d2777cff6c1a1411c251bf0c66ca4c5bcf861ba0137a1a3b2cb178e",
+            "size": 842318
+          },
+          "media/sound-level-meter.jpg": {
+            "blob_sha": "b87b55561d697e901f150545cd31fb2c02a9f589",
+            "sha256": "8964c9675cbcb6cf4412de777d9ef20e70c69da75c93a1c8ffca571689c18703",
+            "size": 43087
+          },
+          "media/vacuum-cleaner.mp3": {
+            "blob_sha": "8e7af1c26c596d15be9ca16b6b832b21602b6f28",
+            "sha256": "333d1a77336f594e9949e921ae98f24d5c8b2879097c43f4f6522a98d01c8791",
+            "size": 3650552
           },
           "text.md": {
             "blob_sha": "d17364550c694eab4f1de41c6f8d33403ae11a61",
@@ -528,7 +563,7 @@
             "size": 1666250
           }
         },
-        "tree": "5d580d8d99a8aaf99fb23087479a359fab41e50b"
+        "tree": "d3a08c8d639bbddb81038cf53d9c522e9931e9c8"
       },
       "state": "live"
     },
