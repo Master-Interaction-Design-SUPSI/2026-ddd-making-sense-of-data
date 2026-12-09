@@ -503,27 +503,24 @@
     "group-06": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "4953d4b12491a4b8794318d55a6bba53a5fe033f",
-        "message": "media.csv line 2: add the uploaded file's path, e.g. media/photo.jpg"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-06",
       "snapshot": {
-        "commit": "8199d87ef93095f2c3e2eecfa669cc5ab562e506",
-        "committed_at": "2026-11-25T11:00:07Z",
+        "commit": "4fa3c5a01c81bf19e2eaf113ab8d31f3cb4ed366",
+        "committed_at": "2026-12-09T21:42:58Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "d900e6be7b3d2a1808609d6866f5206f08050dea",
-            "sha256": "66322f7f72edf0aa93daf04f13f8b12c425c48836f595846764122596d316c30",
-            "size": 17
+            "blob_sha": "41e2c2e2da5d0f5cf579a1ff9c0c33e4c3dd044b",
+            "sha256": "a77e72b1266894c2da8a1de95fb4b999b2a4e8b106b9d9103d8dc87a761ae25e",
+            "size": 833
           },
           "text.md": {
-            "blob_sha": "7775b7ecfa30aa4773ec329bebdb1b25bff10cfa",
-            "sha256": "747d5ae8331827402b3d22e540be63101eb4c6b1aeaa8e50324b5ef5127fc66d",
-            "size": 2142
+            "blob_sha": "d17364550c694eab4f1de41c6f8d33403ae11a61",
+            "sha256": "90274fd538ad6ab67fc22599fc718efcf179a6f39e640076695e21d728f1682a",
+            "size": 2468
           },
           "visual.svg": {
             "blob_sha": "971ed77069ca00cea2a65e107036ec66ec9e0424",
@@ -531,7 +528,7 @@
             "size": 1666250
           }
         },
-        "tree": "24bce66da10f6727cd57612542bbb10222166754"
+        "tree": "5d580d8d99a8aaf99fb23087479a359fab41e50b"
       },
       "state": "live"
     },
