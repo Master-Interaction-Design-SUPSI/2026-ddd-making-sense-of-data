@@ -6,8 +6,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-01",
       "snapshot": {
-        "commit": "80a4bf667cc766a26af9395b77212bf69399d900",
-        "committed_at": "2026-12-09T15:32:26Z",
+        "commit": "9af244b12972ccf29500d8191d42e2d5efea90d5",
+        "committed_at": "2026-12-09T17:44:45Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -17,10 +17,15 @@
             "sha256": "66322f7f72edf0aa93daf04f13f8b12c425c48836f595846764122596d316c30",
             "size": 17
           },
-          "media/example-detail.svg": {
-            "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
-            "sha256": "2de05b15a1989bf1534113c14ba1220ffe841eb2efb51e2f58fbe12e475505db",
-            "size": 415
+          "media/driver-monitoring.mp4": {
+            "blob_sha": "11bb8ba54d86b5f2cdcad93f3ff981acbb9798ae",
+            "sha256": "5f5d86d5ea85102cff86658dd7a99c8b25e64f8f7f5784cf5124ecddc7dca785",
+            "size": 757849
+          },
+          "media/euro-ncap-test.mp4": {
+            "blob_sha": "491bf33bdbc24ac6f78df1b7142c529d1f84656f",
+            "sha256": "b59c511c35c75093a0e4fb9b03543a112ce126986d54607d0503099af290edc5",
+            "size": 1607874
           },
           "media/example-motion.mp4": {
             "blob_sha": "337fc656ffc7054da6d26d67c4c2f9651f58e92a",
@@ -37,6 +42,21 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
+          "media/interior-radar.mp4": {
+            "blob_sha": "8052e8c8b42b5c547633163a7df3b9391d61147b",
+            "sha256": "7065c655ae94595b2abd37e7787f995dfd0f8c371c41abc6162d287a3361ff7e",
+            "size": 1266576
+          },
+          "media/roof-lidar.jpg": {
+            "blob_sha": "a57960c8e77cfa9580b14f58b6c7cfd05a92ff4b",
+            "sha256": "80e1f2726048730125827a81a4980678ae64844d6493bdcb2ab856db959424fe",
+            "size": 268817
+          },
+          "media/sensor-map.png": {
+            "blob_sha": "fb1737d3858bd69d724248d207f5c457b7beb023",
+            "sha256": "09eca4847d25cbd121d8f74974842bb9fc334fd49be8b5a090adba1c82b0463f",
+            "size": 182848
+          },
           "text.md": {
             "blob_sha": "3219d24206c63fc9e272f1b6d19e084b824f0383",
             "sha256": "40aa4dbdcfa2fdd49565ca981d23c5a08cba5ef069610d8582401c0ce8334ddf",
@@ -48,7 +68,7 @@
             "size": 2365045
           }
         },
-        "tree": "4736e06fffad35e3208be8ea3c7e1de155f6386f"
+        "tree": "8e683720ec55c3877bf74cc16ca8cbb1546e7ed6"
       },
       "state": "live"
     },
