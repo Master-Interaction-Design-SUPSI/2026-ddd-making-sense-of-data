@@ -605,16 +605,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
       "snapshot": {
-        "commit": "a298fef3079939daa48c6e926d2a7c97be1c75e1",
-        "committed_at": "2026-12-09T17:52:39Z",
+        "commit": "3934f99900b2ae4519a7dd85d4725e93b7b06435",
+        "committed_at": "2026-12-09T17:57:41Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "fb3169f0ab54afc2f44a142c75c3deec0beb25d2",
-            "sha256": "a252114d06ac240c62e02dfcf7a584319f8a4128aec5ce66ed585f155520b3e5",
-            "size": 759
+            "blob_sha": "d8d80cf176552243447934f899f6f0c5eaddb414",
+            "sha256": "21402605446a0265f365fb581914ab7b4a60fff58f987d8e077e5b29869cd74c",
+            "size": 1228
           },
           "media/companies.png.jpg": {
             "blob_sha": "d6609f35f43c92e20a4170569cc9fa6968ee9076",
@@ -651,6 +651,11 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
+          "media/tatreez.jpg": {
+            "blob_sha": "98303919a82be9337cbc0c017166be1ebcf888ed",
+            "sha256": "4b1d5af9f48330f7413c2655fe30f97614f773932328f70d1952aab0f92bb6df",
+            "size": 38513
+          },
           "media/un-inqc.jpg": {
             "blob_sha": "71df1049211eca5a3a2dc1267ad377499beb826f",
             "sha256": "b23dbbd42a90d71ccf08b30d6063f8d1fd8d98efc564663f09b2389e941c2b3b",
@@ -667,7 +672,7 @@
             "size": 832
           }
         },
-        "tree": "03a79954718558079b20c5435d05a197ea4c0f33"
+        "tree": "2e237fca403a821f5817d40dbf8335575282ab02"
       },
       "state": "live"
     },
