@@ -664,22 +664,19 @@
     "group-09": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "1d8f16764adb12c80a0da420671c1f52dfa7001a",
-        "message": "media/Fake-faces-textiles.webp: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-09",
       "snapshot": {
-        "commit": "40b0b2a87ef3edb6c63d00fdf0c84977ba02ca5a",
-        "committed_at": "2026-12-09T11:04:26Z",
+        "commit": "d57ea01c4bddb3546c1f536e77e72c8980f8465f",
+        "committed_at": "2026-12-09T15:49:52Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "84ed462fd7dbdd2f0e30582c2b5419b9b05c06d5",
-            "sha256": "ec945a28631e23859407921d60eb4c5a5ede9b87049ad1b5c6e60e3c74f6d455",
-            "size": 1753
+            "blob_sha": "7239f201efd2777775940e292462926f52837e97",
+            "sha256": "323b677cbe568425633f87698efcc9e2786440a76cea627aaf93b623e9debe49",
+            "size": 1990
           },
           "media/adversarial-sign.mp4": {
             "blob_sha": "6e97b452d55671d5b1d0b51a026b5b68536e3af7",
@@ -736,6 +733,11 @@
             "sha256": "458bf44dbb5ef68bbe380028da03eaaeda9e2bb069a960c2f5030dc489cf9120",
             "size": 493537
           },
+          "media/fake-faces-textiles.webp": {
+            "blob_sha": "b5ffdfb2d69cbe4865c5b21b318bbc5a20c0db15",
+            "sha256": "ffc6393a12af50d72edeb8f737e7a6376e36be7362f533feb0e87a8c2f60a67e",
+            "size": 20716
+          },
           "media/glasses-stickers.gif": {
             "blob_sha": "7ea7c22d88f2fc986d5a8a5b03b68e9ae50ccf78",
             "sha256": "c3ac122d5cdf7216595315f9133766ae20f079f95da8dff630c16be11e538f22",
@@ -760,6 +762,11 @@
             "blob_sha": "7a49df2c5d7aaa797a7e7cba0705300f08a9d48f",
             "sha256": "86973769f106b7d9e9b535b8085da1b6c799a808bfc4b6f417ae18ed6eefbe7b",
             "size": 135524
+          },
+          "media/printed-garments.webp": {
+            "blob_sha": "4f5a224226b08a74d5c32a079f8b3cff293c6729",
+            "sha256": "2678598b6bc0707a0c2bd6575cdef40e94d7d9598f058366344880a41da9d37d",
+            "size": 65566
           },
           "media/prosthetics.jpg": {
             "blob_sha": "c5a258727e09aa6f3f0e69f3878a3ba917113e9e",
@@ -797,7 +804,7 @@
             "size": 1184549
           }
         },
-        "tree": "644d939a4c389d6bd61496dc9978e66e4f64645f"
+        "tree": "cad243cfb00aab07d69f8bf359b939086cc12b08"
       },
       "state": "live"
     },
