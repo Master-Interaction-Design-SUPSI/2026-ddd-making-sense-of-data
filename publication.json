@@ -6,8 +6,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-01",
       "snapshot": {
-        "commit": "5a4bde4c2eebbc08a3af50c7c0fbd26d10f14d51",
-        "committed_at": "2026-12-09T14:20:00Z",
+        "commit": "80a4bf667cc766a26af9395b77212bf69399d900",
+        "committed_at": "2026-12-09T15:32:26Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -43,26 +43,23 @@
             "size": 3290
           },
           "visual.svg": {
-            "blob_sha": "3a61e111092bbad9ea9c0e337ffac6aac89ae95b",
-            "sha256": "48bd0c39ac0a6a9d0f65ec0e82b9a89537dc373d1641463d0b1da2f5fa920e3d",
-            "size": 2496483
+            "blob_sha": "9adcc9f89f6a54daa26f917b5cda5477e08ab9cf",
+            "sha256": "4936ad2ea2a66569100691a4822908c384f2939bc012ca453b426b875f16b360",
+            "size": 2365045
           }
         },
-        "tree": "eff04deb7da1ef7862cde9334ac48d7e939caa69"
+        "tree": "4736e06fffad35e3208be8ea3c7e1de155f6386f"
       },
       "state": "live"
     },
     "group-02": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "5b9a166235e55702884e612b31c4233a58b4db65",
-        "message": "sssss.svg: use a static SVG without embedded code, links or animation"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-02",
       "snapshot": {
-        "commit": "cdde59eb855bf243898edad18436c0bb2fd33bea",
-        "committed_at": "2026-12-09T15:04:50Z",
+        "commit": "253733b383e6de7db8b966fe7aa131da8c15270f",
+        "committed_at": "2026-12-09T15:31:49Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -142,18 +139,23 @@
             "sha256": "ef76d984778e78078d5f4cf4960af629aee445addfb572e5d766df55ba5e1482",
             "size": 31926
           },
+          "sssss.svg": {
+            "blob_sha": "44933f5886eea0ddc85e7e5d0d6da98f549a928b",
+            "sha256": "e0b750a997ff84f8b9c7ba5f934cc51999b1e20d5aac08b1ea99c4edac385ffe",
+            "size": 2357974
+          },
           "text.md": {
             "blob_sha": "34877c2f6e67fef21be1baa2c3c12811230c8921",
             "sha256": "c6887ba9f798905a329f34c894fb72fb63ae82296560b7d98db3c0e0fd86b08f",
             "size": 2858
           },
           "visual.svg": {
-            "blob_sha": "f3f5c61cc5a594e887a916b86a93d0a3301d9b8a",
-            "sha256": "d546cef189cd9835b3bc1cf18a882febae759aa5d8b58546765bb05303e598d1",
-            "size": 2281005
+            "blob_sha": "44933f5886eea0ddc85e7e5d0d6da98f549a928b",
+            "sha256": "e0b750a997ff84f8b9c7ba5f934cc51999b1e20d5aac08b1ea99c4edac385ffe",
+            "size": 2357974
           }
         },
-        "tree": "8c423dd0b25206c0f59445dbd01d73466dd31d1a"
+        "tree": "3c19dfd4ae19aa9afa69c9ad0c9b21c5caa1ba0c"
       },
       "state": "live"
     },
