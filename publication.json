@@ -6,8 +6,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-01",
       "snapshot": {
-        "commit": "29dc370f3201844417c067443ea0be0edb1e5d77",
-        "committed_at": "2026-12-09T17:50:14Z",
+        "commit": "e6c42edf69fe991d2283e494c13e4a55774bb613",
+        "committed_at": "2026-12-09T18:16:27Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -43,9 +43,9 @@
             "size": 182848
           },
           "text.md": {
-            "blob_sha": "3219d24206c63fc9e272f1b6d19e084b824f0383",
-            "sha256": "40aa4dbdcfa2fdd49565ca981d23c5a08cba5ef069610d8582401c0ce8334ddf",
-            "size": 3290
+            "blob_sha": "65eb6b66e3e7f47fc9ca19870d5e7f9c21fb0a4f",
+            "sha256": "c99773115ad4a7a8c71b1205100d1483e068392275b59b0bb94a5a346db3c129",
+            "size": 2984
           },
           "visual.svg": {
             "blob_sha": "9adcc9f89f6a54daa26f917b5cda5477e08ab9cf",
@@ -53,7 +53,7 @@
             "size": 2365045
           }
         },
-        "tree": "bb7953a9ea8b9c5c0d4a45614963b203e41a3ec5"
+        "tree": "1b36ad81af645fef7f006c98fa5bc1ba7bd3d852"
       },
       "state": "live"
     },
@@ -503,7 +503,10 @@
     "group-06": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "4953d4b12491a4b8794318d55a6bba53a5fe033f",
+        "message": "media.csv line 2: add the uploaded file's path, e.g. media/photo.jpg"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-06",
       "snapshot": {
         "commit": "8199d87ef93095f2c3e2eecfa669cc5ab562e506",
@@ -603,7 +606,7 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "eba1e9f44359feb3e1502e046f9f5e944d60cfaf",
+        "commit": "c438e3332f26a2e8576176b896d90ae52697d97b",
         "message": "media/NAZA.MP4: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
