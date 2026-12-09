@@ -1,5 +1,5 @@
 ---
-title: "Camouflage Against Facial Recognition: Material Strategies to Interfere with AI Surveillance"
+title: Camouflage as Material Resistance to AI
 
 authors: Elena Nobis - Giulia Giussani
 ---
