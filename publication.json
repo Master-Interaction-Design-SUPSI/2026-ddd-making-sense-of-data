@@ -606,8 +606,8 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "c438e3332f26a2e8576176b896d90ae52697d97b",
-        "message": "media/NAZA.MP4: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
+        "commit": "c37d74b9275bd1db6f8fd3064c47f0c5957adbd5",
+        "message": "media/naza.MP4: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
       "snapshot": {
