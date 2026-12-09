@@ -605,8 +605,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
       "snapshot": {
-        "commit": "8f7c280e3e8f7e7d6d27f738f20b3575a751870d",
-        "committed_at": "2026-12-09T17:50:17Z",
+        "commit": "a298fef3079939daa48c6e926d2a7c97be1c75e1",
+        "committed_at": "2026-12-09T17:52:39Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -620,6 +620,11 @@
             "blob_sha": "d6609f35f43c92e20a4170569cc9fa6968ee9076",
             "sha256": "100f6488c77b3c4f87c25a54585a9e355e9ecaa12f8b284e02d849906f78853d",
             "size": 154398
+          },
+          "media/culture_israel_hamas_war_ai_disinformation.jpg": {
+            "blob_sha": "a74f7e4218ea61bc577b00dde8417974d5049f24",
+            "sha256": "3dcf78c872638d9df3e40b64c3f1879c9ce92ab7b3eb3244babb186e1ccc338a",
+            "size": 781612
           },
           "media/data_centers_critical_minerals.jpg": {
             "blob_sha": "1a1a34d57da7023d81928979acde25628c23bca7",
@@ -662,7 +667,7 @@
             "size": 832
           }
         },
-        "tree": "0b3c6cee098800bab425de1efac297f4fece806e"
+        "tree": "03a79954718558079b20c5435d05a197ea4c0f33"
       },
       "state": "live"
     },
