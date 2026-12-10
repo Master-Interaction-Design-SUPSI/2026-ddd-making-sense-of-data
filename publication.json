@@ -167,22 +167,24 @@
     "group-03": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "705bcf3f85731c519ad2fff3283f4d8252dcf0a1",
-        "message": "media.csv line 12: add the uploaded file's path, e.g. media/photo.jpg"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
-        "commit": "1f946d01333a4c6f0c3c289be288ca685ab1d44c",
-        "committed_at": "2026-12-10T03:53:08Z",
+        "commit": "6be60d376852849a6c9d32ff3527df038e463c13",
+        "committed_at": "2026-12-10T08:04:31Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "1186ee657619d3273bf0493837183175fb549d9f",
-            "sha256": "4d9d1b3ae6812ffde4fd08c150e49a5787fcac01f4651cbc2492c5cd5169f70e",
-            "size": 1833
+            "blob_sha": "d84ffa44e13c30d62fde0674e6bccccbff48683c",
+            "sha256": "7be24c06c8b7db9c693efdb75cbcd3b3eb54718af59df1219bd4f30372a7b818",
+            "size": 1910
+          },
+          "media/ars_technica.jpg": {
+            "blob_sha": "a361a379d30c54cdbead36d44260ec68bceb36ad",
+            "sha256": "05746d29f4f6cb7a13c32a1eea8fb13e0abde643351901c309dc8a57e3410950",
+            "size": 382877
           },
           "media/avengers_vs_ai.webp": {
             "blob_sha": "f22aee28f3a59e479f655355cbd6b9f02be6a5d5",
@@ -194,15 +196,30 @@
             "sha256": "026177a59a043d114444bb0f20e531f9de930f93d1d71c56d2c50dc1047a72e0",
             "size": 1401806
           },
+          "media/copyright_map.jpg": {
+            "blob_sha": "97a34dd172f916dc701ff70e2c75e0675e328e08",
+            "sha256": "4e3a980dd7a1eb6674fcc6fe4a96f5ebd46fe71d4ff111b2811a8b3c06d7b4e2",
+            "size": 307428
+          },
           "media/fake_football.jpg": {
             "blob_sha": "3b9a6d0789f30361797dea0641c3c7ea2b1258bb",
             "sha256": "6c02788827e8df6fbb0e6da0c6f952b552d79cacb488fee8d97533ad6ad4e7db",
             "size": 112763
           },
+          "media/lawsuit_tracker.jpg": {
+            "blob_sha": "668b191295a359a0438c92bc666a088562e58c62",
+            "sha256": "6ccae7692f9ebddb6a48d63e96544a9e0c75195bcc20473a4c52f4a970edda29",
+            "size": 453658
+          },
           "media/miyazaki.webp": {
             "blob_sha": "ff943099e327ff77b39e4e33d65bf317dffcff9d",
             "sha256": "90535d619012b4daedd488dd47c590577a012a04e42d414fa3f1267e9f298952",
             "size": 66186
+          },
+          "media/plsn_december_2025.jpg": {
+            "blob_sha": "22f1b61b9866ac0d4c36bf38027070a836501ee2",
+            "sha256": "65a5cede9e8f77f95da1bb6ba0ac75b8995959397c98ae716b2084f3f0a1d42c",
+            "size": 1364842
           },
           "media/udio_suno.mp3": {
             "blob_sha": "a78f2bf61517ba70de56fc1d5eabbb2f3b3f8171",
@@ -210,9 +227,9 @@
             "size": 4311497
           },
           "text.md": {
-            "blob_sha": "0bcc5f9ce124ee0ada37cd1707625a1745f46ef1",
-            "sha256": "0dea30c91705ebb96127931ba939cf8621d672c72753ad167a9a43c6d97fed66",
-            "size": 2031
+            "blob_sha": "d9cd35653954fe3b4654c06361fabb40457d6ce2",
+            "sha256": "118e18ab820f04f4e77958487297082290e0c81a4732c15d2edc5320bed59467",
+            "size": 3365
           },
           "visual.svg": {
             "blob_sha": "be201928a28eea575364e09396388906c96d8267",
@@ -220,7 +237,7 @@
             "size": 122576
           }
         },
-        "tree": "0d186273ebc74c1844261270653974faa1c91c36"
+        "tree": "ec37bb9607a8e592723de5148f21c80484c93897"
       },
       "state": "live"
     },

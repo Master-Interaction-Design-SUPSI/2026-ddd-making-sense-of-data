@@ -1,16 +1,19 @@
 name,source,file
 wide detail,https://example.org/wide-detail,media/example-detail.svg
-tall transparent detail,https://example.org/tall-detail,media/example-tall.svg
-five-second demonstration tone,https://example.org/demonstration-tone,media/example-tone.mp3
-generated test pattern,https://example.org/test-pattern,media/example-motion.mp4
+
 
 gettyimagesvsstabilityai,https://www.youtube.com/live/pph7sufCglc?si=IxQME5dOg2jgA8oo,media/gettyimg_vs_stabilityai.mp4
 stolen_music,https://cdn.theatlantic.com/thumbor/YIPygD0VOJpiSR1_2iVPn3Nq0-I=/1500x844/filters:format(vp9)/media/cinemagraph/2026/06/12/2026_05_28_AI-Music_mpg3.mp4,media/stolen_music.webm
 book_scraping,https://cdn.theatlantic.com/thumbor/Y-tiE1m0FE8Z1NtpKh7bMToMwXo=/0x0:1200x675/976x549/media/img/mt/2025/03/AI2/original.gif,media/book_scraping.webp
 court_listener,https://packaged-media.redd.it/qyases6tkt9c1/pb/m2-res_854p.mp4?m=DASHPlaylist.mpd&var=sgpssan&v=1&e=1796184000&s=415a5340816f01ff960bc1e27b9b5273384eac40,media/court_listener.mp4
-miyazaki_ai,https://frontline.thehindu.com/news/ghibli-animation-openai-miyazaki/article69385499.ece,media/miyazaki_ai.webp
-avengers_vs_ai,https://www.courtlistener.com/docket/70513159/1/disney-enterprises-inc-v-midjourney-inc/,media/avengers_vs_ai.webp
-fake_football,https://www.instagram.com/p/DQ3LBteDIrL/,media/fake_football.jpg
-haveibeentrained,https://arstechnica.com/information-technology/2022/09/have-ai-image-generators-assimilated-your-art-new-tool-lets-you-check/?utm_source=chatgpt.com,media/haveibeentrained.jpg
-chatgptiseatingtheworld-ai_copyright_case_tracker,https://chatgptiseatingtheworld.com/aicopyrightcasetracker/,media/chatgptiseatingtheworld-ai_copyright_case_tracker.jpg
+
 complaint,https://storage.courtlistener.com/recap/gov.uscourts.cand.472306/gov.uscourts.cand.472306.1.0_1.pdf,media/complaint.jpg
+miyazaki,https://frontline.thehindu.com/news/ghibli-animation-openai-miyazaki/article69385499.ece,media/miyazaki.webp
+avengers_vs_ai,https://storage.courtlistener.com/recap/gov.uscourts.cacd.973999/gov.uscourts.cacd.973999.1.0_6.pdf,media/avengers_vs_ai.webp
+fake_football,https://jolt.law.harvard.edu/assets/articlePDFs/v372/6-Copyright-Regenerated-Harnessing-GenAI-to-Measure-Originality-and-Copyright-Scope.pdf,media/fake_football.jpg
+ars_technica,https://arstechnica.com/information-technology/2022/09/have-ai-image-generators-assimilated-your-art-new-tool-lets-you-check/,media/ars_technica.jpg
+copyright_map,https://chatgptiseatingtheworld.com/aicopyrightcasetracker/,media/copyright_map.jpg
+lawsuit_tracker,https://ailawsuittracker.com/,media/lawsuit_tracker.jpg
+plsn_december_2025,https://mydigitalpublication.com/publication/?i=857946&p=70&pp=1&view=issueViewer,media/plsn_december_2025.jpg
+
+udio_suno,https://www.404media.co/listen-to-the-ai-generated-ripoff-songs-that-got-udio-and-suno-sued/,media/udio_suno.mp3
