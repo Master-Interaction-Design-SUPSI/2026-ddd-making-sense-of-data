@@ -620,8 +620,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
       "snapshot": {
-        "commit": "0769a9b4d685a195b968129d40bbc896405d7eb9",
-        "committed_at": "2026-12-10T08:32:02Z",
+        "commit": "6f70e71e3628c72b17f4cd9b5acb263bdc5dfdd8",
+        "committed_at": "2026-12-10T08:39:31Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -671,6 +671,11 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
+          "media/mass_surveilance.mp4": {
+            "blob_sha": "c8714e8d7d6839dd4a184241497a7f89f899cb5d",
+            "sha256": "b452f7d9ee65883874baff4f061360e3b84bbbdeb28e28b934b09e6635864969",
+            "size": 18853426
+          },
           "media/naza_video.mp4": {
             "blob_sha": "a9a29c8da99ac008f9b4b2c0c862a874548d5f70",
             "sha256": "a739ec20c7614f920f0223629d92a86e63c6f1d7e5a0b553d2aee3902a3558e3",
@@ -692,9 +697,9 @@
             "size": 148637
           },
           "text.md": {
-            "blob_sha": "55602d54d3d09b3ce43cdb7a8543e278f59957bb",
-            "sha256": "fd2d209ba4e4b3de619db371262d45afd03c80b900ff5eadc1ada5f8e28dd80b",
-            "size": 2695
+            "blob_sha": "c93c9e897ad82a1860e2ca24676dd205ab1b8327",
+            "sha256": "7353ebc5cd75ec6c233d21d85b29a1770d4e8a9b12596f1d14967e36d717fc0a",
+            "size": 2696
           },
           "visual.svg": {
             "blob_sha": "a22718f8a6cb70b6e98658f89ad52c1dd157006b",
@@ -702,7 +707,7 @@
             "size": 2642832
           }
         },
-        "tree": "15dc5d5f1cd48aeb75ceab86f9187cfb78b37ece"
+        "tree": "534dc98223f320ee16e944e32803f91b634c4d34"
       },
       "state": "live"
     },
