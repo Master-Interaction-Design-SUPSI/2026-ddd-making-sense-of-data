@@ -60,14 +60,11 @@
     "group-02": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "9cef2a21075b944e2112bddb3b68ecb92a0290e6",
-        "message": "visual_v38.svg: use a static SVG without embedded code, links or animation"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-02",
       "snapshot": {
-        "commit": "94a00a975d46e0e7fc2a306fc37db1a283940158",
-        "committed_at": "2026-12-09T16:25:00Z",
+        "commit": "36c3533364855a8607c9ec3b444238e60c4d7e82",
+        "committed_at": "2026-12-10T09:21:10Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -158,12 +155,17 @@
             "size": 2939
           },
           "visual.svg": {
-            "blob_sha": "44933f5886eea0ddc85e7e5d0d6da98f549a928b",
-            "sha256": "e0b750a997ff84f8b9c7ba5f934cc51999b1e20d5aac08b1ea99c4edac385ffe",
-            "size": 2357974
+            "blob_sha": "95f4347b0f0d4136d3ac15106d7ab417b60e1454",
+            "sha256": "be144f0d56c17bfb45e8e29acb3ed16d7b85366d4da1f621c1323a7564b50472",
+            "size": 2369824
+          },
+          "visual_v38.svg": {
+            "blob_sha": "95f4347b0f0d4136d3ac15106d7ab417b60e1454",
+            "sha256": "be144f0d56c17bfb45e8e29acb3ed16d7b85366d4da1f621c1323a7564b50472",
+            "size": 2369824
           }
         },
-        "tree": "7b2539a7a22f983da2d2f68cdc23aac658294e64"
+        "tree": "e687b36cf8e682a3c60d87840cfdfb6334dfbe75"
       },
       "state": "live"
     },
@@ -173,8 +175,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
-        "commit": "99b22f4d99b7adf67d66be67351f7d2059d427c3",
-        "committed_at": "2026-12-10T09:11:33Z",
+        "commit": "795e4aaa647d6b0ae48e861aaf63ad58b5f22391",
+        "committed_at": "2026-12-10T09:20:29Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -255,9 +257,9 @@
             "size": 4311497
           },
           "text.md": {
-            "blob_sha": "2c022d1fb41abf828ef675775b20b5a9e3d71a82",
-            "sha256": "397fd282e59f3855a92fc4ec53c3fcb00514be6033c8a8f1f68433cbd474fe25",
-            "size": 3555
+            "blob_sha": "21aecf86ec1259598bf178b6796532d3cbc0508d",
+            "sha256": "deb2a12d3ba228da07c0dfefee3ddd9ad8f5b47eb696a0144d83b4ae9814b8cd",
+            "size": 3658
           },
           "visual.svg": {
             "blob_sha": "be201928a28eea575364e09396388906c96d8267",
@@ -265,7 +267,7 @@
             "size": 122576
           }
         },
-        "tree": "21ed45bd1d1f08fa9c8d5df940586dc381bda6ea"
+        "tree": "5cdf283f1a5fe5141fab7a18ffa83cbfe51aef65"
       },
       "state": "live"
     },
