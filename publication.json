@@ -170,8 +170,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
-        "commit": "18f2bdad01940ec5aa4738c8177ce1ccb5ea271c",
-        "committed_at": "2026-12-10T03:24:01Z",
+        "commit": "688979d5d09d2ff7ce3f75315589f4075913be86",
+        "committed_at": "2026-12-10T03:30:02Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -182,11 +182,6 @@
             "size": 1833
           },
           "media/book_scraping.webp": {
-            "blob_sha": "d3f5a12faa99758192ecc4ed3fc22c9249232e86",
-            "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
-            "size": 2
-          },
-          "media/court_listener.mp4": {
             "blob_sha": "d3f5a12faa99758192ecc4ed3fc22c9249232e86",
             "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
             "size": 2
@@ -210,16 +205,6 @@
             "blob_sha": "750d53b10beb81e788491b7171581f8be1714a1f",
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
-          },
-          "media/fake_football.jpg": {
-            "blob_sha": "3b9a6d0789f30361797dea0641c3c7ea2b1258bb",
-            "sha256": "6c02788827e8df6fbb0e6da0c6f952b552d79cacb488fee8d97533ad6ad4e7db",
-            "size": 112763
-          },
-          "media/gettyimg_vs_stabilityai.mp4": {
-            "blob_sha": "d3f5a12faa99758192ecc4ed3fc22c9249232e86",
-            "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
-            "size": 2
           },
           "media/haveibeentrained.jpg": {
             "blob_sha": "a361a379d30c54cdbead36d44260ec68bceb36ad",
@@ -262,7 +247,7 @@
             "size": 122576
           }
         },
-        "tree": "4178e784a4af19b319d69d95eaab1fb0406911ae"
+        "tree": "bf7f8f9e4b41159e39e66bc1fc99870ff68fe68f"
       },
       "state": "live"
     },
