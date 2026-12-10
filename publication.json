@@ -170,8 +170,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
-        "commit": "f2bacfc87be6f51f00a177738ceb632775764425",
-        "committed_at": "2026-12-10T03:48:50Z",
+        "commit": "1f946d01333a4c6f0c3c289be288ca685ab1d44c",
+        "committed_at": "2026-12-10T03:53:08Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -181,30 +181,20 @@
             "sha256": "4d9d1b3ae6812ffde4fd08c150e49a5787fcac01f4651cbc2492c5cd5169f70e",
             "size": 1833
           },
+          "media/avengers_vs_ai.webp": {
+            "blob_sha": "f22aee28f3a59e479f655355cbd6b9f02be6a5d5",
+            "sha256": "9537cb3b92c184d721fd95fd2e8762b004c42f70542534f2ddccd7615bb078e2",
+            "size": 65628
+          },
           "media/complaint.jpg": {
             "blob_sha": "fdce18267dc16b10bca2352ac9ec53600ec0cd34",
             "sha256": "026177a59a043d114444bb0f20e531f9de930f93d1d71c56d2c50dc1047a72e0",
             "size": 1401806
           },
-          "media/example-detail.svg": {
-            "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
-            "sha256": "2de05b15a1989bf1534113c14ba1220ffe841eb2efb51e2f58fbe12e475505db",
-            "size": 415
-          },
-          "media/example-motion.mp4": {
-            "blob_sha": "337fc656ffc7054da6d26d67c4c2f9651f58e92a",
-            "sha256": "af65d6c8dfb74fc7be4c7e102e33991e6391b46904a87587cd97981faeb997fd",
-            "size": 471087
-          },
-          "media/example-tall.svg": {
-            "blob_sha": "1e81fbfa42b82a456192d63423db106d9fbad7a8",
-            "sha256": "d339274c8302d13e91639218ec957cd772bb3f2354d384a0a4452d7536715fc6",
-            "size": 294
-          },
-          "media/example-tone.mp3": {
-            "blob_sha": "750d53b10beb81e788491b7171581f8be1714a1f",
-            "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
-            "size": 20393
+          "media/fake_football.jpg": {
+            "blob_sha": "3b9a6d0789f30361797dea0641c3c7ea2b1258bb",
+            "sha256": "6c02788827e8df6fbb0e6da0c6f952b552d79cacb488fee8d97533ad6ad4e7db",
+            "size": 112763
           },
           "media/miyazaki.webp": {
             "blob_sha": "ff943099e327ff77b39e4e33d65bf317dffcff9d",
@@ -227,7 +217,7 @@
             "size": 122576
           }
         },
-        "tree": "a52a2bba05fdcd95ca7b9cfc72c5ce5c5e3a3562"
+        "tree": "0d186273ebc74c1844261270653974faa1c91c36"
       },
       "state": "live"
     },
