@@ -2,7 +2,21 @@
 title: In Plain Sight 
 authors: Yana Najy, Selena Picardi
 ---
+Your phone leads to Israel's AI targeting and surveillance. Where a company is confirmed, its AI link is not.
 
+We traced 26 links from the parts of your phone [IMAGE] to the companies [[company]] behind them, the AI systems they feed and the Israeli units that use them. Only three companies – {#A81432|Microsoft, Palantir and HPE} – have confirmed working for the Israeli state, and none of them ties that work to an AI system {#6B6B6B|(Albanese, 2025)}. Every other link rests on journalists, watchdogs or allegations.
+
+The same infrastructure [[datacenter]] that runs our phones also runs Israel's military and state systems. Israel's Unit 8200[[unit8200]] stored millions of Palestinians' {#801E5D|intercepted calls} on Microsoft's commercial cloud [[naza]] {#6B6B6B|(Davies & Abraham, 2025)}, while AI systems such as {#AA381E|Lavender} [[lavender]] turn people's data into {#AA381E|bombing targets} in Gaza [VIDEO] {#6B6B6B|(Abraham, 2024)}, where a UN Commission of Inquiry [[un]] concluded in 2025 that Israel is committing genocide {#6B6B6B|(Independent International Commission of Inquiry, 2025)}.
+
+In Plain Sight asks: through which companies and infrastructures do the parts of an everyday phone (its camera, storage, processor and battery) connect to Israel's AI systems of surveillance and targeting, and how well documented is each connection?
+
+Each chain runs from a part of the phone through the company that makes it (23 firms), the AI system it feeds (19, from {#AA381E|bombing-target generators} to {#466840|remote guns in Hebron} [VIDEO] {#6B6B6B|(Amnesty International, 2023)}) and the Israeli unit that operates it. Every line answers two questions: does the company work for the Israeli state? (shade: {#A81432|company or official source 3}, {#484848|journalists 11}, {#8A8A8A|watchdogs 11}, one rights-group report 1) and does that work feed this AI system? (style: directly 18, inferred 6, alleged 2).
+
+The gaps are part of the finding: these supply chains are built to stay out of sight. The phone carries the colours of the Palestinian flag; systems and units take the thread colours of Gaza's tatreez [[tatreez]] {#6B6B6B|(Tatreez & Tea, 2022)}.
+
+
+
+_____
 Artificial intelligence is often presented as weightless, yet it runs on material things: chips[[minerals]], batteries, camera sensors, servers, cloud data centers and cables[[datacenter]] {#6B6B6B|[(Crawford, 2021)](https://doi.org/10.12987/9780300252392)}. **The same infrastructure that runs our phones also runs Israel's military and state systems.** Israel's [Unit 8200](https://en.wikipedia.org/wiki/Unit_8200) (its military signals-intelligence unit)[[unit8200]] stored millions of Palestinians' {#9B1359|intercepted calls} on Microsoft's commercial cloud [[naza]] {#6B6B6B|(Davies & Abraham, 2025)}, while AI systems such as {#7B001B|Lavender} [[lavender]] turn people's data into {#7B001B|bombing targets} in Gaza [VIDEO] {#6B6B6B|[(Abraham, 2024)](https://www.theguardian.com/world/2025/aug/06/microsoft-israeli-military-palestinian-phone-calls-cloud)}, where a UN Commission of Inquiry [[un]] concluded in 2025 that Israel is committing genocide {#6B6B6B|(Independent International Commission of Inquiry, 2025)}.
 
 **In Plain Sight** asks: _through which companies and infrastructures do the parts of an everyday phone_ (its camera, storage, processor and battery) _connect to Israel's AI systems of surveillance and targeting, and how well documented is each connection?_
