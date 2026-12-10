@@ -931,7 +931,10 @@
     "group-11": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "4dcfa8402754d60132edf02dd9bf9d4cea8c6e04",
+        "message": "media/TimSweeneyTweet.jpeg: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-11",
       "snapshot": {
         "commit": "212502e8c7095068059dd1ef4110d1b41b1d9869",
