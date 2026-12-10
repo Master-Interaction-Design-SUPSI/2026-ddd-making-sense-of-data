@@ -170,8 +170,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
-        "commit": "6be60d376852849a6c9d32ff3527df038e463c13",
-        "committed_at": "2026-12-10T08:04:31Z",
+        "commit": "d928505722ff76e50fb58296ba153d11c1d5f31a",
+        "committed_at": "2026-12-10T08:11:33Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -206,10 +206,20 @@
             "sha256": "6c02788827e8df6fbb0e6da0c6f952b552d79cacb488fee8d97533ad6ad4e7db",
             "size": 112763
           },
+          "media/getty_images_vs_stability.mp4": {
+            "blob_sha": "aeed9b2a1fefdba3d3534ea305bd880421d74d5c",
+            "sha256": "9d7b4f646e44ba20456acf954bbc590c263db535d3a573cc2e9cf76cd4a904e7",
+            "size": 17077993
+          },
           "media/lawsuit_tracker.jpg": {
             "blob_sha": "668b191295a359a0438c92bc666a088562e58c62",
             "sha256": "6ccae7692f9ebddb6a48d63e96544a9e0c75195bcc20473a4c52f4a970edda29",
             "size": 453658
+          },
+          "media/midjourney.mp4": {
+            "blob_sha": "643e36b260a6416d39d882f7ae1b12b5bf83eb61",
+            "sha256": "e7493e94ea694aed3ee2f91fa41455481c70110a1369ec260d1f7b09ce4586c6",
+            "size": 4116217
           },
           "media/miyazaki.webp": {
             "blob_sha": "ff943099e327ff77b39e4e33d65bf317dffcff9d",
@@ -220,6 +230,21 @@
             "blob_sha": "22f1b61b9866ac0d4c36bf38027070a836501ee2",
             "sha256": "65a5cede9e8f77f95da1bb6ba0ac75b8995959397c98ae716b2084f3f0a1d42c",
             "size": 1364842
+          },
+          "media/stolen_books.webp": {
+            "blob_sha": "54a5e23c30ec8c5cf9fe2ed13854bbfbc7106517",
+            "sha256": "57431438b5126c0bf753cc86567f0b46af65e6bcae22fc09fe4166f3b8305a3e",
+            "size": 2492746
+          },
+          "media/stolen_music.webm": {
+            "blob_sha": "c830be813e94ba594e84d7ebea4de46fea76f242",
+            "sha256": "14f0c53be533f69f25607702bf7d2721dada3f325f4dce56b20d057e63ad3d91",
+            "size": 2439952
+          },
+          "media/stolen_video.webp": {
+            "blob_sha": "ac5a55b4df16da201c2384c43ef1f9687a33ea66",
+            "sha256": "66b0a909ee12ee6109cc7f698d225ed5f1be8c9d04824b6d3a92a450c1aa9117",
+            "size": 2036706
           },
           "media/udio_suno.mp3": {
             "blob_sha": "a78f2bf61517ba70de56fc1d5eabbb2f3b3f8171",
@@ -237,7 +262,7 @@
             "size": 122576
           }
         },
-        "tree": "ec37bb9607a8e592723de5148f21c80484c93897"
+        "tree": "fd3f9bef820709af129290ef391e285438aef4f3"
       },
       "state": "live"
     },
