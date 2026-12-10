@@ -15,7 +15,7 @@ Our visualisation follows the 19 highest-consuming models. Command R+ travels {#
 
 Even within this selection, {#EB0000|**8 of the 19 models**} stop within the first 400 metres. Across the full benchmark, {#EB0000|**51 of the 62 models**} stop within this distance.
 
-The route becomes progressively darker as equivalent electricity consumption increases. Numbered markers indicate model rankings, while {#F29CF7|pink}, {#6D4EFD|purple} and {#FB530C|orange} distinguish three hardware classes: single consumer GPU, single cloud GPU and multiple cloud GPUs [[model classes]] [[Hugging Face, 2025. AI Energy Score documentation|https://huggingface.github.io/AIEnergyScore/|type=bibliography]]. Electricity consumption varies considerably even within the same hardware class.
+The route becomes progressively darker as equivalent electricity consumption increases. Numbered markers indicate model rankings, while colours distinguish three hardware classes: {#F29CF7|single consumer GPU}, {#6D4EFD|single cloud GPU} and {#FB530C|multiple cloud GPUs} [[model classes]] [[Hugging Face, 2025. AI Energy Score documentation|https://huggingface.github.io/AIEnergyScore/|type=bibliography]]. Electricity consumption varies considerably even within the same hardware class.
 
 These distances are **calculated equivalents, not actual journeys**. Measurements account only for GPU electricity during [[inference|Using an already trained AI model to generate responses.]], excluding cooling and other data centre consumption. They do not assess answer quality.
 

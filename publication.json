@@ -175,16 +175,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
-        "commit": "fb490f51a98ede82935463d598959dbbb4bb114f",
-        "committed_at": "2026-12-10T09:28:51Z",
+        "commit": "f3b58723ced5067d16ca4b958935e4c72f65a3c8",
+        "committed_at": "2026-12-10T11:07:47Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "b42f7fb7bc8fe601550ab9380f180e095a5e7b18",
-            "sha256": "b753fcf0f9240cd241fa81940b24bc14b34b6159cf7b178f5e294e71f1f3a0b0",
-            "size": 1776
+            "blob_sha": "1d6f3c2d722a26f189583363aa8fe4e59cbea956",
+            "sha256": "577694916cea9544d4e775bc57ea3d6880315e9325fe32cd8b46a12ec2d6020c",
+            "size": 1861
           },
           "media/ars_technica.jpg": {
             "blob_sha": "a361a379d30c54cdbead36d44260ec68bceb36ad",
@@ -220,6 +220,11 @@
             "blob_sha": "668b191295a359a0438c92bc666a088562e58c62",
             "sha256": "6ccae7692f9ebddb6a48d63e96544a9e0c75195bcc20473a4c52f4a970edda29",
             "size": 453658
+          },
+          "media/library.mp4": {
+            "blob_sha": "b5910b40453fa5ad4acdc83af993c75a1e5b9e5f",
+            "sha256": "d020b63a477791b002623d2722fbe4dbf810c56c82a73ef291581bcf86760da4",
+            "size": 13150488
           },
           "media/midjourney.mp4": {
             "blob_sha": "643e36b260a6416d39d882f7ae1b12b5bf83eb61",
@@ -257,9 +262,9 @@
             "size": 4311497
           },
           "text.md": {
-            "blob_sha": "9035cbec1f691a712870560e2b5f00d03c20fa3a",
-            "sha256": "982aa4cea377edb3e0370fe9907cd69539c958534acf4a1a400ad35cf50d6a44",
-            "size": 3630
+            "blob_sha": "c2f1f99e8878601576b94bfed59178434323e99d",
+            "sha256": "c6e40735bd7aa15ce8732de58ed0a19473de0085d6db4cf8c3d7f0045909ea56",
+            "size": 3642
           },
           "visual.svg": {
             "blob_sha": "be201928a28eea575364e09396388906c96d8267",
@@ -267,7 +272,7 @@
             "size": 122576
           }
         },
-        "tree": "78fdd1ffaff5e5daa072c6d5e69c1cf10c71d711"
+        "tree": "0347dbfa9f6635b0f8ea3fd26965bebb6955f4af"
       },
       "state": "live"
     },
@@ -558,8 +563,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-07",
       "snapshot": {
-        "commit": "ee527b48fe835817b7028ba8b08dcf5c3f86cc8e",
-        "committed_at": "2026-12-10T10:59:07Z",
+        "commit": "0e10be6ec80ee512b62059d7e8364fb65fa7362f",
+        "committed_at": "2026-12-10T11:03:35Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -605,9 +610,9 @@
             "size": 298403
           },
           "text.md": {
-            "blob_sha": "5f62c4783dfa9307cc3ea20fb3368767cf032a78",
-            "sha256": "0d4965705cd09945363c61aa30ba4bcd3e94123bc9a290e8e115a3d1415db7a9",
-            "size": 3074
+            "blob_sha": "693a28dc8de2890963c8dfe211b74b84a9189d06",
+            "sha256": "8b12b2607173042f0f88f1b87111e72da61cb2e2a31fb02965c050423dc031dc",
+            "size": 3058
           },
           "visual.svg": {
             "blob_sha": "871bdef959ebdb1f9fa5137b01c372cb468c777d",
@@ -615,7 +620,7 @@
             "size": 3933960
           }
         },
-        "tree": "3c866706858d02289e321e4f9986c5fdb6abb5fd"
+        "tree": "7404d474c9486f123d97a10f385c920e30452f3e"
       },
       "state": "live"
     },
@@ -869,16 +874,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-10",
       "snapshot": {
-        "commit": "0b144c48b576078ef25caebdbe53a3a3399c951f",
-        "committed_at": "2026-12-10T10:38:54Z",
+        "commit": "b0bfe7c2ceb151ec7c086b14f26e1e1b25e93966",
+        "committed_at": "2026-12-10T11:04:25Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "95a9d45dcdf6f36902659a5142bc02c575e88245",
-            "sha256": "f3baef5bf39b05d96f8a0591e74803f974a7970cbd93d4b27733f93ab61b59d4",
-            "size": 472
+            "blob_sha": "17200dcfbacaf4f5c355f487203f96e1dae3ab18",
+            "sha256": "46d8f300f9c24bddb4eb19a154682eabeba6e2d486a812b783a9f5240e0c5df8",
+            "size": 552
           },
           "media/b200-rack.jpg": {
             "blob_sha": "fb994edef2ecfb58756f2c45f7aa4cdbabd26366",
@@ -900,10 +905,15 @@
             "sha256": "5f0d6c6fb3fc12ada718570e27604ff58393a8bc90538dc1dee267c38f760024",
             "size": 522647
           },
+          "media/wedding-gift.mp4": {
+            "blob_sha": "da2d786abd1bbe1a2a24f1d079f505914437ffae",
+            "sha256": "5feabc12d4fa626b497bc09c4ed225c095542c3f21c2aecff7237b8f0a6799a0",
+            "size": 4420109
+          },
           "text.md": {
-            "blob_sha": "ef5d9bb009e1e66dac823316316ee1984ee72e93",
-            "sha256": "324b1e117cfa94435c5bb30d57a3a301feb9ef7bef20d5481e6235c14cbd8db2",
-            "size": 2197
+            "blob_sha": "6b1a5978f1c5b8639827d5ecb23f7b218d995b82",
+            "sha256": "a246d3012eb4b51796d7b8b64149a58b5af703f012da33473f66a1f633efd32f",
+            "size": 2211
           },
           "visual.svg": {
             "blob_sha": "f6113f1c5ad5205bcd4b300e0de970ca30210656",
@@ -911,7 +921,7 @@
             "size": 767287
           }
         },
-        "tree": "fbd59efa231f9b4523161ce13e1058b5f44cfce5"
+        "tree": "3dee8597076cd978e26364c952f06d681c6294e7"
       },
       "state": "live"
     },

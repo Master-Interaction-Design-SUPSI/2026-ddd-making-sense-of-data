@@ -3,7 +3,7 @@ title: A click feels weightless
 authors: Chiara Giancamilli, Lars Müller
 ---
 
-At a wedding, a bride gives her groom a gaming **graphics processing unit (GPU)**, and he bursts into tears of joy [[wedding gift|https://www.youtube.com/watch?v=w7xjU-sfb0Q]]. The same kind of chip does not evoke tears of joy for the planet. Such chips generate AI images and videos in data centres [[h100 gpu]] [[how they are made|https://www.youtube.com/watch?v=iv-5mZ_9CPY]]. We don't see them, but the environment does. To us, a click feels weightless. Behind it: real chips, real power, real emissions [[data centre rack]] [[server sound]]. **For us, this is where the materiality of AI hides: in speed.** Providers can run a job on 1 GPU or, for speed, split it across 2, 4 or 8.
+At a wedding, a bride gives her groom a gaming **graphics processing unit (GPU)** [[explained|https://www.youtube.com/watch?v=mwDPb3T8bOQ]], and he bursts into tears of joy [[wedding gift]]. The same kind of chip does not evoke tears of joy for the planet. Such chips generate AI images and videos in data centres [[h100 gpu]] [[how they are made|https://www.youtube.com/watch?v=iv-5mZ_9CPY]]. We don't see them, but the environment does. To us, a click feels weightless. Behind it: real chips, real power, real emissions [[data centre rack]] [[server sound]]. **For us, this is where the materiality of AI hides: in speed.** Providers can run a job on 1 GPU or, for speed, split it across 2, 4 or 8.
 
 *AI is here to stay. But is the speed always worth the electricity?*
 
