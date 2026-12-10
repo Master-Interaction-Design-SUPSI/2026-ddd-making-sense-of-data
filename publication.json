@@ -959,8 +959,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-11",
       "snapshot": {
-        "commit": "d48aa28ebc1a2e8910effbd074a568507c8e97c8",
-        "committed_at": "2026-12-10T12:35:24Z",
+        "commit": "81f5eb517639729d91eb1a75146dd7a5b659ab4f",
+        "committed_at": "2026-12-10T12:46:49Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -969,6 +969,11 @@
             "blob_sha": "9a12496fec831575711a439e764b17ebf4ae815a",
             "sha256": "bc4aedeeded6073733ccb9b92dec46d75f5ae29e25823e86bb11264548cfa31f",
             "size": 888
+          },
+          "media/adobeprice2.mp4": {
+            "blob_sha": "19779f8f8ab16f62ddd1d04d3f0ba4aac6fb9a88",
+            "sha256": "9af1eb5d4f91afb86b0194e139dd280002fa87e6576bfc2bfb1b594aea2654d8",
+            "size": 15224341
           },
           "media/allstars-remake.jpg": {
             "blob_sha": "932cf3083b32a7383c84408809c730bc2d75b6ee",
@@ -1036,7 +1041,7 @@
             "size": 2514744
           }
         },
-        "tree": "d20a351066a44dc8c3cddcd5b2917d8aece042df"
+        "tree": "d5cfa12c808a567864a726c49ccfb1d6d6307e8c"
       },
       "state": "live"
     },
