@@ -918,22 +918,19 @@
     "group-11": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "88aba4e85c7d13a3d75519da3a4add4209c2b01a",
-        "message": "media/TimSweeneyTweet.jpeg: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-11",
       "snapshot": {
-        "commit": "212502e8c7095068059dd1ef4110d1b41b1d9869",
-        "committed_at": "2026-12-09T23:55:41Z",
+        "commit": "0a595238b1b65bda25b8cf816eb0180db563fc4b",
+        "committed_at": "2026-12-10T08:35:48Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "eb417ebf459e8289934b79670158422157140c4d",
-            "sha256": "6080e4346ce48900a456782e4a26f3546ca4f959ca605ebded49a7428ee70e76",
-            "size": 339
+            "blob_sha": "2987b9145079368e8f644dda6ed4d8e35b68c207",
+            "sha256": "61435c9fdc71d57baedd34481f3ff3f51acdfa82c7925fe53ec6e2e9e8d4a424",
+            "size": 440
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -955,10 +952,15 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
+          "media/timsweeneytweet.jpeg": {
+            "blob_sha": "391eb8f8775e3c7e9e5cde6875b3c6ebac58c8b9",
+            "sha256": "c1f6a4c13020e964e9cd49f8bf37c0edd7161092afe4600e1fb7ef4f2b31fc5e",
+            "size": 79144
+          },
           "text.md": {
-            "blob_sha": "8b11442299304c911421aa21bb8dd05d04708ce9",
-            "sha256": "57243bcaf1d1e011f80b2923aa7486441176d571e1238d680c5228374a7b5bcc",
-            "size": 2818
+            "blob_sha": "b08f8a6409e7164865a9fe43fb234ca16c7593e6",
+            "sha256": "4a20e64bcef45be66368b71804acb66368c5246bfe49c680ecd8159954870d9b",
+            "size": 2840
           },
           "visual.svg": {
             "blob_sha": "e3e2e0a52ce65f74e962e34eca67e89ce4d84731",
@@ -966,7 +968,7 @@
             "size": 2514744
           }
         },
-        "tree": "94a5b8ded4e27530e9f0dab4c4e8fbc168c8096e"
+        "tree": "82479b6ab1525a243cc9358bf7a762648aff074d"
       },
       "state": "live"
     },
