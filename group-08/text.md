@@ -4,7 +4,7 @@ authors: Yana Najy, Selena Picardi
 ---
 Your phone leads to Israel's AI targeting and surveillance. Where a company is confirmed, its AI link is not.
 
-We traced 26 links from the parts of your phone [IMAGE] to the companies [[company]] behind them, the AI systems they feed and the Israeli units that use them. Only three companies – {#A81432|Microsoft, Palantir and HPE} – have confirmed working for the Israeli state, and none of them ties that work to an AI system {#6B6B6B|(Albanese, 2025)}. Every other link rests on journalists, watchdogs or allegations.
+We traced 26 links from <u> the parts of your phone </u> [IMAGE] to the companies [[company]] behind them, the AI systems they feed and the Israeli units that use them. Only three companies – {#A81432|Microsoft, Palantir and HPE} – have confirmed working for the Israeli state, and none of them ties that work to an AI system {#6B6B6B|(Albanese, 2025)}. Every other link rests on journalists, watchdogs or allegations.
 
 The same infrastructure [[datacenter]] that runs our phones also runs Israel's military and state systems. Israel's Unit 8200[[unit8200]] stored millions of Palestinians' {#801E5D|intercepted calls} on Microsoft's commercial cloud [[naza]] {#6B6B6B|(Davies & Abraham, 2025)}, while AI systems such as {#AA381E|Lavender} [[lavender]] turn people's data into {#AA381E|bombing targets} in Gaza [VIDEO] {#6B6B6B|(Abraham, 2024)}, where a UN Commission of Inquiry [[un]] concluded in 2025 that Israel is committing genocide {#6B6B6B|(Independent International Commission of Inquiry, 2025)}.
 
