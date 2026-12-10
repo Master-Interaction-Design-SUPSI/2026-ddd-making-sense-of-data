@@ -6,8 +6,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-01",
       "snapshot": {
-        "commit": "e6c42edf69fe991d2283e494c13e4a55774bb613",
-        "committed_at": "2026-12-09T18:16:27Z",
+        "commit": "b4a3acc7e1eb469dd972989e353dd036397d6f1d",
+        "committed_at": "2026-12-10T09:34:33Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -43,9 +43,9 @@
             "size": 182848
           },
           "text.md": {
-            "blob_sha": "65eb6b66e3e7f47fc9ca19870d5e7f9c21fb0a4f",
-            "sha256": "c99773115ad4a7a8c71b1205100d1483e068392275b59b0bb94a5a346db3c129",
-            "size": 2984
+            "blob_sha": "43d0ec14b11074d1d3cbd517555197be10793e78",
+            "sha256": "cd3a4db0454fa0cb90e601dd215918078cefba055034c5af051eebf4703ed66b",
+            "size": 3187
           },
           "visual.svg": {
             "blob_sha": "9adcc9f89f6a54daa26f917b5cda5477e08ab9cf",
@@ -53,7 +53,7 @@
             "size": 2365045
           }
         },
-        "tree": "1b36ad81af645fef7f006c98fa5bc1ba7bd3d852"
+        "tree": "1cc576dfe3f2fed3cd8b9c236b4bf7a4adac2202"
       },
       "state": "live"
     },
@@ -934,16 +934,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-11",
       "snapshot": {
-        "commit": "0a595238b1b65bda25b8cf816eb0180db563fc4b",
-        "committed_at": "2026-12-10T08:35:48Z",
+        "commit": "615dbaf3f487fc9c15dc0b8f28cfcc54c670126c",
+        "committed_at": "2026-12-10T09:34:43Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "2987b9145079368e8f644dda6ed4d8e35b68c207",
-            "sha256": "61435c9fdc71d57baedd34481f3ff3f51acdfa82c7925fe53ec6e2e9e8d4a424",
-            "size": 440
+            "blob_sha": "f583d8e59394366f429a8723f69104252de28b83",
+            "sha256": "4df3443e0549b6441693f5afb124acb6a2f7b1dc3304894d90fecf1659fb21a3",
+            "size": 613
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -965,6 +965,16 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
+          "media/gtavi_nodisc.png": {
+            "blob_sha": "4f7e58695bac12fb3f04d0a85e15a1346aed8894",
+            "sha256": "37f692c0e25067c9fb8a87db8b1105c317b755dd291256f16211a1fe65e9cb5d",
+            "size": 1260778
+          },
+          "media/thecrew_shutdown.png": {
+            "blob_sha": "d4df5a6baa1efbab54bcb5b73c98e4df862722ed",
+            "sha256": "dfeb568655358769dd6a390dbbcc71ee8ebc0955e3e096a18f460ac666cdbede",
+            "size": 1800517
+          },
           "media/timsweeneytweet.jpeg": {
             "blob_sha": "391eb8f8775e3c7e9e5cde6875b3c6ebac58c8b9",
             "sha256": "c1f6a4c13020e964e9cd49f8bf37c0edd7161092afe4600e1fb7ef4f2b31fc5e",
@@ -981,7 +991,7 @@
             "size": 2514744
           }
         },
-        "tree": "82479b6ab1525a243cc9358bf7a762648aff074d"
+        "tree": "a2d82ebd499b8ae649526ddbab0a0af9e6b1729b"
       },
       "state": "live"
     },
