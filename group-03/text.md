@@ -4,7 +4,11 @@ authors: Noemi Ciaravolo e Vacondio Valeria Irene
 ---
 
 
-**Artificial intelligence** is often presented as capable of generating original content, detached from the **human processes** behind it. From authorship disputes [[]], artists' concerns [[miyazaki]] and visual parallels between original works and AI outputs [[avengers_vs_ai]], to debates over creative ownership [[BBC News, 2026 The real people finding their work copied and stolen by AI characters|https://www.bbc.com/news/articles/cm7527kp4qrpo]], this research examines the appropriation of human creativity in AI development.
+**Artificial intelligence** is often presented as capable of generating original content, detached from the **human processes** behind it. From authorship disputes [[]], artists' concerns [[miyazaki]] and visual parallels between original works and AI outputs [[avengers_vs_ai]], to debates over creative ownership 
+
+[[BBC News, 2026. The real people finding their work copied and stolen by AI characters|https://www.bbc.com/news/articles/cm7527kp4qrpo]]
+
+[[, 2026 The real people finding their work copied and stolen by AI characters|https://www.bbc.com/news/articles/cm7527kp4qrpo]], this research examines the appropriation of human creativity in AI development.
 
 Through the analysis of **100 copyright-related lawsuits** involving AI companies, it exposes **fair-use uncertainties** [[CNET, 2026 We’re All Copyright Owners. Welcome to the Mess That AI Has Created|https://www.cnet.com/tech/services-and-software/understanding-ai-copyright-fair-use-legal-explainer/]], **contrasting judicial interpretations** [[The Conversation, 2025. Two AI copyright cases, two very different outcomes – here's why|https://theconversation.com/two-ai-copyright-cases-two-very-different-outcomes-heres-why-270229|type=bibliography]] and **unresolved questions of authorship and ownership**[[Polytechnique Insights, 2025 AI and copyright: the true, the false, and the uncertain|https://www.polytechnique-insights.com/en/columns/digital/ai-and-copyright-the-true-the-false-and-the-uncertain/]].
 
