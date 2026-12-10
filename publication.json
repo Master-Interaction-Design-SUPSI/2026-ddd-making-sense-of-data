@@ -872,8 +872,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-10",
       "snapshot": {
-        "commit": "468e570fe0d77e55bb839102bc7a822fc69a311f",
-        "committed_at": "2026-12-10T10:20:29Z",
+        "commit": "0b144c48b576078ef25caebdbe53a3a3399c951f",
+        "committed_at": "2026-12-10T10:38:54Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -904,9 +904,9 @@
             "size": 522647
           },
           "text.md": {
-            "blob_sha": "caf48f01b4c6a6fe8b45ed00e8fddecf74f1eaec",
-            "sha256": "26926023d2b6cd7549a8c16d3dfb97411c7d164aba18d1e638b1a9e2b89af795",
-            "size": 2251
+            "blob_sha": "ef5d9bb009e1e66dac823316316ee1984ee72e93",
+            "sha256": "324b1e117cfa94435c5bb30d57a3a301feb9ef7bef20d5481e6235c14cbd8db2",
+            "size": 2197
           },
           "visual.svg": {
             "blob_sha": "f6113f1c5ad5205bcd4b300e0de970ca30210656",
@@ -914,7 +914,7 @@
             "size": 767287
           }
         },
-        "tree": "eb21a529a7848612246a239d8b14c3e71a5b9343"
+        "tree": "fbd59efa231f9b4523161ce13e1058b5f44cfce5"
       },
       "state": "live"
     },
@@ -922,7 +922,7 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "aee3b728bd499f6cadf1f7bd4238c8b2ca958897",
+        "commit": "386458e553517a4906b97c1ce11bb8d287e9a41a",
         "message": "media/OOT-meme.jpeg: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-11",
