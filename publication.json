@@ -921,22 +921,19 @@
     "group-11": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "386458e553517a4906b97c1ce11bb8d287e9a41a",
-        "message": "media/OOT-meme.jpeg: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-11",
       "snapshot": {
-        "commit": "42c13af7ce67e6480d59949045daaf7c86927131",
-        "committed_at": "2026-12-10T10:14:27Z",
+        "commit": "76560d06e8f11b652556552c2e0f1aeb98415b70",
+        "committed_at": "2026-12-10T10:46:20Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "fa4117f029ee724f0364a6a6dec409cba8959ca2",
-            "sha256": "46c6230118aba648ae097deb778bce24f18f85a7256411c98bb96c2ad3c4af75",
-            "size": 619
+            "blob_sha": "3a9a5e6dc858085351f5efe6455fc6b290a14ac1",
+            "sha256": "9aed301bf678fc312955fc6c420dcadd7f2ebd7403404f3383dad13cde3f1c4f",
+            "size": 729
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -963,6 +960,21 @@
             "sha256": "37f692c0e25067c9fb8a87db8b1105c317b755dd291256f16211a1fe65e9cb5d",
             "size": 1260778
           },
+          "media/mario64-middle.mp4": {
+            "blob_sha": "e89d2ab5024411534cf869a3a42b575c3402dd3a",
+            "sha256": "4016257360f2d7aac9dc947b33822433098f9b56a6adc2b31ce52c5bd1beabf6",
+            "size": 273887
+          },
+          "media/oot-meme.jpeg": {
+            "blob_sha": "363695752e50c8fdf71b028cd72242359083ef01",
+            "sha256": "54bd4f9483b44e9bc80356ebfc18c4a2580bbbc362daf2a60eda514d657ec5c7",
+            "size": 68359
+          },
+          "media/sariasong-audio.mp3": {
+            "blob_sha": "91dcfeb6d1ad6ae9f8284901866f8b88abbb7c14",
+            "sha256": "2e353456cc804ce1309ce2c1a2148f930eea3d0df03c18d5a1f8d28330bdcb73",
+            "size": 3033205
+          },
           "media/thecrew_shutdown.png": {
             "blob_sha": "d4df5a6baa1efbab54bcb5b73c98e4df862722ed",
             "sha256": "dfeb568655358769dd6a390dbbcc71ee8ebc0955e3e096a18f460ac666cdbede",
@@ -974,9 +986,9 @@
             "size": 79144
           },
           "text.md": {
-            "blob_sha": "645bbe37601c0c0aee350620283330000d92c88b",
-            "sha256": "a65e452faf65474a6f5e4a3b21d0781ce1a8475df0f4f04bfd17c3f5c018d0cc",
-            "size": 3068
+            "blob_sha": "096f16ca1cfdb6d8a8d03984a3eca393207261ba",
+            "sha256": "35b94721e525851ae7195ebf4b5d64595e75a4399797df134cf642a77b37bf47",
+            "size": 3113
           },
           "visual.svg": {
             "blob_sha": "e3e2e0a52ce65f74e962e34eca67e89ce4d84731",
@@ -984,7 +996,7 @@
             "size": 2514744
           }
         },
-        "tree": "33eda5e0c73e8e85d3f336e30327bf499a66a4a5"
+        "tree": "ecdbfecaed5bacb204efd3a558c52bdc577b4373"
       },
       "state": "live"
     },
