@@ -959,16 +959,21 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-11",
       "snapshot": {
-        "commit": "76560d06e8f11b652556552c2e0f1aeb98415b70",
-        "committed_at": "2026-12-10T10:46:20Z",
+        "commit": "174fbe24d9941e491d30775fbbd74600d3ecea85",
+        "committed_at": "2026-12-10T12:17:06Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "3a9a5e6dc858085351f5efe6455fc6b290a14ac1",
-            "sha256": "9aed301bf678fc312955fc6c420dcadd7f2ebd7403404f3383dad13cde3f1c4f",
-            "size": 729
+            "blob_sha": "6961bd5b98e37980ed71c812777b45d944cc0f3a",
+            "sha256": "63f592397e1c02e4a6eca73c1345795d5eecfcf75e4cad6944f724263609d451",
+            "size": 813
+          },
+          "media/allstars-remake.jpg": {
+            "blob_sha": "932cf3083b32a7383c84408809c730bc2d75b6ee",
+            "sha256": "66e7371f64ddff11ea0992d5e127720c193a6bbb4e4136b3b17a829e91a75ea4",
+            "size": 37708
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -1031,7 +1036,7 @@
             "size": 2514744
           }
         },
-        "tree": "ecdbfecaed5bacb204efd3a558c52bdc577b4373"
+        "tree": "00837c16d1836a8fe28c851a4622f9910a3b8f7f"
       },
       "state": "live"
     },
