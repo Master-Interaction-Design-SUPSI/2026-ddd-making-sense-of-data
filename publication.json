@@ -170,8 +170,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
-        "commit": "9292393eabb00226b564a2f1725f9f3308c01783",
-        "committed_at": "2026-12-10T03:31:24Z",
+        "commit": "abd1b15290c2b2c6feb9341aed18490dddf4697c",
+        "committed_at": "2026-12-10T03:36:37Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -180,11 +180,6 @@
             "blob_sha": "1186ee657619d3273bf0493837183175fb549d9f",
             "sha256": "4d9d1b3ae6812ffde4fd08c150e49a5787fcac01f4651cbc2492c5cd5169f70e",
             "size": 1833
-          },
-          "media/book_scraping.webp": {
-            "blob_sha": "d3f5a12faa99758192ecc4ed3fc22c9249232e86",
-            "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
-            "size": 2
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -206,21 +201,6 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
-          "media/plsn_december_2025.jpg": {
-            "blob_sha": "f4475eea962a0001803929a79d9bfd282d8a1105",
-            "sha256": "a3df2b7eadb736791f54f09f7c17a660e83e95c98514dd2fe6c8641b309d0a82",
-            "size": 1392193
-          },
-          "media/ripoff_songs_that_got_udio_and_suno_sued.mp3": {
-            "blob_sha": "a78f2bf61517ba70de56fc1d5eabbb2f3b3f8171",
-            "sha256": "2d13544e46e51494c9ef16a6084196059933b3dc25ec080962ed7c938d8ad686",
-            "size": 4311497
-          },
-          "media/stolen_music.webm": {
-            "blob_sha": "d3f5a12faa99758192ecc4ed3fc22c9249232e86",
-            "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
-            "size": 2
-          },
           "text.md": {
             "blob_sha": "0bcc5f9ce124ee0ada37cd1707625a1745f46ef1",
             "sha256": "0dea30c91705ebb96127931ba939cf8621d672c72753ad167a9a43c6d97fed66",
@@ -232,7 +212,7 @@
             "size": 122576
           }
         },
-        "tree": "1ad1063aee1fa6d55c04cf6a0d59c2ae14f538ec"
+        "tree": "a113b21c2d133922baead918054e656382afeff8"
       },
       "state": "live"
     },
