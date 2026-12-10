@@ -167,7 +167,10 @@
     "group-03": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "f26844ccaa2c825c190d1951fd12b1e7d6665af9",
+        "message": "media.csv line 13: add the uploaded file's path, e.g. media/photo.jpg"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
         "commit": "1f946d01333a4c6f0c3c289be288ca685ab1d44c",
