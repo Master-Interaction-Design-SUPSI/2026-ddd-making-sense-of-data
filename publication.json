@@ -168,7 +168,7 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "6aeaa3943fd2a8d9a716fa66d2032ad851dbbe07",
+        "commit": "705bcf3f85731c519ad2fff3283f4d8252dcf0a1",
         "message": "media.csv line 12: add the uploaded file's path, e.g. media/photo.jpg"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
