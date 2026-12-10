@@ -496,16 +496,26 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-06",
       "snapshot": {
-        "commit": "136b1393dcb5ba40c2f9a616a4e6f62b963609fe",
-        "committed_at": "2026-12-10T10:02:18Z",
+        "commit": "032bdabcfa18beb10616ebc3c2b7524b1a949780",
+        "committed_at": "2026-12-10T11:23:15Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "41e2c2e2da5d0f5cf579a1ff9c0c33e4c3dd044b",
-            "sha256": "a77e72b1266894c2da8a1de95fb4b999b2a4e8b106b9d9103d8dc87a761ae25e",
-            "size": 833
+            "blob_sha": "ad6ae8cd77bb79b90765b79763f9cca0e9eb4c8a",
+            "sha256": "e8d7080f0bbb462c3de0952b33d561fd115645b760d45d340bd6c1e05bf7dd47",
+            "size": 1141
+          },
+          "media/backup-generator.jpg": {
+            "blob_sha": "c8ab3fe10c5b3f9908377f164f249d78ce4236e3",
+            "sha256": "baa8d11e5a6eb2a69c2f2a1272f2e8962363d26ab80200dbd4bd037e2c3433f0",
+            "size": 357273
+          },
+          "media/buzz.m4a": {
+            "blob_sha": "dbf048097a98406b4da34d73018b6e67c1cfa88a",
+            "sha256": "fce10a0c811f55a2d75f23f18ff29c474eee615ba372b30c3ced917310c6c947",
+            "size": 63584
           },
           "media/cooling-tower.jpg": {
             "blob_sha": "4177ab0839ecd2a8d70a9c9408575d2553f14180",
@@ -522,10 +532,20 @@
             "sha256": "e4adf2211c49dbb22f43616639b9e5db4dd6851512f5e9b694a8ee5042258ae8",
             "size": 122435
           },
+          "media/gas-turbine.jpg": {
+            "blob_sha": "0d79719953c52725868b2556a15ce4de53de8b8a",
+            "sha256": "584e25acb4f0c91042864725f426c7b01716ce61b304732ab847b2ee31ec1fe3",
+            "size": 445144
+          },
           "media/jet-overhead.mp3": {
             "blob_sha": "35b6bc361cb0a8e8741ce76ee3d33d3f34172cf4",
             "sha256": "636e20c0bc7d24bffc21a36eb5d78f9e1aaf8fdbbbcdf55c5f6b9cce409fc7f9",
             "size": 2574835
+          },
+          "media/rumble.m4a": {
+            "blob_sha": "78ed8c303b15dd0e659a9289e6ff0dbee87b188e",
+            "sha256": "2e493ed895b76b795417e0a885ed563b88e2eb1a71e63f2ce8263fd4c2b5d274",
+            "size": 77288
           },
           "media/server-hum.mp3": {
             "blob_sha": "7a6f1576c46a57e960e96d7ec6e317e80e428482",
@@ -542,10 +562,15 @@
             "sha256": "333d1a77336f594e9949e921ae98f24d5c8b2879097c43f4f6522a98d01c8791",
             "size": 3650552
           },
+          "media/whine.m4a": {
+            "blob_sha": "e854c2ae02f7b1a3f4f1c8871f9a1104a6138d3c",
+            "sha256": "dc135132f8d5b992675ff4f90f0ff674c8541ba7eccfda5ed0e8e7b83cb5629e",
+            "size": 87426
+          },
           "text.md": {
-            "blob_sha": "846e8a3269b54e78185c988f1e71bfaf88062888",
-            "sha256": "22916df6739e14645719a7d28eebc10dec4115a748149d85e651c33e4741b3bb",
-            "size": 2349
+            "blob_sha": "f933f1b1a3303f980d8d3658a0665547553721cb",
+            "sha256": "c8276a09f9dd98c6557b043d0d61d7919a97f62d867bf8a883dffba6dc381653",
+            "size": 2944
           },
           "visual.svg": {
             "blob_sha": "971ed77069ca00cea2a65e107036ec66ec9e0424",
@@ -553,7 +578,7 @@
             "size": 1666250
           }
         },
-        "tree": "6db5da8bff8501e5d545c4b8dbab2a9432329000"
+        "tree": "6925b0580131f8325c00cb56a02e5177ab841b75"
       },
       "state": "live"
     },
