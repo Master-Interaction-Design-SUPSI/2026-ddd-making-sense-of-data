@@ -921,7 +921,10 @@
     "group-11": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "6f3115ff7d05f15c39f293cbe8f9796806632d9d",
+        "message": "media/OOT-meme.jpeg: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-11",
       "snapshot": {
         "commit": "42c13af7ce67e6480d59949045daaf7c86927131",
