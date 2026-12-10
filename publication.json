@@ -170,16 +170,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
-        "commit": "ce8bfd758f25c2829aad2eb9e9b449f5742f1e1e",
-        "committed_at": "2026-12-10T08:13:42Z",
+        "commit": "2ca98141c7d08dbaca9177f9b0980c6de902e4e4",
+        "committed_at": "2026-12-10T08:20:21Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "8308235fff2a0b7f72d27eb6e56e77460df16c09",
-            "sha256": "b19889ab40f4b435d7be4ad8f7c840c77bf47efceab343089157ad5d26912b00",
-            "size": 1903
+            "blob_sha": "c1a7340ff0837df429cbf883e611aca5adfd5d2c",
+            "sha256": "efa9c160d1529b4db62690b53b2ab1b3e51a708cc5ce09cfff0d4daefee31b9c",
+            "size": 1710
           },
           "media/ars_technica.jpg": {
             "blob_sha": "a361a379d30c54cdbead36d44260ec68bceb36ad",
@@ -262,7 +262,7 @@
             "size": 122576
           }
         },
-        "tree": "e51c03d82a0d5ea029ff92324ac4af8b3a13ead7"
+        "tree": "5cb14f72ded5963e49aefa1b1b323a94f0d7f7af"
       },
       "state": "live"
     },
@@ -617,27 +617,29 @@
     "group-08": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "984879a3e3025f9ba20ef621bf865ea3ecea12fc",
-        "message": "visual.svg: use a static SVG without embedded code, links or animation"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
       "snapshot": {
-        "commit": "44c5f132c9296781fd91af112427b0eec4a79db8",
-        "committed_at": "2026-12-09T18:07:47Z",
+        "commit": "fcfc7e17a592500b192feb081fe5f3cdd174b0a8",
+        "committed_at": "2026-12-10T08:20:55Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "d8d80cf176552243447934f899f6f0c5eaddb414",
-            "sha256": "21402605446a0265f365fb581914ab7b4a60fff58f987d8e077e5b29869cd74c",
-            "size": 1228
+            "blob_sha": "41137837ef11c2ba375fc8446f09bc10881db6ba",
+            "sha256": "ab5a87e282f643c4ee3b61dfafb1b00c51b009da25c4d1394d8d1e90abf875b4",
+            "size": 1606
           },
-          "media/companies.png.jpg": {
-            "blob_sha": "d6609f35f43c92e20a4170569cc9fa6968ee9076",
-            "sha256": "100f6488c77b3c4f87c25a54585a9e355e9ecaa12f8b284e02d849906f78853d",
-            "size": 154398
+          "media/aikiller.png": {
+            "blob_sha": "791f37fa5665ed6708d685efe1448d60cf0f037d",
+            "sha256": "3999b95a3a77de69e304f506986744c8429a49be7b8dd6e652a69f293c4f4ec3",
+            "size": 93584
+          },
+          "media/company.png": {
+            "blob_sha": "53b532de6af22893406a58901e8dece8d0ae8c8d",
+            "sha256": "b8ee1dacc8707a38e1c705dd54b687391281176b035ae3288f0cf8745331361d",
+            "size": 1450826
           },
           "media/culture_israel_hamas_war_ai_disinformation.jpg": {
             "blob_sha": "a74f7e4218ea61bc577b00dde8417974d5049f24",
@@ -669,6 +671,11 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
+          "media/naza_video.mp4": {
+            "blob_sha": "a9a29c8da99ac008f9b4b2c0c862a874548d5f70",
+            "sha256": "a739ec20c7614f920f0223629d92a86e63c6f1d7e5a0b553d2aee3902a3558e3",
+            "size": 3437425
+          },
           "media/tatreez.jpg": {
             "blob_sha": "98303919a82be9337cbc0c017166be1ebcf888ed",
             "sha256": "4b1d5af9f48330f7413c2655fe30f97614f773932328f70d1952aab0f92bb6df",
@@ -685,17 +692,17 @@
             "size": 148637
           },
           "text.md": {
-            "blob_sha": "06ce9541ec2efb3f6b981b3af58220817a6955e7",
-            "sha256": "d2fcca39b9c1331fd1677ea29d8acd63ef93fe1c0a110a05b4c81867580f54fc",
-            "size": 2382
+            "blob_sha": "ef6f37c1520a8267cbbc50d4595a6d6e7a487368",
+            "sha256": "0c6ab8c256bf76bcf792bf20c2721e8cba05f0531181d4e33e4d5c9b3a88104a",
+            "size": 2504
           },
           "visual.svg": {
-            "blob_sha": "ab648763636e33bf1e553ae801c3a5aa4a66aac5",
-            "sha256": "60a71aac034ea7f396aae8c251d07d27994ca47624e2de1f335cbcde7cc79a39",
-            "size": 832
+            "blob_sha": "a22718f8a6cb70b6e98658f89ad52c1dd157006b",
+            "sha256": "8125f9099665e74d036421e4015fc6d966a8aabe8e64f6a8b98c0a891e3427ad",
+            "size": 2642832
           }
         },
-        "tree": "ec83cd9e9a2f061b7a316bf26f77dcb8695b3763"
+        "tree": "27f8f82a66e3ea594b59bf5f8525073027f460e3"
       },
       "state": "live"
     },
