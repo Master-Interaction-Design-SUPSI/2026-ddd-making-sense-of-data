@@ -6,8 +6,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-01",
       "snapshot": {
-        "commit": "d8b06be5e1e0b65d7794b27805acd5714d9d9bad",
-        "committed_at": "2026-12-10T09:37:20Z",
+        "commit": "09bf01bf0486a11c289041a994d20a978b62274d",
+        "committed_at": "2026-12-10T09:45:48Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -43,9 +43,9 @@
             "size": 182848
           },
           "text.md": {
-            "blob_sha": "91b1df61368f7c9318f2f12801deb77ef1ce77be",
-            "sha256": "a467b26fbe818640d432c4054dc1fa9fa42cc2ba5011b8fe572311335c570e83",
-            "size": 3091
+            "blob_sha": "0aa6eee8be0a9b29de46a241cef146ffd0fb3d87",
+            "sha256": "e5e5980e44b76c22e7903bf674fe7298b7541bc684ae6fcdd2ee7f2aaa09621a",
+            "size": 3105
           },
           "visual.svg": {
             "blob_sha": "9adcc9f89f6a54daa26f917b5cda5477e08ab9cf",
@@ -53,7 +53,7 @@
             "size": 2365045
           }
         },
-        "tree": "745dd90652d1bfbf5963a1bf780f5d7500c84b03"
+        "tree": "e7c71655fe1b44375bafea1e326e0bb2b9222c8b"
       },
       "state": "live"
     },
@@ -63,8 +63,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-02",
       "snapshot": {
-        "commit": "36c3533364855a8607c9ec3b444238e60c4d7e82",
-        "committed_at": "2026-12-10T09:21:10Z",
+        "commit": "5b28b7ddbba6f52f248020b66e2b365a9a365b22",
+        "committed_at": "2026-12-10T09:45:46Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -155,9 +155,9 @@
             "size": 2939
           },
           "visual.svg": {
-            "blob_sha": "95f4347b0f0d4136d3ac15106d7ab417b60e1454",
-            "sha256": "be144f0d56c17bfb45e8e29acb3ed16d7b85366d4da1f621c1323a7564b50472",
-            "size": 2369824
+            "blob_sha": "e3c316bd6ee7b6acd37dee08316f3f88d84733a3",
+            "sha256": "6963ef64f7d203a5a5e793d7fe49632ea07cee629f0f4b852b1b704216923ffc",
+            "size": 2372542
           },
           "visual_v38.svg": {
             "blob_sha": "95f4347b0f0d4136d3ac15106d7ab417b60e1454",
@@ -165,7 +165,7 @@
             "size": 2369824
           }
         },
-        "tree": "e687b36cf8e682a3c60d87840cfdfb6334dfbe75"
+        "tree": "554b1cc5600ffa07202d7a5a9913df41d55dde5d"
       },
       "state": "live"
     },
