@@ -170,16 +170,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
-        "commit": "e6446f25cb8cb5e943a56cdf47e8f511224030cb",
-        "committed_at": "2026-12-10T08:50:23Z",
+        "commit": "3a16677e7e3bfde09752ffd0e93486a4804fd59c",
+        "committed_at": "2026-12-10T09:00:49Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "c1a7340ff0837df429cbf883e611aca5adfd5d2c",
-            "sha256": "efa9c160d1529b4db62690b53b2ab1b3e51a708cc5ce09cfff0d4daefee31b9c",
-            "size": 1710
+            "blob_sha": "c90d6867d1d3affe2ca6a1a54fe2f5425ecca8b0",
+            "sha256": "779b50f2bc60400426eb7db4dcd2c9a3b7ac83a3f894a2ed17355b52f3913e48",
+            "size": 1640
           },
           "media/ars_technica.jpg": {
             "blob_sha": "a361a379d30c54cdbead36d44260ec68bceb36ad",
@@ -262,7 +262,7 @@
             "size": 122576
           }
         },
-        "tree": "32c24937e527e9a0c208d389d04661ff488da8f9"
+        "tree": "424edc0dcbf077e4d3ccf2d9af71b90bb892aa3b"
       },
       "state": "live"
     },
