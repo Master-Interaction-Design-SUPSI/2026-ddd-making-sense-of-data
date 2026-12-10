@@ -2,10 +2,10 @@ name,source,file
 wide detail,https://example.org/wide-detail,media/example-detail.svg
 
 
-gettyimagesvsstabilityai,https://www.youtube.com/live/pph7sufCglc?si=IxQME5dOg2jgA8oo,media/gettyimg_vs_stabilityai.mp4
+getty_images_vs_stability,https://www.youtube.com/live/pph7sufCglc?si=IxQME5dOg2jgA8oo,media/getty_images_vs_stability.mp4
 stolen_music,https://cdn.theatlantic.com/thumbor/YIPygD0VOJpiSR1_2iVPn3Nq0-I=/1500x844/filters:format(vp9)/media/cinemagraph/2026/06/12/2026_05_28_AI-Music_mpg3.mp4,media/stolen_music.webm
-book_scraping,https://cdn.theatlantic.com/thumbor/Y-tiE1m0FE8Z1NtpKh7bMToMwXo=/0x0:1200x675/976x549/media/img/mt/2025/03/AI2/original.gif,media/book_scraping.webp
-court_listener,https://packaged-media.redd.it/qyases6tkt9c1/pb/m2-res_854p.mp4?m=DASHPlaylist.mpd&var=sgpssan&v=1&e=1796184000&s=415a5340816f01ff960bc1e27b9b5273384eac40,media/court_listener.mp4
+stolen_books,https://cdn.theatlantic.com/thumbor/Y-tiE1m0FE8Z1NtpKh7bMToMwXo=/0x0:1200x675/976x549/media/img/mt/2025/03/AI2/original.gif,media/stolen_books.webp
+midjourney,https://packaged-media.redd.it/qyases6tkt9c1/pb/m2-res_854p.mp4?m=DASHPlaylist.mpd&var=sgpssan&v=1&e=1796184000&s=415a5340816f01ff960bc1e27b9b5273384eac40,media/midjourney.mp4
 
 complaint,https://storage.courtlistener.com/recap/gov.uscourts.cand.472306/gov.uscourts.cand.472306.1.0_1.pdf,media/complaint.jpg
 miyazaki,https://frontline.thehindu.com/news/ghibli-animation-openai-miyazaki/article69385499.ece,media/miyazaki.webp
