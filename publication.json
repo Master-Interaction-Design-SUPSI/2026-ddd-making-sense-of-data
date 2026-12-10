@@ -60,7 +60,10 @@
     "group-02": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "9cef2a21075b944e2112bddb3b68ecb92a0290e6",
+        "message": "visual_v38.svg: use a static SVG without embedded code, links or animation"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-02",
       "snapshot": {
         "commit": "94a00a975d46e0e7fc2a306fc37db1a283940158",
