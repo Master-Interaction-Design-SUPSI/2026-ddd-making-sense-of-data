@@ -285,8 +285,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-04",
       "snapshot": {
-        "commit": "0618c4aecd97015026534619d6aabc42e1465ee2",
-        "committed_at": "2026-12-10T11:48:02Z",
+        "commit": "d091e389d1b3c9b9bca56037a4949ffbcedbc61d",
+        "committed_at": "2026-12-11T22:56:00Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -295,6 +295,21 @@
             "blob_sha": "eb417ebf459e8289934b79670158422157140c4d",
             "sha256": "6080e4346ce48900a456782e4a26f3546ca4f959ca605ebded49a7428ee70e76",
             "size": 339
+          },
+          "media/7-months-chatgpt-rabbit-hole.png": {
+            "blob_sha": "a8000e6b4217d11bfb9d6ff6e6ce19d99bcba2ef",
+            "sha256": "31f896154f070b2218722cf4a823ef84d83b52f19a0bbfc433eded89b194bc28",
+            "size": 61803
+          },
+          "media/climate-anxiety-ai.png": {
+            "blob_sha": "c7f3965c3c809817cf8da332ffca88d74ef09bcd",
+            "sha256": "adb8b4cb6988327b97375b78dd8d5066d7a46256af737221a40775fa737f19da",
+            "size": 101508
+          },
+          "media/encouraging-violence.jpg": {
+            "blob_sha": "6e0c46a2c9073fae5c1b1c46bcebc40c5a24bb3f",
+            "sha256": "dae23f487001100e2510897817412eedf441942f809fff28f4c68ac30e1a398d",
+            "size": 128052
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -316,10 +331,20 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
+          "media/the-eliza-effect.jpg": {
+            "blob_sha": "44fac70a73c63d672274497288034a570bfcb5a3",
+            "sha256": "454f262f3aed46069787f09534860b272348b477f7878db3ea24aa052de970e0",
+            "size": 162205
+          },
+          "media/unfiltered-medical-advice.png": {
+            "blob_sha": "7ae60a4f5396b3078a8692c101ab1bfb9ce7c65e",
+            "sha256": "b3b246fed1e84078d2a80da89bc9e6df2d69c593aa8854069b532c1905c13850",
+            "size": 308748
+          },
           "text.md": {
-            "blob_sha": "d06c8027e99a03155736008d8252acd7be47e38b",
-            "sha256": "82e7fe3a8fbd3b6cfa1e525d3335c4d5dd14204fb469b48a0c84905cde82131b",
-            "size": 4081
+            "blob_sha": "ea989d30347c5d0e12a8ef484e9b871a2d3152a3",
+            "sha256": "78a647cef19f3a78583987fb904183c9315943d3c6289020a6c2f0c4ebe1d17a",
+            "size": 4182
           },
           "visual.svg": {
             "blob_sha": "09f73a50c4d10abfda849d95744174831d72cdb5",
@@ -327,7 +352,7 @@
             "size": 781801
           }
         },
-        "tree": "c05e6a966604c6ac120959d52e50ac3212a39546"
+        "tree": "5239172d60cf342974b4908b0c5a0be6cc22076b"
       },
       "state": "live"
     },
