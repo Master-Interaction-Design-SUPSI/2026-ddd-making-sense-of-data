@@ -2,17 +2,17 @@
 title: In Plain Sight 
 authors: Yana Najy, Selena Picardi
 ---
-Your phone leads to Israel's AI targeting and surveillance. Where a company is confirmed, its AI link is not.
+The same technology that runs the phone in your hand also makes Israel's military AI systems work. Where we can trace a company's contracts with the Israeli state, its link to a specific AI system remains unconfirmed.
 
-We traced <u>26</u> links from <u> the parts of your phone </u> [IMAGE] to the companies [[company]] behind them, the AI systems they feed and the Israeli units that use them. Only three companies – {#A81432|Microsoft, Palantir and HPE} – have confirmed working for the Israeli state, and none of them ties that work to an AI system {#6B6B6B|(Albanese, 2025)}. Every other link rests on journalists, watchdogs or allegations.
+We traced _26_ links from _the parts of your phone_ [IMAGE] to the companies [[company]] behind them, the AI systems they feed and the Israeli units that use them. Only three companies – {#A81432|Microsoft, Palantir and HPE} – have confirmed working for the Israeli state, and none of them takes responsibility for a specific AI system {#6B6B6B|(Albanese, 2025)}. Every other link rests on journalists, watchdogs or allegations.
 
-The same infrastructure [[datacenter]] that runs our phones also runs Israel's military and state systems. Israel's Unit 8200[[unit8200]] stored millions of Palestinians' {#801E5D|intercepted calls} on Microsoft's commercial cloud [[naza]] {#6B6B6B|(Davies & Abraham, 2025)}, while AI systems such as {#AA381E|Lavender} [[lavender]] turn people's data into {#AA381E|bombing targets} in Gaza [VIDEO] {#6B6B6B|(Abraham, 2024)}, where a UN Commission of Inquiry [[un]] concluded in 2025 that Israel is committing genocide {#6B6B6B|(Independent International Commission of Inquiry, 2025)}.
+Amongst the illustrated cases, Israel's Unit 8200[[unit8200]] stored millions of Palestinians' {#801E5D|_intercepted calls_} on Microsoft's commercial cloud [[naza]] {#6B6B6B|(Davies & Abraham, 2025)}, while AI systems such as {#AA381E|Lavender} [[lavender]] turn people's data into {#AA381E|_bombing targets_} in Gaza [VIDEO] {#6B6B6B|(Abraham, 2024)}, where a UN Commission of Inquiry [[un]] concluded in 2025 that Israel is committing _**genocide**_ {#6B6B6B|(Independent International Commission of Inquiry, 2025)}.
 
-In Plain Sight asks: through which companies and infrastructures do the parts of an everyday phone (its camera, storage, processor and battery) connect to <u> Israel's AI systems </u> of surveillance and targeting [[mass_surveilance]], and how well documented is each connection?
+In Plain Sight questions: through which companies and infrastructures do the parts of an everyday phone (its camera, storage, processor and battery) connect to _Israel's AI systems_ of surveillance and targeting [[mass_surveilance]], and _how well documented is each connection?_
 
-Each chain runs from a part of the phone through the company that makes it (23 firms), the AI system it feeds (19, from {#AA381E|bombing-target generators} to {#466840|remote guns in Hebron} [VIDEO] {#6B6B6B|(Amnesty International, 2023)}) and the Israeli unit that operates it. Every line answers two questions: does the company work for the Israeli state? (shade: {#A81432|company or official source 3}, {#484848|journalists 11}, {#8A8A8A|watchdogs 11}, one rights-group report 1) and does that work feed this AI system? (style: directly 18, inferred 6, alleged 2).
+Each thread runs from a part of the phone through the company that makes it (23 firms), the AI system it feeds (19, from {#AA381E|bombing-target generators} to {#466840|remote guns in Hebron} [VIDEO] {#6B6B6B|(Amnesty International, 2023)}) and the Israeli unit that operates it. Every line answers two questions: does the company work for the Israeli state? (shade: {#A81432|company or official source 3}, {#484848|journalists 11}, {#8A8A8A|watchdogs 11}, one rights-group report 1) and does that work feed this AI system? (style: directly 18, inferred 6, alleged 2).
 
-The gaps are part of the finding: these supply chains are built to stay out of sight. The phone carries the colours of the Palestinian flag; systems and units take the thread colours of Gaza's tatreez [[tatreez]] {#6B6B6B|(Tatreez & Tea, 2022)}.
+The phone carries the colours of the Palestinian flag, while the threads are drawn in the colours of Gaza's traditional _tatreez_, setting a Palestinian material practice against the materials of AI [[tatreez]] {#6B6B6B|(Tatreez & Tea, 2022)}.
 
 
 
