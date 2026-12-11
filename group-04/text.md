@@ -11,7 +11,7 @@ These cases stem from AI-induced (or AI-associated) psychosis: a condition in wh
 
 Starting from an analysis of 65 cases documented in the news ([AI Induced Psychosis](https://docs.google.com/spreadsheets/d/1-DuI521UXUqNyi6l3_RR6iNVHAAzS3Prd5XrEg8M5xo/edit?gid=1836176000#gid=1836176000)), this research examines whether, in cases of psychosis associated with the use of artificial intelligence, recurring patterns emerge in the relationship between users' prior psychiatric history, the ways in which they used the system, and the response of the company that developed it. The aim is to determine whether these episodes show any degree of systematicity and, if so, to draw from them insights that could help prevent future cases.
 
-By examining, for each case, the consequences, the individual's psychiatric history and the company's response, our investigation made it possible to map several categories of impact:
+By evaluating these factors alongside the outcomes of each case, our investigation mapped several categories of impact:
 
 Development of harmful theories and delusions: systems that confirm unreal or self-destructive narratives (source: Euronews, 2023) [[Video: TWiT Tech Podcast Network, 2026|https://www.youtube.com/watch?v=DYhYRWAuzls]] [[Euronews (2023): Climate anxiety & AI|media/climate-anxiety-ai.png]].
 
