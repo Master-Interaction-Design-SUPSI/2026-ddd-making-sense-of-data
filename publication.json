@@ -60,7 +60,10 @@
     "group-02": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "bc9390b80a6f62a823ee281659428a624846286c",
+        "message": "Final.svg: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-02",
       "snapshot": {
         "commit": "5b28b7ddbba6f52f248020b66e2b365a9a365b22",
@@ -755,8 +758,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-09",
       "snapshot": {
-        "commit": "d07ddf74c9130b3616b0c21b7b8d6d686e4b8b0b",
-        "committed_at": "2026-12-11T17:56:37Z",
+        "commit": "0510c8f4c58ef168fc9734babcb5e8fa6ed0df12",
+        "committed_at": "2026-12-11T17:58:17Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -882,9 +885,9 @@
             "size": 129446
           },
           "text.md": {
-            "blob_sha": "e01a56e9943c963c9e63d7223ffe9ab6e082aa45",
-            "sha256": "f3b4bbb3f1d427c47b6eac3108a52c521c48d05992f838e93bd7b98ba8f57019",
-            "size": 3201
+            "blob_sha": "b4a335a213fa07e07528ed24f923a88b77b6d3de",
+            "sha256": "34962c58c05b7b8599123e77374d82d67a161cbe867780e1f6beaff7dcfcf603",
+            "size": 3205
           },
           "visual.svg": {
             "blob_sha": "cd76c8c3dd6c6b087aa019874fc571ed9eacdb20",
@@ -892,7 +895,7 @@
             "size": 4844502
           }
         },
-        "tree": "e36259cddb38e7576e8717e2601a1db34a3a0e7f"
+        "tree": "ae6849a52578d3814dfc2ee23f46abaf0a893d35"
       },
       "state": "live"
     },
