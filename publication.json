@@ -176,7 +176,7 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "f7233999d4e2133617475f022db22612240e0d9c",
+        "commit": "cba928ee2489bf75cf90c90cb2fb04f7447fe5e2",
         "message": "group content exceeds 100 files or 50 MiB"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
