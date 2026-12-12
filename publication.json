@@ -285,16 +285,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-04",
       "snapshot": {
-        "commit": "f80dd747d975a11ddffa1e51071a95d6690a7f35",
-        "committed_at": "2026-12-12T18:25:30Z",
+        "commit": "5d5642674f87a2a066917b174ab72c67315ad36f",
+        "committed_at": "2026-12-12T18:40:42Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "eb417ebf459e8289934b79670158422157140c4d",
-            "sha256": "6080e4346ce48900a456782e4a26f3546ca4f959ca605ebded49a7428ee70e76",
-            "size": 339
+            "blob_sha": "fc5a3c3d8be6e4e87080b65cdccffc0eec00e0c8",
+            "sha256": "49effe6aeb6e1c172adfa4d6a0db69f96233a7a615319175268f5ec54ad5be5f",
+            "size": 825
           },
           "media/7-months-chatgpt-rabbit-hole.png": {
             "blob_sha": "a8000e6b4217d11bfb9d6ff6e6ce19d99bcba2ef",
@@ -342,9 +342,9 @@
             "size": 308748
           },
           "text.md": {
-            "blob_sha": "18571771ae084817f608f0b1ec7c1fc550e69325",
-            "sha256": "facab1f65fded4fab0614b924ff4ba58a4397394d5a5a3edecb3f0455b9aae36",
-            "size": 2944
+            "blob_sha": "ae96d868aa61593e10ecddbd7ce167a5a3cbb1ee",
+            "sha256": "cb3cb2e27b3a387583506bafa91c1d0c324a27a8624eae156257988ebae32ddd",
+            "size": 2738
           },
           "visual.svg": {
             "blob_sha": "09f73a50c4d10abfda849d95744174831d72cdb5",
@@ -352,7 +352,7 @@
             "size": 781801
           }
         },
-        "tree": "d2225c213438dbf4be05579879dfee4d12d57b9d"
+        "tree": "817a7f428aa4180953f232f6794afe5938278358"
       },
       "state": "live"
     },
