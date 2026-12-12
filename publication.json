@@ -619,15 +619,15 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-07",
       "snapshot": {
-        "commit": "5e7676c86ca77bd43b48904077a2ab66a374b91e",
-        "committed_at": "2026-12-12T19:53:24Z",
+        "commit": "875da403f3ca73d450d7e9cac25dac68916c5e76",
+        "committed_at": "2026-12-12T19:57:57Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "aca012d669e3a2d491fdcaef33d52d4d2c5e00f5",
-            "sha256": "488528065419cf951f45c4eb672c6e1708d1f36d440264d0b5296aec7f38e680",
+            "blob_sha": "a4b6c3670705d5945ce1b7f093b8966d1d927825",
+            "sha256": "dc335e19814958d15caa48159d2f6aa8dbde6565da6dbe5b60746eec11a9142a",
             "size": 413
           },
           "media/electric-car.jpg": {
@@ -676,7 +676,7 @@
             "size": 3857770
           }
         },
-        "tree": "781b20b67004742464b904e12ff6148dfe96fa88"
+        "tree": "5cc88f9b3ce602362f9343ba4c43b82868007ca9"
       },
       "state": "live"
     },
