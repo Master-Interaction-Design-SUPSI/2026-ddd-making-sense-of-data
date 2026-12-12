@@ -1,8 +1,6 @@
 name,source,file
-Electric car,https://www.tesla.com/en_eu/model3,media/electric-car.jpg
+Electric car,https://www.youtube.com/watch?v=r-hPwRIDBMs&t=879s,media/electric-car.jpg
 km formula,https://doi.org/10.3390/su16177529,media/km-formula.svg
 model classes,https://huggingface.github.io/AIEnergyScore/,media/model-classes.svg
-Mendrisio station,https://www.sbb.ch/en/station-services/at-the-station/railway-stations/station.5305.mendrisio.html,media/mendrisio-station.jpg
-Lugano,https://www.lugano.ch/en/vivere-lugano/cultura-e-tempo-libero/turismo/,media/lugano.jpg
-GPU,https://www.nvidia.com/en-us/data-center/h100/,media/gpu.png
+GPU,https://www.youtube.com/watch?v=tiaX1Ja3C5g,media/gpu.png
 reasoning off image,https://huggingface.co/blog/sasha/ai-energy-score-v2,media/reasoning-off.jpg
