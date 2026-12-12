@@ -1079,7 +1079,10 @@
     "group-12": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "5c89f2f48a5d41ba27d309b0fb7b93493250df50",
+        "message": "/tmp/ddd-prepare-vs4ge62d/.archive-prepare-im_w8pnj/imports/.candidate-c99qh_wi/visual.svg: export a 1920 \u00d7 1080 canvas (viewBox=\"0 0 1920 1080\")"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
         "commit": "d9f0aa163304fc576bc600986efe12a51ba886f4",
