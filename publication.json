@@ -619,8 +619,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-07",
       "snapshot": {
-        "commit": "ff7e3823976622c9ccb948c72af96558b762b4aa",
-        "committed_at": "2026-12-12T19:18:34Z",
+        "commit": "653113308fe72ef8b5230fb793a0b91ed1d03c65",
+        "committed_at": "2026-12-12T19:32:02Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -655,10 +655,10 @@
             "sha256": "9b592b9a7ea9cbbaa67d892803f3beccac9867133f15164a33e233aae3e3d93e",
             "size": 794608
           },
-          "media/model-classes.svg": {
-            "blob_sha": "23be7a5777b0021fc3ea6b73352f2a93e24bf10a",
-            "sha256": "1658cf8cf30c81f7e56b04f84dabd303a7c64c9ba6c86feccd0f18e95ac8b7ca",
-            "size": 2076
+          "media/model-classes.png": {
+            "blob_sha": "ca3dd0b997c18c6b9842b123f5ab94d6c09f67e3",
+            "sha256": "b2e86ce5a917adacb8d2ea3c61fe0c84aaaa152b56953bb59e8301931bf1d81a",
+            "size": 1316702
           },
           "media/reasoning-off.jpg": {
             "blob_sha": "a985a3bacf0d60edd7c88744f8d67dcd5802bfd4",
@@ -676,7 +676,7 @@
             "size": 3857770
           }
         },
-        "tree": "19c94736efec878455e59aad2ab93bb4c9584d80"
+        "tree": "f61e453ef5cdb7c5fe8ed595f461033766c8e6a4"
       },
       "state": "live"
     },
