@@ -1079,14 +1079,11 @@
     "group-12": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "766eaadcfcca62dd445d9727dca89f9542ae40a8",
-        "message": "/tmp/ddd-prepare-t9ut9fr4/.archive-prepare-22ogwa56/imports/.candidate-3tmkpl7l/visual.svg: export a 1920 \u00d7 1080 canvas (viewBox=\"0 0 1920 1080\")"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
-        "commit": "d9f0aa163304fc576bc600986efe12a51ba886f4",
-        "committed_at": "2026-12-08T22:16:40Z",
+        "commit": "c2f907a7931b1d03ba6ac6395db782100035c587",
+        "committed_at": "2026-12-12T23:38:28Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -1212,17 +1209,17 @@
             "size": 23643
           },
           "text.md": {
-            "blob_sha": "863dea7e8edd91b2ca5f4ff6b39245791d23444f",
-            "sha256": "08833c001df94fe408851a4e642b6ce92c0c4219bb07a94f1ee4cfbf77e4cd61",
-            "size": 4977
+            "blob_sha": "ef85df787f56b1b352df7f224ef6a5656c2c9953",
+            "sha256": "ce51765af4b9d99cf31acbd1a58e277a807ea6676cc89649af4377e4408eaa1b",
+            "size": 3290
           },
           "visual.svg": {
-            "blob_sha": "04fbbdbf4006cdb1c41a927527378cf269fe84d7",
-            "sha256": "2018f86605fcbcd71c752ea3d8d12a786603f8be4c00afa3632d3a1b642c18f9",
-            "size": 2430530
+            "blob_sha": "79caa3bb41026c07a2afc5b167c13ce839adc898",
+            "sha256": "46d38738741d115869b9f88c5230c8c85496ff68d1b3be439730e8038336c0bc",
+            "size": 4731420
           }
         },
-        "tree": "801a54beaa2c76213d837593a55e9681c0c53b35"
+        "tree": "736a8c36d1cf6e0d9a5412fccc9bbfaec0eaff1b"
       },
       "state": "live"
     }
