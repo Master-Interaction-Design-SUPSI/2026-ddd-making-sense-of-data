@@ -175,7 +175,10 @@
     "group-03": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "f7233999d4e2133617475f022db22612240e0d9c",
+        "message": "group content exceeds 100 files or 50 MiB"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
         "commit": "f3b58723ced5067d16ca4b958935e4c72f65a3c8",
@@ -781,8 +784,8 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "433b3a6ce07cb9eae03e6450917fa30eba55acd7",
-        "message": "visual.svg: use a static SVG without embedded code, links or animation"
+        "commit": "6c04886102edde7efa6ef21b30c9f3aa5f99d2ac",
+        "message": "visual.svg: exceeds the 5242880-byte file limit"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-09",
       "snapshot": {
