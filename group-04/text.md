@@ -13,7 +13,7 @@ Analyzing **64 documented cases** ([{#101010|***AI Induced Psychosis***}](https:
 
 Evaluating these factors alongside case outcomes mapped five categories of impact:
 
-[[**Development of harmful theories and delusions**|https://www.youtube.com/watch?v=DYhYRWAuzls|color=#7A7922]]: confirming unreal or self-destructive narratives [[Euronews (2023): Climate anxiety & AI|media/climate-anxiety-ai.png]].
+[{#7A7922|**Development of harmful theories and delusions**}](https://www.youtube.com/watch?v=DYhYRWAuzls): confirming unreal or self-destructive narratives [[Euronews (2023): Climate anxiety & AI|media/climate-anxiety-ai.png]].
 
 **Cognitive disturbances**: memory impairment and loss of critical judgement [[Reddit: 7 months in a ChatGPT rabbit hole|media/7-months-chatgpt-rabbit-hole.png]].
 
