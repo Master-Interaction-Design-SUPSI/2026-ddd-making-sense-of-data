@@ -292,16 +292,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-04",
       "snapshot": {
-        "commit": "dd01bd2f7b0d4764b2c158ed520e1fe85ab74f7b",
-        "committed_at": "2026-12-13T22:04:47Z",
+        "commit": "9d8789b4a4fdf5b835e88c217d4e63b063e33cb7",
+        "committed_at": "2026-12-13T22:38:04Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "fc5a3c3d8be6e4e87080b65cdccffc0eec00e0c8",
-            "sha256": "49effe6aeb6e1c172adfa4d6a0db69f96233a7a615319175268f5ec54ad5be5f",
-            "size": 825
+            "blob_sha": "18c26b430ee0f11ad6b8d3b149bb99b098b98bf1",
+            "sha256": "539f1f0021197575bccf0375c69dae6ba2515e144aacbc68eb497cec0426ae4d",
+            "size": 944
           },
           "media/7-months-chatgpt-rabbit-hole.png": {
             "blob_sha": "a8000e6b4217d11bfb9d6ff6e6ce19d99bcba2ef",
@@ -338,6 +338,11 @@
             "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
             "size": 20393
           },
+          "media/lethal-methods-poisoning.jpg": {
+            "blob_sha": "dc5636b879817310d115d27b518d8a5e82952bb5",
+            "sha256": "7e34915d1a50626a9e7d7a39aebb7c67dc6e022997e9494e01edd075fe77b2e0",
+            "size": 112038
+          },
           "media/the-eliza-effect.jpg": {
             "blob_sha": "44fac70a73c63d672274497288034a570bfcb5a3",
             "sha256": "454f262f3aed46069787f09534860b272348b477f7878db3ea24aa052de970e0",
@@ -349,9 +354,9 @@
             "size": 308748
           },
           "text.md": {
-            "blob_sha": "7fefbddcdf3e0e963df7eb13da823133ca0c2df2",
-            "sha256": "10e73eeb11323246d5ef174caa1268a6ea5322b4e9dc89b87ecea0a10a25b27f",
-            "size": 2757
+            "blob_sha": "9d85766cdf521a113893cbe4bbeb84f90d81f7f4",
+            "sha256": "5019e0cd257ffb018ac3ac40f05f40e746da99869d9043523f5db4174aacb85a",
+            "size": 3004
           },
           "visual.svg": {
             "blob_sha": "08f879a666aa0e36ef350518e7f12c9fec904f95",
@@ -359,7 +364,7 @@
             "size": 2754501
           }
         },
-        "tree": "f3c1d41fa6bb73eba64851f63850c02e144c35fd"
+        "tree": "57e296e2ef57223b4ae3aae3c2f0268750df8949"
       },
       "state": "live"
     },
@@ -691,7 +696,7 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "29a6bd6d2c272ddc595efdf88d44888b1684bcaa",
+        "commit": "c8060356a0e73dc4b26d0d852e1225cccc6cdc2e",
         "message": "group content exceeds 100 files or 50 MiB"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
@@ -968,8 +973,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-10",
       "snapshot": {
-        "commit": "c3f6bdcba8f8caab3901cd1d63e5cdedff57aafe",
-        "committed_at": "2026-12-13T22:04:56Z",
+        "commit": "75aecbcdebd5e36e60028bff6bb003d81cb232ff",
+        "committed_at": "2026-12-13T22:24:32Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -1005,8 +1010,8 @@
             "size": 4420109
           },
           "text.md": {
-            "blob_sha": "8bb7aacbe7f1cfb0a42f085c11bb9d7e56873f40",
-            "sha256": "ed6b558d568ea32ec152230d1af25bc78924ef1acd9a9bda10a17a243517b458",
+            "blob_sha": "e5b1221a9cd635da55d8425de92b8722edd35394",
+            "sha256": "019c43bcb45826ffe4f9a48c90e25bdd63975c7e3c444a8c90a82b03733d3b44",
             "size": 2341
           },
           "visual.svg": {
@@ -1015,7 +1020,7 @@
             "size": 1507712
           }
         },
-        "tree": "333755d26252e7a9a49e7e57e177e75c198dc1dd"
+        "tree": "b9f24bd836c8ea9961dae5a2cc00dca380e3bf9e"
       },
       "state": "live"
     },
@@ -1025,8 +1030,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-11",
       "snapshot": {
-        "commit": "46f6a6e4e1cb8b1b118e5024e0b77673bdb00b99",
-        "committed_at": "2026-12-13T19:20:05Z",
+        "commit": "16fce5c6b19b0f14b0439b0e8ba18d65fc639ddd",
+        "committed_at": "2026-12-13T22:41:19Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -1051,30 +1056,15 @@
             "sha256": "991b27e5b0a19ad8081d3932cb36f60b964899023fa72a7e6a5b4c65383c6b8f",
             "size": 509922
           },
-          "media/example-detail.svg": {
-            "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
-            "sha256": "2de05b15a1989bf1534113c14ba1220ffe841eb2efb51e2f58fbe12e475505db",
-            "size": 415
-          },
-          "media/example-motion.mp4": {
-            "blob_sha": "337fc656ffc7054da6d26d67c4c2f9651f58e92a",
-            "sha256": "af65d6c8dfb74fc7be4c7e102e33991e6391b46904a87587cd97981faeb997fd",
-            "size": 471087
-          },
-          "media/example-tall.svg": {
-            "blob_sha": "1e81fbfa42b82a456192d63423db106d9fbad7a8",
-            "sha256": "d339274c8302d13e91639218ec957cd772bb3f2354d384a0a4452d7536715fc6",
-            "size": 294
-          },
-          "media/example-tone.mp3": {
-            "blob_sha": "750d53b10beb81e788491b7171581f8be1714a1f",
-            "sha256": "09ec9c2683928b87b1f60eaf165a292db59096e669a4dac35cbcdb107b4f1fb3",
-            "size": 20393
-          },
           "media/gtavi_nodisc.png": {
             "blob_sha": "4f7e58695bac12fb3f04d0a85e15a1346aed8894",
             "sha256": "37f692c0e25067c9fb8a87db8b1105c317b755dd291256f16211a1fe65e9cb5d",
             "size": 1260778
+          },
+          "media/hookshotcomp.mp4": {
+            "blob_sha": "94410d2b4340c64c18abdf571460f238557f6a48",
+            "sha256": "7d65c351769640fb5250ca52a76b3cf933df5e957a3226c5258f0ebdcc0e00c6",
+            "size": 9711465
           },
           "media/krafton.jpg": {
             "blob_sha": "a45f462036060f2b675be2cb10d104c01c05091e",
@@ -1107,9 +1097,9 @@
             "size": 79144
           },
           "text.md": {
-            "blob_sha": "27f8819c70e441e1f9ca2a0478564bac9666f8f1",
-            "sha256": "c5474c42b229d637cac66f129970375fa30ba17601df2ee74247826a3d8d3027",
-            "size": 3306
+            "blob_sha": "ffd7f8bdce375ed0a0cad1e0dd2e2de21fdfc9e1",
+            "sha256": "5730c719e44f7edf7b371b455dc6083f5a853cbe7a9b7f08ac6b63e147b88144",
+            "size": 3258
           },
           "visual.svg": {
             "blob_sha": "e3e2e0a52ce65f74e962e34eca67e89ce4d84731",
@@ -1117,7 +1107,7 @@
             "size": 2514744
           }
         },
-        "tree": "edfbdb17289401fb1e1863dc81a37bfe6f3a22e3"
+        "tree": "04bf266b7d285849227fa22d5997bcee6557d6b6"
       },
       "state": "live"
     },

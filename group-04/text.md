@@ -11,7 +11,7 @@ These cases stem from **AI-induced psychosis**: prolonged chatbot interaction di
 
 Analyzing **64 documented cases** ([{#101010|***AI Induced Psychosis***}](https://docs.google.com/spreadsheets/d/1-DuI521UXUqNyi6l3_RR6iNVHAAzS3Prd5XrEg8M5xo/edit?gid=1836176000#gid=1836176000)), this research examines *whether recurring patterns link users' psychiatric history, their ways of using the system, and the company's response*, aiming to help prevent future cases.
 
-Evaluating these factors alongside case outcomes mapped five categories of impact:
+Evaluating these factors alongside case outcomes mapped six categories of impact:
 
 [{#7A7922|**Development of harmful theories and delusions**}](https://www.youtube.com/watch?v=DYhYRWAuzls): confirming unreal or self-destructive narratives [[Euronews (2023): Climate anxiety & AI|media/climate-anxiety-ai.png]].
 
@@ -23,6 +23,8 @@ Evaluating these factors alongside case outcomes mapped five categories of impac
 
 {#0E817F|**Improper specialists substitution**}: using chatbots for psychological or {#0E817F|**medical advice**} [[NBC News (2025): Unfiltered medical advice|media/unfiltered-medical-advice.png]].
 
-Contrary to our bias expecting a {#484E5B|**pre-existing psychiatric condition**}, over half of those involved {#3B3EA6|**had no psychiatric history**}. Perceived as safe, everyday use of the tool itself can trigger a vicious circle of dependence hard to recognize until it is too late.
+[{#86D2C0|**Lethal methods and poisoning queries**}](https://www.instagram.com/p/DYQSxVuDbz-/?hl=en): seeking instructions on fatal methods, toxic mixtures, or poisoning [[NBC News: Lethal methods & poisoning|media/lethal-methods-poisoning.jpg]].
+
+Contrary to our bias expecting a {#484E5B|**pre-existing psychiatric condition**}, over half of those involved {#A9A9A9|**had no psychiatric history**}. Perceived as safe, everyday use of the tool itself can trigger a vicious circle of dependence hard to recognize until it is too late.
 
 To Altman we reply that AI companies should accept difficult moral and ethical challenges: designing **safer technologies** that truly benefit users.
