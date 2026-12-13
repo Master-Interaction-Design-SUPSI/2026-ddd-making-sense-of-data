@@ -292,17 +292,12 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-04",
       "snapshot": {
-        "commit": "844a26148abf72be1eb732d8e8e0da5022ab1975",
-        "committed_at": "2026-12-13T21:59:23Z",
+        "commit": "dd01bd2f7b0d4764b2c158ed520e1fe85ab74f7b",
+        "committed_at": "2026-12-13T22:04:47Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
-          "e8c92370-9172-4d20-a6a3-8ed87c8bbbca.svg": {
-            "blob_sha": "d5507c771f893ac22143c4f16f78160b8e59d2f4",
-            "sha256": "c891b78a1f679140955edea1f9c1129247cdf646b0c77e8d5038b4103aa98721",
-            "size": 2754441
-          },
           "media.csv": {
             "blob_sha": "fc5a3c3d8be6e4e87080b65cdccffc0eec00e0c8",
             "sha256": "49effe6aeb6e1c172adfa4d6a0db69f96233a7a615319175268f5ec54ad5be5f",
@@ -359,12 +354,12 @@
             "size": 2757
           },
           "visual.svg": {
-            "blob_sha": "09f73a50c4d10abfda849d95744174831d72cdb5",
-            "sha256": "69faa041926cf2ce5d249c1736a6219b982e5786e5b6becc24c0b79d825206df",
-            "size": 781801
+            "blob_sha": "08f879a666aa0e36ef350518e7f12c9fec904f95",
+            "sha256": "4eddc644b7a19b6b12afbd7d094ba46bbaf227365e55c2d00050021816365b6d",
+            "size": 2754501
           }
         },
-        "tree": "bf8f92a38b4afce78ff60f120009f73bcdc4b00b"
+        "tree": "f3c1d41fa6bb73eba64851f63850c02e144c35fd"
       },
       "state": "live"
     },
@@ -696,7 +691,7 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "e43e1a6d26ef66cde17bdf7c3ae5048547e8a6b3",
+        "commit": "29a6bd6d2c272ddc595efdf88d44888b1684bcaa",
         "message": "group content exceeds 100 files or 50 MiB"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
@@ -973,8 +968,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-10",
       "snapshot": {
-        "commit": "c3febb5ee1d58e8f3a2540581e57075520b4dda5",
-        "committed_at": "2026-12-13T21:55:18Z",
+        "commit": "c3f6bdcba8f8caab3901cd1d63e5cdedff57aafe",
+        "committed_at": "2026-12-13T22:04:56Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -1015,12 +1010,12 @@
             "size": 2341
           },
           "visual.svg": {
-            "blob_sha": "82ad96593245938b98f241ea8c95dc0e4709279f",
-            "sha256": "1f3630e4db1f2f1c1945e14a602cfb8d3752a36e0c0c88f6560c1c70acd73076",
-            "size": 1510267
+            "blob_sha": "1b6c8645559cc72cb6345f13ee89b5c858b2811b",
+            "sha256": "a36455e9bf8dfcb29cee3ba342ce3bcfa627a7fc82c627123673bca8a3e5997e",
+            "size": 1507712
           }
         },
-        "tree": "2103847753a6244edfcf0e6d358554c0eda8ab26"
+        "tree": "333755d26252e7a9a49e7e57e177e75c198dc1dd"
       },
       "state": "live"
     },
