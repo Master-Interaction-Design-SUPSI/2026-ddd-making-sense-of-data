@@ -6,8 +6,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-01",
       "snapshot": {
-        "commit": "87f584b18bc682dbfd142f53e1ae29fa4478c476",
-        "committed_at": "2026-12-13T21:35:47Z",
+        "commit": "2e71402dbffc8aaac116d8db96a6874d18d2f80b",
+        "committed_at": "2026-12-13T21:58:21Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -43,9 +43,9 @@
             "size": 48431
           },
           "text.md": {
-            "blob_sha": "2746f03ea1503a8c289af323693c4eb6ea90fb1f",
-            "sha256": "788f1c8f386e9dbc2fca0e17abdb87cc6818b761b93b2306435f0299eb3f5a97",
-            "size": 3184
+            "blob_sha": "00c2c9230f24bb7f7ccf6c4fe56213c5bd40ee39",
+            "sha256": "3e57914895bbe943e773f709a75a51bc6f2c2a1d190e8c3186d17a4b1a26188e",
+            "size": 3200
           },
           "visual.svg": {
             "blob_sha": "79ef83ca87195c11324e341ae76741b00b9c390e",
@@ -53,7 +53,7 @@
             "size": 2289639
           }
         },
-        "tree": "76968d81135062941e0c5a68c263f074ac64a825"
+        "tree": "de7dddd91dc6fe724e604f471d8920f04988ef54"
       },
       "state": "live"
     },
@@ -690,7 +690,10 @@
     "group-08": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "e43e1a6d26ef66cde17bdf7c3ae5048547e8a6b3",
+        "message": "group content exceeds 100 files or 50 MiB"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
       "snapshot": {
         "commit": "1fd9e799706aebce9f8b71ff831a5812bf139a75",
@@ -965,8 +968,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-10",
       "snapshot": {
-        "commit": "fae5cc66d48fabd91c892fd2b0d369d8618597ab",
-        "committed_at": "2026-12-13T21:37:06Z",
+        "commit": "c3febb5ee1d58e8f3a2540581e57075520b4dda5",
+        "committed_at": "2026-12-13T21:55:18Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -1002,9 +1005,9 @@
             "size": 4420109
           },
           "text.md": {
-            "blob_sha": "d2015c7a7c21587b1a33e9030c5b740b646a4043",
-            "sha256": "0f1dc64b2456cf0acfecb473bd76cc756a68d22b1e2edcb055fba63c54e8bb3f",
-            "size": 2327
+            "blob_sha": "8bb7aacbe7f1cfb0a42f085c11bb9d7e56873f40",
+            "sha256": "ed6b558d568ea32ec152230d1af25bc78924ef1acd9a9bda10a17a243517b458",
+            "size": 2341
           },
           "visual.svg": {
             "blob_sha": "82ad96593245938b98f241ea8c95dc0e4709279f",
@@ -1012,7 +1015,7 @@
             "size": 1510267
           }
         },
-        "tree": "323d5ef7261cb905abea3c6b441f0951deefd2cc"
+        "tree": "2103847753a6244edfcf0e6d358554c0eda8ab26"
       },
       "state": "live"
     },
