@@ -63,8 +63,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-02",
       "snapshot": {
-        "commit": "5ad3135841fe07dd0cee2d135eaffd27ec1ae651",
-        "committed_at": "2026-12-13T12:19:47Z",
+        "commit": "0ea14afc67a252bc10271e808b66735c324378ac",
+        "committed_at": "2026-12-13T12:34:15Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -75,9 +75,9 @@
             "size": 2259100
           },
           "media.csv": {
-            "blob_sha": "277c8fcd74cfe495cd315961995260166a4692ec",
-            "sha256": "426a6ea24a197dcfa930fed7917f1fd33ba42b51b031c737bd0c6987d9acd8bf",
-            "size": 945
+            "blob_sha": "611e3303ae36ae0e3399199052a3df06672d302f",
+            "sha256": "876dfe1e3697013d8e31353a4b7d5c2e86c47854bdf46feb02ac2f3ab4351427",
+            "size": 1068
           },
           "media/bionic-partition.jpg": {
             "blob_sha": "500a07dcea0056f0fab790cdc5b0ac2b2c29b42a",
@@ -124,6 +124,11 @@
             "sha256": "9758d927e5f95fdafd7bd1711f024524d826d5bea8648f218072740205e0481c",
             "size": 62894
           },
+          "media/octopus-suckers.png": {
+            "blob_sha": "a130f152fc162fcf444946b885805c5d072a834a",
+            "sha256": "242e342482c3d8cfad6b2d5f82101d5869c6a0b01bba6a698697a8b149fe2b79",
+            "size": 1947117
+          },
           "media/root-robot-video.mp4": {
             "blob_sha": "2fb57e77a096a192f0695d8e3983c6f0d2048804",
             "sha256": "2969782f25dccc654e45248cbb046673ff7ba4f6559835d303ed6c411bd67a63",
@@ -155,9 +160,9 @@
             "size": 2357974
           },
           "text.md": {
-            "blob_sha": "224c3df796417069b67ad6f993bf83bf81f5e775",
-            "sha256": "d128c7fd7578311d10fd3c356e4770d2e7c2c07679c22a1c80c23443e8310dfa",
-            "size": 3599
+            "blob_sha": "810bae32f6d7f0f5fe17bbe4190c74ec8c5fc001",
+            "sha256": "2c9b74068a4d0fe79d775fe503ad5e7571001133bc212e94d9e3bf29693e941a",
+            "size": 3565
           },
           "visual.svg": {
             "blob_sha": "e3c316bd6ee7b6acd37dee08316f3f88d84733a3",
@@ -170,7 +175,7 @@
             "size": 2369824
           }
         },
-        "tree": "aebe85d347fcd9a340219f1e27ac4b8773f23b06"
+        "tree": "2c10b26b6f297d93718c7e5ce428911e746ea0e5"
       },
       "state": "live"
     },
@@ -688,8 +693,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
       "snapshot": {
-        "commit": "c416c44637b8ab7f2f883034ba186eb60e67d70b",
-        "committed_at": "2026-12-13T12:25:01Z",
+        "commit": "6fd8571da7e21d25a0bc677c61b3f8b4e3fb1a33",
+        "committed_at": "2026-12-13T12:34:10Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -770,9 +775,9 @@
             "size": 148637
           },
           "text.md": {
-            "blob_sha": "8764025ee37f28b9d575f2702a986c358818cff3",
-            "sha256": "860f7ea3ea106769ec7897e16333729e8a7b217e64a0f99f9b45472201d405f0",
-            "size": 3218
+            "blob_sha": "b27edd778ad59a8b3b453482f9e4f6f325512f01",
+            "sha256": "ab431c7632e2aefbbd59dab0dc8d3b320b1251d6e44e17172f87311a12c39743",
+            "size": 3214
           },
           "visual.svg": {
             "blob_sha": "a22718f8a6cb70b6e98658f89ad52c1dd157006b",
@@ -780,7 +785,7 @@
             "size": 2642832
           }
         },
-        "tree": "8d0067aca6d15a07f00d51a2dc7d85f0fe186435"
+        "tree": "9343d27e24b0b37db26160c9bb00c39603abaead"
       },
       "state": "live"
     },
@@ -1087,8 +1092,8 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "888544a5ce8615c37b66f89df7fd30843e015da7",
-        "message": "text.md: Invalid link or media reference"
+        "commit": "22c5fc0e9fcf1607c0e66dc81ca78151ce0770ca",
+        "message": "media/Withdraws.png: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
