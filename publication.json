@@ -178,8 +178,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
-        "commit": "24dd385308c56051c02ec38409b0bfa18b47a66f",
-        "committed_at": "2026-12-12T22:56:02Z",
+        "commit": "1afd4405355b441b86c5a4e729dd562348bb235e",
+        "committed_at": "2026-12-13T11:17:35Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -270,12 +270,12 @@
             "size": 3419
           },
           "visual.svg": {
-            "blob_sha": "d95e2a8929b63f7a8a8b7fd691e435e322acc67e",
-            "sha256": "ddea0337b5482c12ae203e86fc9e2e2fb7e336ba1a17ecedb86ffccb3bc6a912",
-            "size": 2985998
+            "blob_sha": "acc5e7ff2fe7b171feaaa94e35f47d7968c5a307",
+            "sha256": "01cced87dd522c9adc3aeec177207a6a59f2f5ec1e9aa12b49acbd29b54060aa",
+            "size": 2985462
           }
         },
-        "tree": "152dc025653de7e3170613e495f551225ae522a5"
+        "tree": "c16c04b366a7cceca32b8805651870f6c46a9ea0"
       },
       "state": "live"
     },
