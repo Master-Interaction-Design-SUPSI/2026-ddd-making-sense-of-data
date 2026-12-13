@@ -1022,16 +1022,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-11",
       "snapshot": {
-        "commit": "d07adea29bf88776cbfdaba30f63daf28e178795",
-        "committed_at": "2026-12-13T14:23:09Z",
+        "commit": "b251effe4f9382390715a72de27c412ef2456560",
+        "committed_at": "2026-12-13T14:34:08Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "00dc139f161f99068f3acd8b5667ed3a908ee562",
-            "sha256": "827b4b00c1126a67ff3d96de1941967addf6d0bef8f7ea0a2c95c06af606a0fa",
-            "size": 1116
+            "blob_sha": "1f80f2249b9f72dc284c13f11aad83b3a45a9fd2",
+            "sha256": "635019e9314ddbf856c7aaab72f3fc890bcb14d477b5e4620b85ebd5cfae0b51",
+            "size": 1258
           },
           "media/adobeprice2.mp4": {
             "blob_sha": "19779f8f8ab16f62ddd1d04d3f0ba4aac6fb9a88",
@@ -1042,6 +1042,11 @@
             "blob_sha": "932cf3083b32a7383c84408809c730bc2d75b6ee",
             "sha256": "66e7371f64ddff11ea0992d5e127720c193a6bbb4e4136b3b17a829e91a75ea4",
             "size": 37708
+          },
+          "media/epiclayoffs.png": {
+            "blob_sha": "06608a39ba49491fb8eb17ed6272ab3ab7177bf3",
+            "sha256": "991b27e5b0a19ad8081d3932cb36f60b964899023fa72a7e6a5b4c65383c6b8f",
+            "size": 509922
           },
           "media/example-detail.svg": {
             "blob_sha": "dc6370281a85c27415fb1a6dd601019caa32868d",
@@ -1109,7 +1114,7 @@
             "size": 2514744
           }
         },
-        "tree": "643d6985e0b691187385f0f14265a7d4b16c1916"
+        "tree": "66312f30b7390fb836b539d7cb64e73c64e7315a"
       },
       "state": "live"
     },
