@@ -693,8 +693,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
       "snapshot": {
-        "commit": "ffcfcee2260edb1d92964ed641c7426838e54933",
-        "committed_at": "2026-12-13T13:22:10Z",
+        "commit": "65357f90ff71a533848e69d9891990031182abd4",
+        "committed_at": "2026-12-13T13:27:48Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -708,6 +708,11 @@
             "blob_sha": "791f37fa5665ed6708d685efe1448d60cf0f037d",
             "sha256": "3999b95a3a77de69e304f506986744c8429a49be7b8dd6e652a69f293c4f4ec3",
             "size": 93584
+          },
+          "media/bombing_targets.jpeg": {
+            "blob_sha": "be3a27d577e16863875ee1ce433f8a93ec1eecaf",
+            "sha256": "ea7c133cff6a17891b2edf2fb5c128c9c7a87ac4d2d5e16e093bc83c0215a47c",
+            "size": 48996
           },
           "media/checkpoint.jpg": {
             "blob_sha": "2694a0ff5a94c36d97902cb5080ce9f318a35089",
@@ -790,7 +795,7 @@
             "size": 2119921
           }
         },
-        "tree": "34b989b281e9b2ce6cc7856d032d5f7957e3bd34"
+        "tree": "0434a62c52b5a197249e9d4c6b8fc8270b6460a0"
       },
       "state": "live"
     },
