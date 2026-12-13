@@ -813,8 +813,8 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "f3e524a8a1925c0acf204411ab551a4c70acb1a9",
-        "message": "visual.svg: use a static SVG without embedded code, links or animation"
+        "commit": "98aa2d813bb5050082a828792cc295c3cdaf4966",
+        "message": "visual.svg: exceeds the 5242880-byte file limit"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-09",
       "snapshot": {
