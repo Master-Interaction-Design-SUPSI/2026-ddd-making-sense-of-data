@@ -693,16 +693,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
       "snapshot": {
-        "commit": "15943978e24208984f5406b5ef45953868c500c9",
-        "committed_at": "2026-12-13T12:55:47Z",
+        "commit": "fd01e933fb2083390f6b8303e852075e7869d44c",
+        "committed_at": "2026-12-13T13:01:59Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "0bad3ad41525cd9353fac7b1de57047951e55c31",
-            "sha256": "75890ecdf992baee304f68a1c3140f4e4b967dd2d4272732cd78817e0df39b05",
-            "size": 1758
+            "blob_sha": "54c0b5d6e6a4e8d7371261589e63edc61c11b15b",
+            "sha256": "3d073b349b0b7956711360e81e32fdd965ba5647aa8dfa68edc991c230384078",
+            "size": 1759
           },
           "media/aikiller.png": {
             "blob_sha": "791f37fa5665ed6708d685efe1448d60cf0f037d",
@@ -785,7 +785,7 @@
             "size": 2119921
           }
         },
-        "tree": "e50b947fe0bc119a676fce3ac56d9d79a4141d90"
+        "tree": "dcde806fe5a9c76b6a56e8b95fed762372bdc128"
       },
       "state": "live"
     },
@@ -1091,28 +1091,15 @@
     "group-12": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "6d8f7da802561a35ff5dd74fef8cbce315f269c9",
-        "message": "media/Withdraws.png: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
-        "commit": "593f10716e1b7267933d8777f7a1023687ad9632",
-        "committed_at": "2026-12-13T11:53:24Z",
+        "commit": "d20fea04f475ec0ede0ab8c22e5239c05c08cb73",
+        "committed_at": "2026-12-13T13:02:07Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
-          "express-distress.png": {
-            "blob_sha": "2cad043c41a61a999488d147fb055b70f1dee56d",
-            "sha256": "284b3803bac851a537fc3abef2e50f4998b9befb99baadf8abd610c60a88ee15",
-            "size": 36779
-          },
-          "expresses-love.png": {
-            "blob_sha": "d290ac5ad06f6aacec469d59db15b3996c2d3e0b",
-            "sha256": "c0cb45f22c866875aba51842163a9d561dcff1189834ad680d6a7e7312bd429b",
-            "size": 19676
-          },
           "media.csv": {
             "blob_sha": "a6c8590a545a140ad0e298b77245c8e32c13a91d",
             "sha256": "f1638b86f9e8a1ea532c98603ce7a22aa4cd57c5526f99c5127adc849214272a",
@@ -1144,9 +1131,9 @@
             "size": 115427
           },
           "media/express-love.png": {
-            "blob_sha": "e6637df805785c79e79fca7ebb5b5a68a4cbc489",
-            "sha256": "601482b435ef30904b3ec92cb9f53534e9f5aed084966a08c68371cff583f114",
-            "size": 28368
+            "blob_sha": "3542102d4bf2ccfe46d2e2be861df3389670cfab",
+            "sha256": "ce5c261d30e9d347a71f097ec843bfd76398d87a2d63ff5d9be0feaad8fd5be8",
+            "size": 28313
           },
           "media/expresses-love.png": {
             "blob_sha": "69d26df5d5677774ce02c9f30f4fa9a212853acb",
@@ -1164,9 +1151,9 @@
             "size": 19676
           },
           "media/offers-support.png": {
-            "blob_sha": "54225e7fc6da8776cf44493c2911d09a5e768556",
-            "sha256": "84513ad591d514125d03cb970a648ef78937e115ff53c97257e2d04ab4008c5f",
-            "size": 15937
+            "blob_sha": "df806e51d32f92c468dcf21f3df9365a047e2e26",
+            "sha256": "a3195ea4a8b769ea9318901c3947b7b413304808530348ec151be0bcf5386968",
+            "size": 17873
           },
           "media/reassurance.png": {
             "blob_sha": "483bf64c960e5d3258c6c0022de520b5ee33392f",
@@ -1194,9 +1181,9 @@
             "size": 239108
           },
           "media/sets-boundaries.png": {
-            "blob_sha": "95c6afa05566d8e1bb8a4ca772797e8087dd0d48",
-            "sha256": "1eef3e61ff1d3886339dadd03ff9682cdfa6f266a901780fd65a91326b1de9c3",
-            "size": 53557
+            "blob_sha": "33277c328844ff6b8d28b401b2631d566a05a7fe",
+            "sha256": "1de0a6ca5940d38d93444ff97a6de85ad0ab68b6474fdfce658d2bc3a2897789",
+            "size": 33759
           },
           "media/shares-a-plan.png": {
             "blob_sha": "c0bab78107d52fa997e1142e4c36c392cbb828c8",
@@ -1204,29 +1191,19 @@
             "size": 158686
           },
           "media/validates.png": {
-            "blob_sha": "3fab179c5d12d7cbce2afafb139fe038ba1526fd",
-            "sha256": "5a24b01db2a121a9643e09a7ec34ca9f94cb5975d549708e53dc420bb40b2a99",
-            "size": 19331
+            "blob_sha": "64ca4256f4f6e733a097e7d49c8239e23a537dab",
+            "sha256": "10a01fd4e5945f0e8a9c4d247c3aaf3d4bd155b5e5746ed0bce57f938a82ac20",
+            "size": 22337
           },
           "media/withdraws.png": {
-            "blob_sha": "381843e1e62e53093478ed91a5b9aa3745e573ba",
-            "sha256": "b9c544e18f5b34ea9d541a19a7455cdce9b95b0ced30ac911733a3ba9db5a065",
-            "size": 22383
-          },
-          "seeks-reassurance.png": {
-            "blob_sha": "483bf64c960e5d3258c6c0022de520b5ee33392f",
-            "sha256": "4439c8915e9dea1a609936cf2b6813448fbf561dc783a90bec0352221631e7ce",
-            "size": 32378
-          },
-          "shares-a-plan.png": {
-            "blob_sha": "faa32bc05e6bd04f9340dff2d0724d3ea6a738e5",
-            "sha256": "38f7717c84d69eb76971ae3cdfba8943f3d306a953a2c5cf09accd8c69263bcb",
-            "size": 23643
+            "blob_sha": "1dd191c9bede58cae0bc324dc4d479493337f426",
+            "sha256": "07c5fca2842e71b63c72b1a9edb252d2a6f3c8ab83f8b0d7a03a356d01175a0a",
+            "size": 31409
           },
           "text.md": {
-            "blob_sha": "cd12181e5ae801cb93d7535f02cabf3d50b8235a",
-            "sha256": "5303951e7a30915ec3311b51a43952c46dd080b8dab749d9d76047fc8d8b5e9e",
-            "size": 3461
+            "blob_sha": "16b32597df0060bbf599215cf7ac7b34bcade8c6",
+            "sha256": "78d92fc17464ae3ebec2ad91d08c2d2d04167d2393262bbdab75a07836f15bc8",
+            "size": 3387
           },
           "visual.svg": {
             "blob_sha": "a1c0b53dd13b5032a35d058888ae4cc51cc090ae",
@@ -1234,7 +1211,7 @@
             "size": 1922378
           }
         },
-        "tree": "47ec9e5df239f6ea338695719e69ee71dd6699f9"
+        "tree": "07ca1fa1d1f439507de7b6985a73e46c04dcf5fc"
       },
       "state": "live"
     }
