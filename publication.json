@@ -61,7 +61,7 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "bc9390b80a6f62a823ee281659428a624846286c",
+        "commit": "3318a3e144825d342f76571f6d88ac59a59f05b6",
         "message": "Final.svg: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-02",
