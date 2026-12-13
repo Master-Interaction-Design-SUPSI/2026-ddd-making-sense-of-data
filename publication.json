@@ -1092,7 +1092,7 @@
       "branch": "main",
       "exclude": [],
       "problem": {
-        "commit": "7a37410752b3b05127dbf6a3b8ce07bf2530543b",
+        "commit": "6d8f7da802561a35ff5dd74fef8cbce315f269c9",
         "message": "media/Withdraws.png: content filenames must use lowercase letters, digits, dots, hyphens or underscores"
       },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
