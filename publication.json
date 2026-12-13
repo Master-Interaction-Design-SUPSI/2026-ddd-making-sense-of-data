@@ -60,18 +60,20 @@
     "group-02": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "96dee971145cfbbe652516c77df7644f5f183247",
-        "message": "final.svg: use a static SVG without embedded code, links or animation"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-02",
       "snapshot": {
-        "commit": "5b28b7ddbba6f52f248020b66e2b365a9a365b22",
-        "committed_at": "2026-12-10T09:45:46Z",
+        "commit": "f5f4701f684186057a88e0f43db575a7a6450c9c",
+        "committed_at": "2026-12-13T12:03:39Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
+          "final.svg": {
+            "blob_sha": "7e7972b8bcce423655bc8a00804092b364c236d7",
+            "sha256": "98d2f72602b88d08098099b16a7e2404992053bce66c135c5f50a6a9cfd0596e",
+            "size": 2259100
+          },
           "media.csv": {
             "blob_sha": "277c8fcd74cfe495cd315961995260166a4692ec",
             "sha256": "426a6ea24a197dcfa930fed7917f1fd33ba42b51b031c737bd0c6987d9acd8bf",
@@ -153,9 +155,9 @@
             "size": 2357974
           },
           "text.md": {
-            "blob_sha": "a1cfbae1866a573f1873ffed058c209c92420f0c",
-            "sha256": "90f76ebb4962ef38b5303c210cfc96a9c67e41cf1a5bfc5aefc8b0222dc7c380",
-            "size": 2939
+            "blob_sha": "4db036e3f0e7a0137686b677b029b24da2c72e78",
+            "sha256": "71bda2ea093a3d4d2d4fb46b3f2fd074adc5b8dc186309035c890a6069947e03",
+            "size": 3184
           },
           "visual.svg": {
             "blob_sha": "e3c316bd6ee7b6acd37dee08316f3f88d84733a3",
@@ -168,7 +170,7 @@
             "size": 2369824
           }
         },
-        "tree": "554b1cc5600ffa07202d7a5a9913df41d55dde5d"
+        "tree": "112d40f79fcc9dd647f5a4d373faac46be7897bc"
       },
       "state": "live"
     },
@@ -686,8 +688,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
       "snapshot": {
-        "commit": "d12ddcb11ce48d5f1034b5221ba482bdb788d41c",
-        "committed_at": "2026-12-13T11:55:24Z",
+        "commit": "6212e6b64295372fc1461e669c6fd5f7d764c6f8",
+        "committed_at": "2026-12-13T12:04:08Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -763,9 +765,9 @@
             "size": 148637
           },
           "text.md": {
-            "blob_sha": "2360f70350049cb6b6f759c5b265383391c6fd6c",
-            "sha256": "4265374294fc06f6d6a804efc8ded8b7d57a6cc937894509923e82098a65929a",
-            "size": 6311
+            "blob_sha": "d060fb4bf673d57ba3b8a47e2f105b44001ae724",
+            "sha256": "52cf91a670fc1ceb727cd6038954f99fe1d6402abde3c380056688252c9a61f9",
+            "size": 6323
           },
           "visual.svg": {
             "blob_sha": "a22718f8a6cb70b6e98658f89ad52c1dd157006b",
@@ -773,7 +775,7 @@
             "size": 2642832
           }
         },
-        "tree": "7bd81cdffd717cd6526a6dac4bde4fd551711ce0"
+        "tree": "67388525c0b07310695860465e4e0e848b5ba838"
       },
       "state": "live"
     },
@@ -1079,7 +1081,10 @@
     "group-12": {
       "branch": "main",
       "exclude": [],
-      "problem": null,
+      "problem": {
+        "commit": "888544a5ce8615c37b66f89df7fd30843e015da7",
+        "message": "text.md: Invalid link or media reference"
+      },
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-12",
       "snapshot": {
         "commit": "593f10716e1b7267933d8777f7a1023687ad9632",
