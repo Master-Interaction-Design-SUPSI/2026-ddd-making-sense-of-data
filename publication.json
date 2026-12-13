@@ -6,8 +6,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-01",
       "snapshot": {
-        "commit": "2059f40913c6777a68e2bfb67659c0ff309b0b5e",
-        "committed_at": "2026-12-13T19:23:24Z",
+        "commit": "f3a8052ede67a648793e8d0a02d78b203d96d864",
+        "committed_at": "2026-12-13T19:42:35Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -43,9 +43,9 @@
             "size": 48431
           },
           "text.md": {
-            "blob_sha": "feaf72d25394153f2017a764c59ab71c9314a6e3",
-            "sha256": "8fab2e09de6ecdc884cfe07e0ddb24df103531e9866fc8da1fd1b01be744856b",
-            "size": 3254
+            "blob_sha": "b9dc7be8e042b5e6aaaea814588a9a7691bb8ef3",
+            "sha256": "d071a7acc87125af97845484201a6e96cf076ecec9115b0463265692b95ea419",
+            "size": 3153
           },
           "visual.svg": {
             "blob_sha": "9adcc9f89f6a54daa26f917b5cda5477e08ab9cf",
@@ -53,7 +53,7 @@
             "size": 2365045
           }
         },
-        "tree": "f5893499ba71c7b2ae905c42ad36adf74853b880"
+        "tree": "25b3e8ee21489eb67f8c41aad9d15418909da68d"
       },
       "state": "live"
     },
@@ -185,8 +185,8 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-03",
       "snapshot": {
-        "commit": "67415a3b10ace396a0c8b95f67b968936d452902",
-        "committed_at": "2026-12-13T19:08:18Z",
+        "commit": "4ebe5c40d549b4671b050e1efd7a63a5a0315999",
+        "committed_at": "2026-12-13T19:26:41Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -272,9 +272,9 @@
             "size": 4311497
           },
           "text.md": {
-            "blob_sha": "22df7fa78f6e2b4be8fe19b1262747a312193fdb",
-            "sha256": "88b61d070151bf63de140acb0dd190b4328e9344f5c32aa4290aa2be2bb117dd",
-            "size": 3498
+            "blob_sha": "62b122e43431bd5a94e17133fd0221b78bec7aac",
+            "sha256": "d251c98579e01a3e67c09d8641b0ae279c86e30c909fc8935b0271c88ffdafd5",
+            "size": 3500
           },
           "visual.svg": {
             "blob_sha": "acc5e7ff2fe7b171feaaa94e35f47d7968c5a307",
@@ -282,7 +282,7 @@
             "size": 2985462
           }
         },
-        "tree": "6c22b0df74792897fa897ddb0b46e7fbf14cab3b"
+        "tree": "f3b60ab73e3a3e19dad06a08cae205e0ea46b2ec"
       },
       "state": "live"
     },
@@ -693,16 +693,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-08",
       "snapshot": {
-        "commit": "ede5587828e98bf91d7d7f90e5e56a6290e7bf9c",
-        "committed_at": "2026-12-13T14:16:19Z",
+        "commit": "04bf5f8c531102d52aaaa06f752c136c8ee76dad",
+        "committed_at": "2026-12-13T20:11:08Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "5e0c3f4d4b96cb7034f0a8b04b35809dc3f0c3c6",
-            "sha256": "7e9dad212824f1f150a7afdfdc7f0b167885204e6d20bb9e5df7155f53a74e9d",
-            "size": 2174
+            "blob_sha": "6d66e90e3e2be623c374130c1e41dd62617fde85",
+            "sha256": "01142c7e4a084f54a147fbc3f365c2482bd54ba37de15c7400526c6b080a0d43",
+            "size": 2178
           },
           "media/aikiller.png": {
             "blob_sha": "791f37fa5665ed6708d685efe1448d60cf0f037d",
@@ -795,9 +795,9 @@
             "size": 148637
           },
           "text.md": {
-            "blob_sha": "1f9eaa499d39a42f6196e69871ed2ec57cdc8650",
-            "sha256": "34589fd3be0fa539f46c2a2d00bb590a6ea04efb32f60e5737ce48454c8de1d2",
-            "size": 3444
+            "blob_sha": "329d2ab5676850f829a3777df8c01ce386388b48",
+            "sha256": "4d1c1b4be611b89952851d347aa5d7cc530147d0b45d19a9317fa0e089a074d1",
+            "size": 3427
           },
           "visual.svg": {
             "blob_sha": "8ad292d87aa4498021c8cc77ef4426418990c717",
@@ -805,7 +805,7 @@
             "size": 2119921
           }
         },
-        "tree": "0115d55568a8751d0e2a26fc8c9d6555adeb3b23"
+        "tree": "632e24c4e1bdb2e8fcd8dad4eea4023495aa2a11"
       },
       "state": "live"
     },

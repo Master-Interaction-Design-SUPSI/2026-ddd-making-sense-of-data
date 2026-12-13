@@ -1,6 +1,6 @@
 ---
 title: From human creation to artificial generation
-authors: Noemi Ciaravolo e Vacondio Valeria Irene
+authors: Noemi Ciaravolo and Vacondio Valeria Irene
 ---
 
 **Artificial intelligence** is often presented as generating original content, detached from the **human processes** behind it. Authorship disputes [[getty_images_vs_stability]], artists' concerns [[miyazaki]], visual parallels [[avengers_vs_ai]] and ownership debates [[BBC News, 2026. The real people finding their work copied and stolen by AI characters|https://www.bbc.com/news/articles/cm7527kp4qrpo|type=bibliography]] suggest otherwise. This visualisation maps **100 copyright lawsuits** against AI companies, revealing **fair-use uncertainties** [[CNET, 2026. We’re All Copyright Owners. Welcome to the Mess That AI Has Created|https://www.cnet.com/tech/services-and-software/understanding-ai-copyright-fair-use-legal-explainer/|type=bibliography]], **contrasting judicial interpretations** [[The Conversation, 2025. Two AI copyright cases, two very different outcomes – here's why|https://theconversation.com/two-ai-copyright-cases-two-very-different-outcomes-heres-why-270229|type=bibliography]] and **unresolved authorship questions** [[Polytechnique Insights, 2025. AI and copyright: the true, the false, and the uncertain|https://www.polytechnique-insights.com/en/columns/digital/ai-and-copyright-the-true-the-false-and-the-uncertain/|type=bibliography]].
