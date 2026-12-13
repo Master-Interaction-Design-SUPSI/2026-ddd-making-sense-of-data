@@ -1022,16 +1022,16 @@
       "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-11",
       "snapshot": {
-        "commit": "92105e554fa4f30e69bda5c80aa04cac5405ae16",
-        "committed_at": "2026-12-13T14:07:12Z",
+        "commit": "b2545940c1366916d179db533a6cbcfea44900ba",
+        "committed_at": "2026-12-13T14:20:44Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
         "files": {
           "media.csv": {
-            "blob_sha": "7227e444d1878d5437337e333d6eb1d6e9a71bd1",
-            "sha256": "d51f1551b72b3539fa1e9ca3baa0d6fa4b43665870177d1b72f84c0b196cc36b",
-            "size": 971
+            "blob_sha": "00dc139f161f99068f3acd8b5667ed3a908ee562",
+            "sha256": "827b4b00c1126a67ff3d96de1941967addf6d0bef8f7ea0a2c95c06af606a0fa",
+            "size": 1116
           },
           "media/adobeprice2.mp4": {
             "blob_sha": "19779f8f8ab16f62ddd1d04d3f0ba4aac6fb9a88",
@@ -1067,6 +1067,11 @@
             "blob_sha": "4f7e58695bac12fb3f04d0a85e15a1346aed8894",
             "sha256": "37f692c0e25067c9fb8a87db8b1105c317b755dd291256f16211a1fe65e9cb5d",
             "size": 1260778
+          },
+          "media/krafton.jpg": {
+            "blob_sha": "a45f462036060f2b675be2cb10d104c01c05091e",
+            "sha256": "41fa8c55f3a99f94eae1f2c1dd3cfa3c50256ddb3bf18b9a26d3953921fdf48e",
+            "size": 47239
           },
           "media/mario64-middle.mp4": {
             "blob_sha": "e89d2ab5024411534cf869a3a42b575c3402dd3a",
@@ -1104,7 +1109,7 @@
             "size": 2514744
           }
         },
-        "tree": "e3f33d93fc5134888a5d9f9c2547e436e03cf56a"
+        "tree": "c1930d9251234b22a7de5c09ca4562c5a0f9b3d9"
       },
       "state": "live"
     },
