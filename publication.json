@@ -60,14 +60,11 @@
     "group-02": {
       "branch": "main",
       "exclude": [],
-      "problem": {
-        "commit": "d73ecc131d04f8e5bb335086d349b840b85c7128",
-        "message": "visual.svg: use a static SVG without embedded code, links or animation"
-      },
+      "problem": null,
       "repository": "Master-Interaction-Design-SUPSI/2026-ddd-group-02",
       "snapshot": {
-        "commit": "6d31f33dd0e6d07e6f2ec62ac456c76d7d4df06a",
-        "committed_at": "2026-12-13T14:12:44Z",
+        "commit": "f29e488e3259efb2f843de6946e7aa1781e7a05a",
+        "committed_at": "2026-12-14T09:33:13Z",
         "contract_version": 2,
         "exclude": [],
         "excluded": {},
@@ -168,9 +165,9 @@
             "size": 3391
           },
           "visual.svg": {
-            "blob_sha": "155d824491fd7919ed37c45bbd4bccf52c98c518",
-            "sha256": "c694bf40251a880dfdcec97460b8e1e095e3d281588eb6015a41a74cb5131b7a",
-            "size": 2728274
+            "blob_sha": "63e5f66e3b73d5a0ca6a0557bb6f980fdda6295e",
+            "sha256": "62cc64bcb0d2c0cfabeb94380461aae5c8df450ef0f48466c2315f3c3058c7ca",
+            "size": 2723087
           },
           "visual_v38.svg": {
             "blob_sha": "95f4347b0f0d4136d3ac15106d7ab417b60e1454",
@@ -178,7 +175,7 @@
             "size": 2369824
           }
         },
-        "tree": "d1ddc70c74ea40a8c4a90e1d97de5e3b728b559a"
+        "tree": "20775746a59a1f4c2498fc3b291a271ef355167f"
       },
       "state": "live"
     },
